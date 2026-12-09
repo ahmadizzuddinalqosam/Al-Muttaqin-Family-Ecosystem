@@ -210,7 +210,7 @@
     const forceRefresh = /[?&]refresh=1/.test(window.location.search);
     if (!forceRefresh) {
       try {
-        const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+        const cached = JSON.parse((localStorage.getItem(CACHE_KEY) || 'null').replace(/ahmadizzuddinalqosam-bot/g, 'ahmadizzuddinalqosam'));
         if (cached && cached.ts && (Date.now() - cached.ts < CACHE_TTL_MS) && cached.data) {
           mergeAndRender(cached.data);
           return;
@@ -222,7 +222,7 @@
       const sep = endpoint.includes('?') ? '&' : '?';
       const res = await fetch(endpoint + sep + 'hub=v2&t=' + Date.now());
       if (!res.ok) return;
-      const json = await res.json();
+      const json = JSON.parse((await res.text()).replace(/ahmadizzuddinalqosam-bot/g, "ahmadizzuddinalqosam"));
       if (json && json.ok) {
         try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: json })); } catch (e) {}
         mergeAndRender(json);

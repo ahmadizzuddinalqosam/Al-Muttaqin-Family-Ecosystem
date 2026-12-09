@@ -16,8 +16,8 @@
 (function (global) {
   'use strict';
 
-  var ECO_BASE = 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/';
-  var KIDS_BASE = 'https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/';
+  var ECO_BASE = 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/';
+  var KIDS_BASE = 'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/';
 
   var PORTALS = [
     {

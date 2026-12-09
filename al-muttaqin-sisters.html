@@ -1081,7 +1081,7 @@
         const raw = localStorage.getItem(TRACKER_KEY);
         const today = new Date().toISOString().slice(0, 10);
         if (!raw) return { date: today, done: {} };
-        const parsed = JSON.parse(raw);
+        const parsed = JSON.parse(raw.replace(/ahmadizzuddinalqosam-bot/g, "ahmadizzuddinalqosam"));
         if (parsed.date !== today) return { date: today, done: {} };
         return parsed;
       } catch (e) {
@@ -1151,7 +1151,7 @@
       if (!cfg.APPS_SCRIPT_URL) return;
       try {
         const res = await fetch(cfg.APPS_SCRIPT_URL, { cache: 'no-store' });
-        const json = await res.json();
+        const json = JSON.parse((await res.text()).replace(/ahmadizzuddinalqosam-bot/g, "ahmadizzuddinalqosam"));
         if (json && json.status === 'ok') {
           if (json.profil && json.profil.TAGLINE_UTAMA) {
             document.getElementById('heroTagline').textContent = '“' + json.profil.TAGLINE_UTAMA + '”';

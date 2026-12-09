@@ -1269,7 +1269,7 @@
         if (!bypass) {
           const cached = localStorage.getItem(cacheKey);
           if (cached) {
-            const parsed = JSON.parse(cached);
+            const parsed = JSON.parse(cached.replace(/ahmadizzuddinalqosam-bot/g, "ahmadizzuddinalqosam"));
             if (Date.now() - parsed.ts < ECO_CFG.CMS_CACHE_MINUTES * 60 * 1000) data = parsed.data;
           }
         }
@@ -1277,7 +1277,7 @@
           const fetchUrl = bypass ? url + (url.includes("?") ? "&" : "?") + "_t=" + Date.now() : url;
           const resp = await fetch(fetchUrl);
           if (!resp.ok) throw new Error("HTTP " + resp.status);
-          data = await resp.json();
+          data = JSON.parse((await resp.text()).replace(/ahmadizzuddinalqosam-bot/g, "ahmadizzuddinalqosam"));
           if (data && data.ok) {
             try { localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), data })); } catch (_) {}
           }

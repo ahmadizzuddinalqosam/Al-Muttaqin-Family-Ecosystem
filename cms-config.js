@@ -11,6 +11,6 @@
 window.AL_MUTTAQIN_ECOSYSTEM_CONFIG = {
   CMS_WEBAPP_URL: "https://script.google.com/macros/s/AKfycbzbJ8IruHSR1Q8dny_CTXtVeiXt10CHfxWJH0bZNWBhl3wbP9tX32Bl3TnW8Mhy8EE/exec",
   CMS_CACHE_MINUTES: 15,
-  KIDS_PORTAL_URL: "https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/",
-  GITHUB_USERNAME: "ahmadizzuddinalqosam-bot"
+  KIDS_PORTAL_URL: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/",
+  GITHUB_USERNAME: "ahmadizzuddinalqosam"
 };

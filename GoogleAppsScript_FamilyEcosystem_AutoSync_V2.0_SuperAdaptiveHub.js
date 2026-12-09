@@ -25,7 +25,7 @@
  */
 
 const HUB_VERSION = '2.2-SuperAdaptiveHub-FullThumbnails';
-const KIDS_BASE_URL = 'https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/';
+const KIDS_BASE_URL = 'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/';
 const PILLAR_CMS_IDS = {
   KIDS:     '1DKHIvNzInSXLE19spyUMH-pPBIHAf0O2iekj8yiDV2Y',
   BROTHERS: '1cp9tgLXyhuHk_L3p82vC_0m0Zdg072BgcRnQbOOPOts',
@@ -33,8 +33,8 @@ const PILLAR_CMS_IDS = {
   MOTHERS:  '14K-0F-acc4F5_C5BQm0bELHcp5oX4OFeVts_YuBJ7T8',
   FATHERS:  '1zNcAmWlzUi1z7_minSAgQFjOQm38llpS1rbmfOfI9xU'
 };
-const DEFAULT_LOGO_HEADER = 'https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png';
-const DEFAULT_LOGO_FOOTER = 'https://ahmadizzuddinalqosam-bot.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_PUTIH.png';
+const DEFAULT_LOGO_HEADER = 'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png';
+const DEFAULT_LOGO_FOOTER = 'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_PUTIH.png';
 
 function onOpen() {
   SpreadsheetApp.getUi()
@@ -142,13 +142,13 @@ function inisialisasiTabSuperAdaptiveV2() {
     ['KODE', 'PILAR', 'TAHUN', 'KATEGORI', 'JUDUL', 'RINGKASAN', 'FOTO_URL', 'LINK_ARSIP', 'ZERO_FACE_OK', 'KUNCI_MANUAL', 'AKTIF'],
     [
       ['JJK-01', 'ALL,BROTHERS,FATHERS', '2024', 'Prestasi Kecamatan', 'Juara I Festival Bedug Kecamatan Cengkareng 2024', 'Tim pemuda Musholla Al-Muttaqin meraih Juara I Festival Bedug Tingkat Kecamatan Cengkareng, Jakarta Barat Tahun 2024 beserta hadiah pembinaan Rp2.500.000.', 'https://drive.google.com/file/d/1G_WOCuhef7NTgM9sbH1nKhWZP-sLkEt0/view?usp=drivesdk', 'https://drive.google.com/drive/folders/1-9_DWbS-R7pBGJNu0vTZ6yT_SNVKzWoK', 'YA', 'YA', 'YA'],
-      ['JJK-02', 'ALL,BROTHERS,SISTERS,MOTHERS,FATHERS,KIDS', '2026', 'Maulid Lintas Generasi', 'Maulid Nabi 1448H/2026M — Talk Show Lintas Generasi & Moresco 05', 'Tema "Menyambung Cinta kepada Rasulullah dari Generasi ke Generasi": Talk Show Sesepuh RT 05, Pemuda Moresco 05 & Ibu-Ibu Majelis, Hadroh Al Muttaqin, Storytelling Kisah Rasul untuk Kids, Mahallul Qiyam & Kembulan.', 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-02-maulid.jpg', 'https://drive.google.com/file/d/1WyBfmA6jqXlAiZh20z3qHXgiWMFZhy7V/view?usp=drivesdk', 'YA', 'YA', 'YA'],
-      ['JJK-03', 'ALL,BROTHERS,FATHERS', '2026', 'Operasional Ramadhan', '14 Program Operasional Ramadhan 2026 & Kader Moresco 05', 'Tarawih, Muadzin, Bilal, Tadarus Ba\'da Ashar, Bukber Harian & Akbar (Nuzulul Qur\'an & Muhasabah), Pengajian Remaja, Pesantren Ramadhan (I\'tikaf, Tahajud, Sahur Bersama), Bangunin Sahur, Hadits Ba\'da Subuh, Imam Rawatib, Kerja Bakti 2x/Pekan, Media Sosmed & Zakat.', 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-03-ramadhan.jpg', 'https://drive.google.com/drive/folders/1LNcCluiXxP2_yRsIZG02x72x_6ZFXl8E', 'YA', 'YA', 'YA'],
-      ['JJK-04', 'ALL,MOTHERS', '2026', 'Kemitraan & Apresiasi', 'Pembagian Sarana Ibadah Gratis PT Inti Berkah Sejati (IBS)', 'Program pembagian sarana ibadah gratis dari PT Inti Berkah Sejati khusus bagi jamaah Majelis Ibu-Ibu Al Muttaqin pada Selasa, 15 September 2026 di Musholla Al-Muttaqin.', 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-04-ibs.jpg', 'https://drive.google.com/file/d/12f949spHArembH0zIjjtC3mtzV9-Diqo/view?usp=drivesdk', 'YA', 'YA', 'YA'],
+      ['JJK-02', 'ALL,BROTHERS,SISTERS,MOTHERS,FATHERS,KIDS', '2026', 'Maulid Lintas Generasi', 'Maulid Nabi 1448H/2026M — Talk Show Lintas Generasi & Moresco 05', 'Tema "Menyambung Cinta kepada Rasulullah dari Generasi ke Generasi": Talk Show Sesepuh RT 05, Pemuda Moresco 05 & Ibu-Ibu Majelis, Hadroh Al Muttaqin, Storytelling Kisah Rasul untuk Kids, Mahallul Qiyam & Kembulan.', 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-02-maulid.jpg', 'https://drive.google.com/file/d/1WyBfmA6jqXlAiZh20z3qHXgiWMFZhy7V/view?usp=drivesdk', 'YA', 'YA', 'YA'],
+      ['JJK-03', 'ALL,BROTHERS,FATHERS', '2026', 'Operasional Ramadhan', '14 Program Operasional Ramadhan 2026 & Kader Moresco 05', 'Tarawih, Muadzin, Bilal, Tadarus Ba\'da Ashar, Bukber Harian & Akbar (Nuzulul Qur\'an & Muhasabah), Pengajian Remaja, Pesantren Ramadhan (I\'tikaf, Tahajud, Sahur Bersama), Bangunin Sahur, Hadits Ba\'da Subuh, Imam Rawatib, Kerja Bakti 2x/Pekan, Media Sosmed & Zakat.', 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-03-ramadhan.jpg', 'https://drive.google.com/drive/folders/1LNcCluiXxP2_yRsIZG02x72x_6ZFXl8E', 'YA', 'YA', 'YA'],
+      ['JJK-04', 'ALL,MOTHERS', '2026', 'Kemitraan & Apresiasi', 'Pembagian Sarana Ibadah Gratis PT Inti Berkah Sejati (IBS)', 'Program pembagian sarana ibadah gratis dari PT Inti Berkah Sejati khusus bagi jamaah Majelis Ibu-Ibu Al Muttaqin pada Selasa, 15 September 2026 di Musholla Al-Muttaqin.', 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-04-ibs.jpg', 'https://drive.google.com/file/d/12f949spHArembH0zIjjtC3mtzV9-Diqo/view?usp=drivesdk', 'YA', 'YA', 'YA'],
       ['JJK-05', 'ALL,KIDS', '2023-2025', 'Syiar Seni Islami', 'Festival Marawis Al Muttaqin Junior (Al Washilah) & Tingkat RPTRA', 'Penampilan tim Marawis santri cilik Musholla Al-Muttaqin pada ajang Festival Marawis Al Washilah dan Festival Marawis Tingkat RPTRA.', 'https://drive.google.com/file/d/1MSZLsOOjJlT-E_zCmjkylupE6s06k80f/view?usp=drivesdk', 'https://drive.google.com/drive/folders/1MNuPnFQXdSH4AbiF3bFreKbsmWQJCYV0', 'YA', 'YA', 'YA'],
-      ['JJK-06', 'BROTHERS,SISTERS,KIDS', '2025-2027', 'Pembinaan Rutin', 'Pesantren Ramadhan, Kajian Kitab Dasar & Tahsin Mingguan Remaja', 'Pengajian kitab Safinatunnajah, Aqidatul Awam & Ta\'lim Muta\'allim, Tadarus Ba\'da Ashar, serta program berkelanjutan Absen Ngaji Tahsin Mingguan Remaja menuju Ramadhan 2027.', 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-06-tahsin.jpg', 'https://drive.google.com/drive/folders/1LYxUFtCx8dgF4M_48BastLWxAs9EolPM', 'YA', 'YA', 'YA'],
+      ['JJK-06', 'BROTHERS,SISTERS,KIDS', '2025-2027', 'Pembinaan Rutin', 'Pesantren Ramadhan, Kajian Kitab Dasar & Tahsin Mingguan Remaja', 'Pengajian kitab Safinatunnajah, Aqidatul Awam & Ta\'lim Muta\'allim, Tadarus Ba\'da Ashar, serta program berkelanjutan Absen Ngaji Tahsin Mingguan Remaja menuju Ramadhan 2027.', 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-06-tahsin.jpg', 'https://drive.google.com/drive/folders/1LYxUFtCx8dgF4M_48BastLWxAs9EolPM', 'YA', 'YA', 'YA'],
       ['JJK-07', 'ALL,MOTHERS,FATHERS', '2024-2025', 'Tradisi Majelis', 'Tawaquf Ramadhan 2024–2025 & Silaturahmi Lebaran LMJ 2025', 'Rangkaian penutupan pengajian menjelang Ramadhan (Tawaquf) dan kebersamaan Silaturahmi Lebaran lintas keluarga jamaah Musholla Al-Muttaqin.', 'https://drive.google.com/file/d/1Ncs4J0ZsIbF7w0D-fm9HWEcLlospU5Th/view?usp=drivesdk', 'https://drive.google.com/drive/folders/1MmUGgs4b290wkoTqZcmKXcHk5bCxPJzJ', 'YA', 'YA', 'YA'],
-      ['JJK-08', 'ALL,SISTERS,KIDS', '2024-2026', 'Syiar Sholawat', 'Playlist Resmi Sholawat Majelis Ta\'lim Al Muttaqin', 'Kumpulan audio sholawat resmi Majelis Ta\'lim Al Muttaqin untuk pembiasaan cinta Rasul bagi santri, remaja, dan keluarga.', 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-08-sholawat.jpg', 'https://drive.google.com/file/d/1CY8qAdiR1uQzxxgaIezJYgxfFgfkQqoM/view?usp=drivesdk', 'YA', 'YA', 'YA'],
+      ['JJK-08', 'ALL,SISTERS,KIDS', '2024-2026', 'Syiar Sholawat', 'Playlist Resmi Sholawat Majelis Ta\'lim Al Muttaqin', 'Kumpulan audio sholawat resmi Majelis Ta\'lim Al Muttaqin untuk pembiasaan cinta Rasul bagi santri, remaja, dan keluarga.', 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/jjk-08-sholawat.jpg', 'https://drive.google.com/file/d/1CY8qAdiR1uQzxxgaIezJYgxfFgfkQqoM/view?usp=drivesdk', 'YA', 'YA', 'YA'],
       ['JJK-09', 'BROTHERS,FATHERS', '2024', 'Dokumentasi Prestasi', 'Kebersamaan Tim Bedug Musholla Al-Muttaqin 2024', 'Dokumentasi kekompakan tim bedug pemuda Musholla Al-Muttaqin saat meraih juara pertama tingkat Kecamatan Cengkareng.', 'https://drive.google.com/file/d/1GYddmnJBNQhZ4CxedH1huNUZni85PIx9/view?usp=drivesdk', 'https://drive.google.com/drive/folders/1-9_DWbS-R7pBGJNu0vTZ6yT_SNVKzWoK', 'YA', 'YA', 'YA'],
       ['JJK-10', 'ALL,KIDS', '2026', 'Video Edukasi & Lomba', 'Produk Al Muttaqin — Video Edukasi & Lomba Santri Kids', 'Kumpulan video edukasi islami (Wudhu, Rakaat Sholat, Arah Kiblat, Hewan Qurban, Harakat Hijaiyah, Manasik Haji, 25 Nama Nabi, Bulan Hijriyah) serta dokumentasi Lomba Adzan, Tahsin Al-Alaq, Hafalan Surah Pendek, Mewarnai & Pawai Muharram.', 'https://drive.google.com/file/d/1-CelWXekM6ED0p8L8TaJKANmfSzGyc6O/view?usp=drivesdk', 'https://drive.google.com/drive/folders/1GcOkYxxZYHIJVYH4Oih42uH8Bn4-PBos', 'YA', 'YA', 'YA']
     ]
@@ -627,7 +627,7 @@ function ambilGaleriLintas5Pilar_(ssInduk, forceRefresh) {
   } catch (e) {}
 
   // 6. Produk Studio Realistis Ummahat Series (Mothers) & Qawwam Series (Fathers) — Zero SVG
-  const STUDIO_BASE = 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/merch/';
+  const STUDIO_BASE = 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/merch/';
   const STUDIO_MERCH_ITEMS = [
     { PILAR: 'MOTHERS', KATEGORI: 'PRODUK', JUDUL: 'Totebag Kanvas Premium "Taman Surga Ummahat"', KETERANGAN: 'Kanvas twill ivory bordir emas sage & mauve • Edisi Majelis Ibu-Ibu', GAMBAR_URL: STUDIO_BASE + 'ummahat-01-totebag.jpg', STATUS_VISUAL: 'ILUSTRASI', LINK_TUJUAN: 'al-muttaqin-mothers.html#merchandise' },
     { PILAR: 'MOTHERS', KATEGORI: 'PRODUK', JUDUL: 'Mukena Travel Silky Sage & Pouch Bordir', KETERANGAN: 'Armani silk lembut + pouch resleting mini emas • Zero Face Muslimah', GAMBAR_URL: STUDIO_BASE + 'ummahat-02-mukena.jpg', STATUS_VISUAL: 'ILUSTRASI', LINK_TUJUAN: 'al-muttaqin-mothers.html#merchandise' },
@@ -712,7 +712,7 @@ function cariThumbnailTerbaikDiFolder_(folder, isZeroFacePilar) {
 }
 
 function pilihThumbnailEditorialFallback_(judul, pilar) {
-  const base = 'https://ahmadizzuddinalqosam-bot.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/';
+  const base = 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/';
   const txt = (String(judul || '') + ' ' + String(pilar || '')).toLowerCase();
   if (/sholawat|hadroh|marawis|audio|playlist/.test(txt)) return base + 'jjk-08-sholawat.jpg';
   if (/ibs|hadiah|sarana ibadah|mukena|sajadah|ibu|mothers|sisters|muslimah/.test(txt)) return base + 'jjk-04-ibs.jpg';

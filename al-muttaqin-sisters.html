@@ -619,6 +619,49 @@
     .brand-logo-img { width:44px; height:44px; object-fit:contain; background:#FFFFFF; padding:3px; border:1.5px solid var(--sis-gold); border-radius:12px; flex-shrink:0; }
     .footer-brand-row { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
     .footer-logo-img { width:48px; height:48px; object-fit:contain; flex-shrink:0; }
+  
+    /* === V11 FULL-BLEED CINEMA PHOTO HERO (SISTERS — ZERO FACE EDITORIAL) === */
+    section.hero#top {
+      position: relative;
+      background:
+        linear-gradient(115deg, rgba(28, 42, 35, 0.86) 0%, rgba(44, 64, 54, 0.64) 55%, rgba(28, 42, 35, 0.84) 100%),
+        url('./foto-sisters-hero-v2.jpg') center center / cover no-repeat !important;
+      min-height: 74vh;
+      display: flex;
+      align-items: center;
+      color: #FDFBF7;
+      border-bottom: 1px solid rgba(216, 167, 177, 0.42);
+    }
+    section.hero#top .badge-soft {
+      background: rgba(255, 255, 255, 0.14) !important;
+      color: #FDFBF7 !important;
+      border: 1px solid rgba(216, 167, 177, 0.55) !important;
+      backdrop-filter: blur(8px);
+    }
+    section.hero#top h1 {
+      color: #FFFFFF !important;
+      text-shadow: 0 4px 22px rgba(0, 0, 0, 0.42);
+    }
+    section.hero#top h1 span { color: #F4CED6 !important; }
+    section.hero#top .hero-tagline,
+    section.hero#top .hero-sub { color: rgba(253, 251, 247, 0.93) !important; }
+    section.hero#top .btn-outline-sage {
+      color: #FFFFFF !important;
+      border-color: rgba(255, 255, 255, 0.65) !important;
+      background: rgba(255, 255, 255, 0.10) !important;
+      backdrop-filter: blur(6px);
+    }
+    section.hero#top .arch-card {
+      background: rgba(24, 38, 31, 0.74) !important;
+      border: 1px solid rgba(216, 167, 177, 0.50) !important;
+      backdrop-filter: blur(12px);
+      color: #FDFBF7 !important;
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.38);
+    }
+    section.hero#top .arch-card * { color: #FDFBF7 !important; }
+    section.hero#top .arch-card .arch-title { color: #F4CED6 !important; }
+    section.hero#top .arch-card .dna-row { border-color: rgba(255, 255, 255, 0.16) !important; }
+
   </style>
   <script src="sisters-cms-config.js"></script>
   <script src="ecosystem-nav.js" defer></script>

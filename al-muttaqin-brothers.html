@@ -665,6 +665,33 @@
     .brand-logo-img { width:44px; height:44px; object-fit:contain; background:#FFFFFF; padding:3px; border:1.5px solid var(--bro-gold); border-radius:4px; flex-shrink:0; }
     .footer-brand-row { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
     .footer-logo-img { width:48px; height:48px; object-fit:contain; flex-shrink:0; }
+  
+    /* === V11 FULL-BLEED CINEMA PHOTO HERO (BROTHERS) === */
+    section.hero#top {
+      position: relative;
+      background:
+        linear-gradient(115deg, rgba(8, 18, 28, 0.90) 0%, rgba(14, 42, 36, 0.70) 54%, rgba(8, 18, 28, 0.90) 100%),
+        url('./foto-brothers-hadroh.jpg') center center / cover no-repeat !important;
+      min-height: 74vh;
+      display: flex;
+      align-items: center;
+      color: #F8FAFC;
+      border-bottom: 1px solid rgba(212, 160, 55, 0.35);
+    }
+    section.hero#top h1 {
+      color: #FFFFFF !important;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.52);
+    }
+    section.hero#top h1 span { color: #F2C96B !important; }
+    section.hero#top .hero-tagline,
+    section.hero#top .hero-sub { color: rgba(241, 245, 249, 0.92) !important; }
+    section.hero#top .hero-card {
+      background: rgba(10, 22, 32, 0.74) !important;
+      border: 1px solid rgba(212, 160, 55, 0.45) !important;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.45);
+    }
+
   </style>
   <script src="brothers-cms-config.js"></script>
   <script src="ecosystem-nav.js" defer></script>

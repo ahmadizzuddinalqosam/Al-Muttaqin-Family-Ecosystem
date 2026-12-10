@@ -883,6 +883,288 @@ section.hero-section, section.hero, section#beranda, section#top {
   background-image: url("./foto-musyawarah-aula.jpg?v=20261210v9") !important;
 }
 </style>
+
+<style id="almuttaqin-levelup-styles">
+  .ibadah-section {
+    background: #FFFFFF;
+    padding: 64px 20px;
+    border-top: 1px solid #E5DFD0;
+    border-bottom: 1px solid #E5DFD0;
+  }
+  .ibadah-wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  .ibadah-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 36px;
+  }
+  .ibadah-eyebrow {
+    display: inline-block;
+    background: #FBF5E6;
+    color: #8C6414;
+    border: 1px solid #EBD7A7;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .ibadah-header h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.7rem, 3.2vw, 2.35rem);
+    color: #0C3F2B;
+    margin-bottom: 10px;
+  }
+  .ibadah-header p {
+    color: #525252;
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+  .ibadah-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    align-items: start;
+  }
+  .tool-card {
+    background: #F8F5EB;
+    border: 1px solid #E5DFD0;
+    border-radius: 18px;
+    padding: 26px 24px;
+    box-shadow: 0 6px 22px rgba(18, 90, 62, 0.05);
+  }
+  .tool-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #E5DFD0;
+  }
+  .tool-card-head h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.32rem;
+    color: #125A3E;
+    margin: 0 0 4px;
+  }
+  .tool-card-sub {
+    font-size: 0.84rem;
+    color: #525252;
+    margin: 0;
+  }
+  .hijri-pill {
+    background: #125A3E;
+    color: #FFFFFF;
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .sholat-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .sholat-item {
+    background: #FFFFFF;
+    border: 1px solid #E5DFD0;
+    border-radius: 12px;
+    padding: 12px 10px;
+    text-align: center;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .sholat-item.next-prayer {
+    background: #125A3E;
+    border-color: #125A3E;
+    color: #FFFFFF;
+    box-shadow: 0 6px 16px rgba(18, 90, 62, 0.22);
+  }
+  .sholat-name {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    opacity: 0.82;
+    margin-bottom: 4px;
+  }
+  .sholat-time {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+  .sholat-status {
+    font-size: 0.84rem;
+    color: #3D5A4C;
+    background: #E9F2EE;
+    padding: 10px 14px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .zakat-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .zakat-tab {
+    background: #FFFFFF;
+    border: 1.5px solid #D9D2C0;
+    color: #232323;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 10px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all .2s ease;
+  }
+  .zakat-tab.active {
+    background: #125A3E;
+    border-color: #125A3E;
+    color: #FFFFFF;
+  }
+  .zakat-field {
+    margin-bottom: 12px;
+  }
+  .zakat-field label {
+    display: block;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #232323;
+    margin-bottom: 5px;
+  }
+  .zakat-field input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #D9D2C0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    background: #FFFFFF;
+    color: #232323;
+  }
+  .zakat-field input:focus {
+    outline: none;
+    border-color: #125A3E;
+  }
+  .zakat-result {
+    background: #FFFFFF;
+    border: 1px solid #D9D2C0;
+    border-left: 4px solid #D4A037;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 14px;
+  }
+  .zakat-result-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #525252;
+    font-weight: 700;
+  }
+  .zakat-result-val {
+    font-size: 1.28rem;
+    font-weight: 800;
+    color: #125A3E;
+    margin: 4px 0 6px;
+  }
+  .zakat-result-note {
+    font-size: 0.84rem;
+    color: #525252;
+    line-height: 1.5;
+    margin: 0 0 12px;
+  }
+  .zakat-wa-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: #125A3E;
+    color: #FFFFFF !important;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 11px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+  }
+  .zakat-wa-btn:hover { background: #0C3F2B; }
+
+  .pustaka-section {
+    background: #F8F5EB;
+    padding: 64px 20px;
+  }
+  .pustaka-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+  }
+  .artikel-card {
+    background: #FFFFFF;
+    border: 1px solid #E5DFD0;
+    border-radius: 16px;
+    padding: 22px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-decoration: none;
+    color: #232323;
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  .artikel-card:hover {
+    transform: translateY(-3px);
+    border-color: #125A3E;
+    box-shadow: 0 10px 24px rgba(18, 90, 62, 0.08);
+  }
+  .artikel-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #8C6414;
+    background: #FBF5E6;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    width: fit-content;
+  }
+  .artikel-card h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.12rem;
+    line-height: 1.35;
+    color: #0C3F2B;
+    margin: 0 0 8px;
+  }
+  .artikel-card p {
+    font-size: 0.88rem;
+    color: #525252;
+    line-height: 1.55;
+    margin: 0 0 14px;
+  }
+  .artikel-more {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #125A3E;
+  }
+  @media (max-width: 520px) {
+    .sholat-list { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+
 </head>
 <body>
   <div class="top-brand-bar"></div>
@@ -1148,6 +1430,142 @@ section.hero-section, section.hero, section#beranda, section#top {
 
   <!-- SEKRETARIAT & KEUANGAN -->
   <section id="eco-adaptive-hub" data-eco-pillar="INDUK"></section>
+  
+  <section id="layanan-ibadah" class="ibadah-section" aria-label="Layanan Ibadah Harian Al Muttaqin">
+    <div class="ibadah-wrap">
+      <div class="ibadah-header">
+        <span class="ibadah-eyebrow">Layanan Ibadah Harian • Jakarta Barat</span>
+        <h2>Jadwal Sholat & Kalkulator Zakat Mazhab Syafi'i</h2>
+        <p>Fasilitas harian gratis dari Musholla Al-Muttaqin untuk menemani ibadah keluarga setiap hari, mengacu pada standar waktu Kemenag RI dan fiqih ZISWAF Mazhab Syafi'i.</p>
+      </div>
+      <div class="ibadah-grid">
+        <!-- Jadwal Sholat Otomatis -->
+        <div class="tool-card">
+          <div class="tool-card-head">
+            <div>
+              <h3>Jadwal Sholat Hari Ini</h3>
+              <p class="tool-card-sub" id="sholat-date-label">Jakarta Barat (WIB) • Standar Kemenag RI</p>
+            </div>
+            <span class="hijri-pill" id="sholat-hijri-pill">Kalender Hijriah</span>
+          </div>
+          <div class="sholat-list" id="sholat-grid">
+            <div class="sholat-item" data-prayer="Imsak"><span class="sholat-name">Imsak</span><span class="sholat-time" id="t-Imsak">04:08</span></div>
+            <div class="sholat-item" data-prayer="Fajr"><span class="sholat-name">Subuh</span><span class="sholat-time" id="t-Fajr">04:18</span></div>
+            <div class="sholat-item" data-prayer="Dhuhr"><span class="sholat-name">Dzuhur</span><span class="sholat-time" id="t-Dhuhr">11:51</span></div>
+            <div class="sholat-item" data-prayer="Asr"><span class="sholat-name">Ashar</span><span class="sholat-time" id="t-Asr">15:15</span></div>
+            <div class="sholat-item" data-prayer="Maghrib"><span class="sholat-name">Maghrib</span><span class="sholat-time" id="t-Maghrib">18:01</span></div>
+            <div class="sholat-item" data-prayer="Isha"><span class="sholat-name">Isya</span><span class="sholat-time" id="t-Isha">19:16</span></div>
+          </div>
+          <div class="sholat-status">
+            <span id="sholat-next-info">Menyelaraskan jadwal Kemenag RI...</span>
+            <span id="sholat-source-badge" style="font-weight:700;color:#125A3E">Rawa Buaya, WIB</span>
+          </div>
+        </div>
+
+        <!-- Kalkulator Zakat Mazhab Syafi'i -->
+        <div class="tool-card">
+          <div class="tool-card-head">
+            <div>
+              <h3>Kalkulator Zakat Syafi'i</h3>
+              <p class="tool-card-sub">Zakat Fitrah (2,5 kg beras) & Zakat Mal (nisab 85g emas)</p>
+            </div>
+            <span class="hijri-pill" style="background:#D4A037;color:#1A1A1A">ZISWAF</span>
+          </div>
+          <div class="zakat-tabs" role="tablist">
+            <button type="button" class="zakat-tab active" id="tab-fitrah" onclick="switchZakatTab('fitrah')">Zakat Fitrah</button>
+            <button type="button" class="zakat-tab" id="tab-mal" onclick="switchZakatTab('mal')">Zakat Mal (2,5%)</button>
+          </div>
+
+          <div id="panel-fitrah">
+            <div class="zakat-field">
+              <label for="zf-jiwa">Jumlah Jiwa (Anggota Keluarga)</label>
+              <input type="number" id="zf-jiwa" min="1" value="4" oninput="calcZakatFitrah()">
+            </div>
+            <div class="zakat-field">
+              <label for="zf-harga">Harga Beras yang Dikonsumsi (Rp / kg)</label>
+              <input type="number" id="zf-harga" min="5000" step="500" value="15000" oninput="calcZakatFitrah()">
+            </div>
+            <div class="zakat-result">
+              <div class="zakat-result-label">Kewajiban Zakat Fitrah (Mazhab Syafi'i)</div>
+              <div class="zakat-result-val" id="zf-out-beras">10,0 kg Beras (≈ Rp150.000)</div>
+              <p class="zakat-result-note" id="zf-out-note">Takaran 1 sha' = 2,5 kg beras per jiwa. Dalam Mazhab Syafi'i ditunaikan berupa beras makanan pokok (atau diwakilkan pembelian berasnya melalui panitia ZISWAF).</p>
+              <a id="zf-wa-link" class="zakat-wa-btn" target="_blank" rel="noopener" href="https://wa.me/6285171108518?text=Assalamu'alaikum%20Pengurus%20ZISWAF%20Al%20Muttaqin,%20saya%20ingin%20konsultasi%20penyaluran%20Zakat%20Fitrah.">Konsultasi & Penyaluran ZISWAF via WA</a>
+            </div>
+          </div>
+
+          <div id="panel-mal" style="display:none">
+            <div class="zakat-field">
+              <label for="zm-harta">Total Harta / Tabungan / Emas (Rp, sudah haul 1 thn)</label>
+              <input type="number" id="zm-harta" min="0" step="1000000" value="150000000" oninput="calcZakatMal()">
+            </div>
+            <div class="zakat-field">
+              <label for="zm-emas">Harga Emas Murni 24K Hari Ini (Rp / gram)</label>
+              <input type="number" id="zm-emas" min="500000" step="10000" value="1500000" oninput="calcZakatMal()">
+            </div>
+            <div class="zakat-result">
+              <div class="zakat-result-label">Status & Besaran Zakat Mal (2,5%)</div>
+              <div class="zakat-result-val" id="zm-out-val">Rp3.750.000</div>
+              <p class="zakat-result-note" id="zm-out-note">Nisab 85 gram emas = Rp127.500.000. Harta Anda telah mencapai nisab; wajib zakat 2,5% jika sudah genap 1 tahun Hijriah (haul).</p>
+              <a id="zm-wa-link" class="zakat-wa-btn" target="_blank" rel="noopener" href="https://wa.me/6285171108518?text=Assalamu'alaikum%20Pengurus%20ZISWAF%20Al%20Muttaqin,%20saya%20ingin%20konsultasi%20perhitungan%20Zakat%20Mal.">Konsultasi Dewan Syariah ZISWAF via WA</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pustaka-artikel" class="pustaka-section" aria-label="Pustaka Artikel dan Panduan Ibadah">
+    <div class="ibadah-wrap">
+      <div class="ibadah-header">
+        <span class="ibadah-eyebrow">Pustaka Panduan • Ahlussunnah wal Jama'ah</span>
+        <h2>Pustaka Artikel & Panduan Ibadah Keluarga</h2>
+        <p>Bacaan ringkas, terpercaya, dan praktis merujuk Mazhab Syafi'i yang disusun khusus untuk mendampingi ibadah anak, remaja, ibu, hingga bapak di rumah.</p>
+      </div>
+      <div class="pustaka-grid">
+        <a class="artikel-card" href="panduan-wudhu-mazhab-syafii.html">
+          <div>
+            <span class="artikel-tag">Fiqih Thaharah</span>
+            <h3>Panduan Wudhu Lengkap Mazhab Syafi'i (6 Rukun & Niat Arab)</h3>
+            <p>Urutan 6 rukun wudhu sesuai Safinatun Najah, bacaan niat berharakat, doa setelah wudhu, dan koreksi kesalahan umum.</p>
+          </div>
+          <span class="artikel-more">Baca Panduan →</span>
+        </a>
+        <a class="artikel-card" href="bacaan-ratib-al-athas-al-haddad.html">
+          <div>
+            <span class="artikel-tag">Wirid Aswaja</span>
+            <h3>Keutamaan & Panduan Ratib Al-Athas dan Ratib Al-Haddad</h3>
+            <p>Mengenal penyusun, dzikir inti perlindungan keluarga, waktu utama, dan adab mengamalkan ratib di rumah.</p>
+          </div>
+          <span class="artikel-more">Baca Panduan →</span>
+        </a>
+        <a class="artikel-card" href="panduan-zakat-fitrah-mal-syafii.html">
+          <div>
+            <span class="artikel-tag">Fiqih ZISWAF</span>
+            <h3>Panduan Zakat Fitrah (2,5 kg) & Zakat Mal Mazhab Syafi'i</h3>
+            <p>Ketentuan 1 sha' beras, nisab 85 gram emas, syarat haul 1 tahun Hijriah, serta niat Arab berharakat.</p>
+          </div>
+          <span class="artikel-more">Baca Panduan →</span>
+        </a>
+        <a class="artikel-card" href="panduan-tahsin-alquran-pemula.html">
+          <div>
+            <span class="artikel-tag">Tahsin Al-Qur'an</span>
+            <h3>Panduan Belajar Tahsin Al-Qur'an Pemula & Kelas Cengkareng</h3>
+            <p>Empat fondasi makharijul huruf, tips konsisten 10 menit sehari bagi pekerja/orang tua, dan info kelas Rawa Buaya.</p>
+          </div>
+          <span class="artikel-more">Baca Panduan →</span>
+        </a>
+        <a class="artikel-card" href="panduan-adab-anak-muslim-sehari-hari.html">
+          <div>
+            <span class="artikel-tag">Adab Anak</span>
+            <h3>7 Adab Anak Muslim Sehari-hari di Rumah & Musholla</h3>
+            <p>Pembiasaan adab harian yang lembut tanpa memarahi, lengkap dengan doa masuk musholla dan akses game edukasi.</p>
+          </div>
+          <span class="artikel-more">Baca Panduan →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section id="sekretariat" class="block ivory-bg">
     <div class="container sec-form-grid">
       <div class="info-panel">
@@ -1884,5 +2302,113 @@ section.hero-section, section.hero, section#beranda, section#top {
     if (btnForce) btnForce.addEventListener("click", () => syncEcosystemCMS(true));
     syncEcosystemCMS(false);
   </script>
+
+<script id="almuttaqin-levelup-script">
+(function() {
+  function fmtRp(n) {
+    return 'Rp' + Math.round(n).toLocaleString('id-ID');
+  }
+  window.switchZakatTab = function(tab) {
+    var pf = document.getElementById('panel-fitrah');
+    var pm = document.getElementById('panel-mal');
+    var tf = document.getElementById('tab-fitrah');
+    var tm = document.getElementById('tab-mal');
+    if (!pf || !pm) return;
+    if (tab === 'fitrah') {
+      pf.style.display = 'block'; pm.style.display = 'none';
+      tf.classList.add('active'); tm.classList.remove('active');
+    } else {
+      pf.style.display = 'none'; pm.style.display = 'block';
+      tm.classList.add('active'); tf.classList.remove('active');
+    }
+  };
+  window.calcZakatFitrah = function() {
+    var jiwa = Math.max(1, parseInt(document.getElementById('zf-jiwa').value || '1', 10));
+    var harga = Math.max(0, parseFloat(document.getElementById('zf-harga').value || '15000'));
+    var kg = jiwa * 2.5;
+    var rp = kg * harga;
+    var kgStr = kg.toLocaleString('id-ID', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+    document.getElementById('zf-out-beras').textContent = kgStr + ' kg Beras (≈ ' + fmtRp(rp) + ')';
+    var msg = encodeURIComponent("Assalamu'alaikum Pengurus ZISWAF Al Muttaqin, saya ingin konsultasi Zakat Fitrah untuk " + jiwa + " jiwa (" + kgStr + " kg beras / sekitar " + fmtRp(rp) + ").");
+    document.getElementById('zf-wa-link').href = "https://wa.me/6285171108518?text=" + msg;
+  };
+  window.calcZakatMal = function() {
+    var harta = Math.max(0, parseFloat(document.getElementById('zm-harta').value || '0'));
+    var emas = Math.max(1, parseFloat(document.getElementById('zm-emas').value || '1500000'));
+    var nisab = 85 * emas;
+    var outEl = document.getElementById('zm-out-val');
+    var noteEl = document.getElementById('zm-out-note');
+    var waEl = document.getElementById('zm-wa-link');
+    if (harta >= nisab) {
+      var zakat = harta * 0.025;
+      outEl.textContent = fmtRp(zakat);
+      outEl.style.color = '#125A3E';
+      noteEl.textContent = 'Nisab 85g emas = ' + fmtRp(nisab) + '. Harta Anda telah mencapai nisab; wajib zakat 2,5% apabila sudah genap 1 tahun Hijriah (haul).';
+      waEl.href = "https://wa.me/6285171108518?text=" + encodeURIComponent("Assalamu'alaikum Pengurus ZISWAF Al Muttaqin, saya menghitung Zakat Mal sebesar " + fmtRp(zakat) + " dan ingin konsultasi penyalurannya.");
+    } else {
+      outEl.textContent = 'Belum Wajib Zakat Mal';
+      outEl.style.color = '#8C6414';
+      noteEl.textContent = 'Nisab 85g emas saat ini = ' + fmtRp(nisab) + '. Harta Anda belum mencapai nisab, namun tetap sangat dianjurkan bersedekah atau berinfaq seikhlasnya.';
+      waEl.href = "https://wa.me/6285171108518?text=" + encodeURIComponent("Assalamu'alaikum Pengurus ZISWAF Al Muttaqin, saya ingin bertanya tentang program Infaq/Sedekah Musholla Al-Muttaqin.");
+    }
+  };
+
+  function highlightNextPrayer(timings) {
+    var order = [
+      {k:'Fajr', n:'Subuh'}, {k:'Dhuhr', n:'Dzuhur'},
+      {k:'Asr', n:'Ashar'}, {k:'Maghrib', n:'Maghrib'}, {k:'Isha', n:'Isya'}
+    ];
+    var now = new Date();
+    var curMin = now.getHours() * 60 + now.getMinutes();
+    var next = null;
+    for (var i = 0; i < order.length; i++) {
+      var raw = (timings[order[i].k] || '').slice(0, 5);
+      var parts = raw.split(':');
+      if (parts.length === 2) {
+        var m = parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
+        if (m > curMin) { next = {k: order[i].k, n: order[i].n, t: raw}; break; }
+      }
+    }
+    if (!next) next = {k: 'Fajr', n: 'Subuh (Besok)', t: (timings.Fajr || '04:18').slice(0, 5)};
+    document.querySelectorAll('.sholat-item').forEach(function(el) {
+      el.classList.toggle('next-prayer', el.getAttribute('data-prayer') === next.k);
+    });
+    var info = document.getElementById('sholat-next-info');
+    if (info) info.textContent = 'Waktu berikutnya: ' + next.n + ' (' + next.t + ' WIB)';
+  }
+
+  function loadPrayerTimes() {
+    var fallback = {Imsak:'04:08', Fajr:'04:18', Dhuhr:'11:51', Asr:'15:15', Maghrib:'18:01', Isha:'19:16'};
+    var todayStr = new Date().toLocaleDateString('id-ID', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+    var dateEl = document.getElementById('sholat-date-label');
+    if (dateEl) dateEl.textContent = todayStr + ' • Jakarta Barat (Kemenag RI)';
+    var api = 'https://api.aladhan.com/v1/timingsByCity?city=Jakarta&country=Indonesia&method=20';
+    fetch(api).then(function(r){ return r.json(); }).then(function(j) {
+      if (j && j.data && j.data.timings) {
+        var t = j.data.timings;
+        ['Imsak','Fajr','Dhuhr','Asr','Maghrib','Isha'].forEach(function(k) {
+          var el = document.getElementById('t-' + k);
+          if (el && t[k]) el.textContent = t[k].slice(0, 5);
+        });
+        if (j.data.date && j.data.date.hijri) {
+          var h = j.data.date.hijri;
+          var hp = document.getElementById('sholat-hijri-pill');
+          if (hp) hp.textContent = h.day + ' ' + h.month.en + ' ' + h.year + ' H';
+        }
+        highlightNextPrayer(t);
+      } else {
+        highlightNextPrayer(fallback);
+      }
+    }).catch(function() {
+      highlightNextPrayer(fallback);
+    });
+  }
+
+  calcZakatFitrah();
+  calcZakatMal();
+  loadPrayerTimes();
+})();
+</script>
+
 </body>
 </html>

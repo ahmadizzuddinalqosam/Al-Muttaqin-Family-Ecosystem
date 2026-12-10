@@ -7,16 +7,16 @@
   <meta name="description" content="Portal Induk Resmi Majelis Ta'lim Al Muttaqin (Mazhab Syafi'i – Ahlussunnah wal Jama'ah). Menyatukan 5 Pilar Pembinaan Keluarga: Al Muttaqin Kids, Brothers, Sisters, Mothers, dan Fathers." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Al Muttaqin Family Ecosystem — Satu Rumah Pembinaan, Lima Pilar Keluarga" />
-  <meta property="og:description" content="Portal Induk Majelis Ta'lim Al Muttaqin: 5 Pilar Pembinaan Keluarga, Standar Buku ISO A5, 9 Dewan Asatidz & 4 Gerbang QC." />
+  <meta property="og:description" content="Satu rumah, lima pintu — semua buku panduan Ramadhan, jadwal kajian, dan kegiatan anak sampai orang tua di Majelis Ta'lim Al Muttaqin." />
   <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
   <link rel="icon" type="image/png" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- Master Brand Guidelines V2.1 Harmonized Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Noto+Naskh+Arabic:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Master Brand Guidelines V2.2 Top-Tier Typography (2 Latin + 1 Arabic) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      /* 4 Universal Anchor Colors — Master Brand Guidelines V2.1 (45-25-15-10-5) */
+      /* 4 Universal Anchor Colors — Master Brand Guidelines V2.2 (45-25-15-10-5) */
       --mtm-ivory:          #F8F5EB;   /* 45% Kanvas Hangat & Header 15% */
       --mtm-ivory-deep:     #F1EBDC;   /* Permukaan Sekunder Hangat */
       --mtm-emerald:        #125A3E;   /* 25% Muttaqin Deep Emerald */
@@ -522,6 +522,25 @@ section#beranda.hero-section .btn-outline:hover {
   background: rgba(255, 255, 255, 0.22) !important;
 }
 
+
+/* V3 Top-Tier Audit Upgrade: Single-Family 24x24 Lucide Icon System & Layperson Polish */
+.ico-24 {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: -2px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ico-24-lg { width: 20px; height: 20px; vertical-align: -4px; }
+.mobile-toggle { display: none; align-items: center; justify-content: center; }
+@media (max-width: 860px) { .mobile-toggle { display: inline-flex; } }
+.cms-sync-hidden { display: none !important; }
+
 </style>
 </head>
 <body>
@@ -533,7 +552,7 @@ section#beranda.hero-section .btn-outline:hover {
     <div class="container eco-switcher-inner">
       <span class="eco-switcher-label">Al Muttaqin Family Ecosystem</span>
       <div class="eco-switcher-links">
-        <span class="eco-pill current" aria-current="page">🏛️ Portal Induk</span>
+        <span class="eco-pill current" aria-current="page" style="gap:6px;"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg> Portal Induk</span>
         <a class="eco-pill" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" target="_blank" rel="noopener">Kids ↗</a>
         <a class="eco-pill" href="al-muttaqin-brothers.html">Brothers</a>
         <a class="eco-pill" href="al-muttaqin-sisters.html">Sisters</a>
@@ -553,7 +572,7 @@ section#beranda.hero-section .btn-outline:hover {
           <span class="brand-tag">Portal Induk 5 Pilar Pembinaan Keluarga</span>
         </div>
       </a>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu">☰</button>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu"><svg class="ico-24 ico-24-lg" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#beranda">Beranda</a></li>
         <li><a href="#lima-pilar">5 Pilar</a></li>
@@ -575,10 +594,10 @@ section#beranda.hero-section .btn-outline:hover {
 
     <div class="container hero-grid">
       <div>
-        <div class="kicker-pill mono-label" id="heroKicker">Portal Induk Resmi • Mazhab Syafi'i – Aswaja</div>
+        <div class="kicker-pill mono-label" id="heroKicker">Majelis Ta'lim Al Muttaqin • Rawa Buaya, Jakarta Barat</div>
         <h1 class="hero-title"><span id="heroTitle1">Satu Rumah Pembinaan,</span><br/><em id="heroTitle2">Lima Pilar Keluarga.</em></h1>
         <p class="hero-desc" id="heroDesc">
-          <strong>Al Muttaqin Family Ecosystem</strong> adalah pintu masuk terpadu seluruh lini pembinaan di bawah naungan <strong>Majelis Ta'lim Al Muttaqin</strong> — menyatukan pendidikan anak usia dini, kaderisasi remaja putra &amp; putri, kajian ibu-ibu (<em>Ummahat Al-Muttaqin</em>), dan pengajian bapak-bapak (<em>Rijalul Muttaqin</em>) dalam satu sanad keilmuan dan standar publikasi ISO A5.
+          Satu rumah, lima pintu—semua buku panduan, jadwal kajian, dan kegiatan anak sampai orang tua di <strong>Majelis Ta'lim Al Muttaqin</strong> sekarang cukup dibuka lewat satu link di HP, gratis tanpa instal aplikasi.
         </p>
         <div class="hero-actions">
           <a href="#lima-pilar" class="btn btn-emerald">Masuk ke 5 Pilar →</a>
@@ -587,9 +606,9 @@ section#beranda.hero-section .btn-outline:hover {
           <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="btn btn-outline">Portal Kids ↗</a>
         </div>
         <div class="hero-trust-row">
-          <span class="trust-chip">Standar Buku ISO A5 &amp; Khat LPMQ</span>
-          <span class="trust-chip">9 Dewan Asatidz • 4 Gerbang QC</span>
-          <span class="trust-chip">Child-Safe &amp; Zero Ads</span>
+          <span class="trust-chip"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Gratis &amp; Tanpa Instal Aplikasi</span>
+          <span class="trust-chip"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Terpisah Rapi Sesuai Usia &amp; Adab</span>
+          <span class="trust-chip"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Siap Pakai Ramadhan &amp; Bebas Iklan</span>
         </div>
       </div>
 
@@ -614,19 +633,63 @@ section#beranda.hero-section .btn-outline:hover {
     </div>
   </section>
 
+<!-- EDITORIAL REAL PHOTOGRAPHY GALLERY V2 -->
+<section id="dokumentasi-asli" style="background:var(--mtm-white);padding:68px 20px;border-top:1px solid rgba(148,163,184,0.18);">
+  <div style="max-width:1140px;margin:0 auto;">
+    <div style="max-width:740px;margin:0 auto 38px;text-align:center;">
+      <div style="display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--mtm-emerald);margin-bottom:10px;">DOKUMENTASI NYATA MUSHOLLA AL-MUTTAQIN</div>
+      <h2 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);font-weight:800;line-height:1.22;color:var(--mtm-charcoal);">Wajah Asli Ekosistem Keluarga Al-Muttaqin</h2>
+      <p style="margin:0;font-size:15px;line-height:1.68;color:#475569;">Dokumentasi langsung dari Musholla Al-Muttaqin, Jl. H. Djairi RT 005/002, Rawa Buaya—menyatukan jamaah, pengurus, dan generasi muda dalam satu atap.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:24px;">
+      
+      <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
+        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
+          <img src="./foto-fathers-jamaah.jpg" alt="Jamaah dan pengurus di dalam Musholla Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Musholla Al-Muttaqin</span>
+        </div>
+        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
+          <div style="font-size:16px;font-weight:700;color:var(--mtm-charcoal);line-height:1.35;">Kebersamaan Jamaah di Musholla Al-Muttaqin</div>
+          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#475569;">Potret asli kebersamaan pengurus, ustadz, dan jamaah di dalam ruang Musholla Al-Muttaqin, Jl. H. Djairi RT 005/002.</p>
+        </figcaption>
+      </figure>
+      <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
+        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
+          <img src="./foto-musyawarah-aula.jpg" alt="Rapat gabungan lintas generasi di aula Musholla Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Musyawarah</span>
+        </div>
+        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
+          <div style="font-size:16px;font-weight:700;color:var(--mtm-charcoal);line-height:1.35;">Rapat Gabungan & Sinergi Lintas Pilar</div>
+          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#475569;">Konsolidasi DKM, Remaja, dan jamaah di aula Musholla untuk menjaga kesinambungan program.</p>
+        </figcaption>
+      </figure>
+      <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
+        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
+          <img src="./foto-silaturahmi-majelis.jpg" alt="Silaturahmi dan halaqah Majelis Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Silaturahmi</span>
+        </div>
+        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
+          <div style="font-size:16px;font-weight:700;color:var(--mtm-charcoal);line-height:1.35;">Halaqah & Silaturahmi Majelis</div>
+          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#475569;">Tradisi duduk bersama dan silaturahmi hangat yang menjadi ruh kekeluargaan Al-Muttaqin.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
   <!-- ZONA 2B: DIREKTORI 5 PILAR EKOSISTEM -->
   <div id="eco-custom-blocks" data-eco-pillar="INDUK"></div>
   <section id="lima-pilar" class="block ivory-bg">
     <div class="container">
       <div class="sec-head">
         <div>
-          <span class="mono-label" style="color:var(--mtm-emerald);">Arsitektur Endorsed Branded House • 5 Lini Pembinaan</span>
+          <span class="mono-label" style="color:var(--mtm-emerald);">5 Pintu Keluarga • Sesuai Usia &amp; Adab</span>
           <h2 class="sec-title">Direktori 5 Pilar Majelis Ta'lim Al Muttaqin</h2>
-          <p class="sec-sub">Setiap kartu pilar membawa identitas warna resminya sesuai <em>Master Brand Guidelines V2.1</em>. Klik portal yang sudah aktif untuk masuk ke ruang belajar masing-masing jenjang.</p>
+          <p class="sec-sub">Pilih pintu sesuai jenjang keluarga Anda untuk langsung membuka jadwal kajian, buku pegangan, dan kegiatan rutin masing-masing.</p>
         </div>
         <div class="filter-bar" id="pilarFilter">
-          <button class="filter-btn active" data-f="ALL">Semua (5 Pilar LIVE)</button>
-          <button class="filter-btn" data-f="LIVE">Live Aktif</button>
+          <button class="filter-btn active" data-f="ALL">Semua 5 Pintu</button>
+          <button class="filter-btn" data-f="LIVE">Siap Dibuka</button>
         </div>
       </div>
       <div class="pillars-grid" id="pillarsGrid"></div>
@@ -638,9 +701,9 @@ section#beranda.hero-section .btn-outline:hover {
     <div class="container">
       <div class="sec-head">
         <div>
-          <span class="mono-label" style="color:var(--mtm-emerald);">Sorotan Karya &amp; Publikasi • Majelis Al-Muttaqin Press</span>
+          <span class="mono-label" style="color:var(--mtm-emerald);">Buku Pegangan &amp; Karya Cetak Resmi</span>
           <h2 class="sec-title">Rilisan Terbaru Lintas Pilar</h2>
-          <p class="sec-sub">Seluruh modul buku dicetak dalam format baku <strong>ISO A5 (148 × 210 mm)</strong> dengan khat Arab standar LPMQ Kemenag RI tanpa transliterasi Latin. Klik gambar untuk memperbesar.</p>
+          <p class="sec-sub">Buku saku pengajian, panduan tahsin, dan kumpulan wirid yang disusun rapi serta mudah dibaca di rumah maupun di musholla. Klik gambar untuk memperbesar.</p>
         </div>
       </div>
       <div class="releases-grid" id="releasesGrid"></div>
@@ -649,8 +712,8 @@ section#beranda.hero-section .btn-outline:hover {
       <div style="margin-top:38px;padding-top:30px;border-top:1.5px solid var(--mtm-border);">
         <div class="sec-head" style="margin-bottom:14px;">
           <div>
-            <span class="mono-label" style="color:var(--mtm-emerald);">Showcase Visual &amp; Contoh Produk Lintas Pilar • Auto-Sync Google Drive</span>
-            <h3 style="font-family:var(--font-display);font-size:1.55rem;color:var(--mtm-charcoal);margin-top:4px;">Galeri Cover, Poster &amp; Contoh Produk 5 Pilar</h3>
+            <span class="mono-label" style="color:var(--mtm-emerald);">Karya Cetak &amp; Poster Resmi 5 Pilar</span>
+            <h3 style="font-family:var(--font-display);font-size:1.55rem;color:var(--mtm-charcoal);margin-top:4px;">Galeri Sampul Buku &amp; Poster Resmi</h3>
           </div>
           <div class="filter-bar" id="galeriFilter">
             <button class="filter-btn active" data-g="ALL">Semua</button>
@@ -661,9 +724,7 @@ section#beranda.hero-section .btn-outline:hover {
             <button class="filter-btn" data-g="FATHERS">Fathers</button>
           </div>
         </div>
-        <div class="ilus-notice-bar">
-          <strong>Keterangan Visual &amp; Produk:</strong> Kartu berlabel <strong>Ilustrasi • Belum Final</strong> merupakan visual konsep/simulasi awal dan akan otomatis berganti menjadi <strong>Final ✓</strong> begitu foto atau desain produksi resmi tersedia di Google Drive. Klik gambar mana saja untuk memperbesar.
-        </div>
+
         <div class="galeri-grid" id="galeriGrid"></div>
         <div id="galeriMoreWrap" style="text-align:center;margin-top:18px;"></div>
       </div>
@@ -671,7 +732,7 @@ section#beranda.hero-section .btn-outline:hover {
       <!-- Sonic Branding & 4 Pagar Adab Syar'i -->
       <div class="grid-2" style="margin-top:30px;">
         <div class="info-panel">
-          <span class="mono-label" style="color:var(--mtm-emerald);">Sonic Branding • Audio Resmi Majelis</span>
+          <span class="mono-label" style="color:var(--mtm-emerald);">Audio Resmi Majelis</span>
           <h3 style="font-size:1.12rem;color:var(--mtm-charcoal);margin:6px 0 8px;">Mars Majelis &amp; Jingle Al Muttaqin Kids</h3>
           <p style="font-size:0.86rem;color:var(--mtm-muted);margin-bottom:14px;">
             Seluruh kegiatan resmi, PHBI, wisuda santri, dan konten digital dipersatukan oleh dua identitas audio resmi yang telah diproduksi oleh Biro Publikasi &amp; Media:
@@ -683,7 +744,7 @@ section#beranda.hero-section .btn-outline:hover {
         </div>
 
         <div class="info-panel">
-          <span class="mono-label" style="color:var(--mtm-emerald);">Protokol Etika • Master Brand Guidelines V2.1</span>
+          <span class="mono-label" style="color:var(--mtm-emerald);">Komitmen Adab &amp; Kenyamanan Jamaah</span>
           <h3 style="font-size:1.12rem;color:var(--mtm-charcoal);margin:6px 0 8px;">4 Pagar Adab Syar'i Lintas Pilar</h3>
           <ul class="adab-list">
             <li><strong>1. Zero Ikhtilat Policy:</strong> Pemisahan ruang kegiatan dan dokumentasi secara mutlak antara lini putra (<em>Brothers</em>) dan putri (<em>Sisters</em>).</li>
@@ -701,10 +762,10 @@ section#beranda.hero-section .btn-outline:hover {
     <div class="container">
       <div class="sec-head" style="margin-bottom:18px;">
         <div>
-          <span class="mono-label" style="color:var(--mtm-gold-soft);">Otoritas Keilmuan &amp; Tata Kelola • 4 Gerbang Quality Control</span>
+          <span class="mono-label" style="color:var(--mtm-gold-soft);">Pembimbing &amp; Pengawal Keilmuan</span>
           <h2 class="sec-title" style="color:var(--mtm-white);">9 Dewan Asatidz &amp; Pengawal Sanad Keilmuan</h2>
           <p class="sec-sub" style="color:#DCECE3;">
-            Setiap buku ISO A5, materi kajian, dan publikasi web melewati 4 Gerbang QC: <strong>Gate 1</strong> Tashih Syar'i (Mazhab Syafi'i–Aswaja), <strong>Gate 2</strong> Visual &amp; Pracetak A5, <strong>Gate 3</strong> Pedagogi &amp; Keterbacaan, serta <strong>Gate 4</strong> Digital Web &amp; Pengesahan Pembina.
+            Seluruh buku pegangan dan materi kajian diperiksa secara bertahap oleh Dewan Asatidz (Mazhab Syafi'i–Aswaja) agar sanad keilmuannya terjaga, bahasanya mudah dicerna, dan nyaman dibaca semua usia.
           </p>
         </div>
       </div>
@@ -762,49 +823,7 @@ section#beranda.hero-section .btn-outline:hover {
 
   <!-- ZONA 3B: FOOTER KOHL CHARCOAL -->
   
-<!-- EDITORIAL REAL PHOTOGRAPHY GALLERY V2 -->
-<section id="dokumentasi-asli" style="background:#F8F6F1;padding:68px 20px;border-top:1px solid rgba(148,163,184,0.18);">
-  <div style="max-width:1140px;margin:0 auto;">
-    <div style="max-width:740px;margin:0 auto 38px;text-align:center;">
-      <div style="display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#0F5132;margin-bottom:10px;">DOKUMENTASI NYATA MUSHOLLA AL-MUTTAQIN</div>
-      <h2 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);font-weight:800;line-height:1.22;color:#0F172A;">Wajah Asli Ekosistem Keluarga Al-Muttaqin</h2>
-      <p style="margin:0;font-size:15px;line-height:1.68;color:#475569;">Dokumentasi langsung dari Musholla Al-Muttaqin, Jl. H. Djairi RT 005/002, Rawa Buaya—menyatukan jamaah, pengurus, dan generasi muda dalam satu atap.</p>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:24px;">
-      
-      <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
-        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-fathers-jamaah.jpg" alt="Jamaah dan pengurus di dalam Musholla Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
-          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Musholla Al-Muttaqin</span>
-        </div>
-        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
-          <div style="font-size:16px;font-weight:700;color:#0F172A;line-height:1.35;">Kebersamaan Jamaah di Musholla Al-Muttaqin</div>
-          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#475569;">Potret asli kebersamaan pengurus, ustadz, dan jamaah di dalam ruang Musholla Al-Muttaqin, Jl. H. Djairi RT 005/002.</p>
-        </figcaption>
-      </figure>
-      <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
-        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-musyawarah-aula.jpg" alt="Rapat gabungan lintas generasi di aula Musholla Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
-          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Musyawarah</span>
-        </div>
-        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
-          <div style="font-size:16px;font-weight:700;color:#0F172A;line-height:1.35;">Rapat Gabungan & Sinergi Lintas Pilar</div>
-          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#475569;">Konsolidasi DKM, Remaja, dan jamaah di aula Musholla untuk menjaga kesinambungan program.</p>
-        </figcaption>
-      </figure>
-      <figure style="margin:0;background:#FFFFFF;border:1px solid rgba(148,163,184,0.22);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
-        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-silaturahmi-majelis.jpg" alt="Silaturahmi dan halaqah Majelis Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
-          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.20);">Silaturahmi</span>
-        </div>
-        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
-          <div style="font-size:16px;font-weight:700;color:#0F172A;line-height:1.35;">Halaqah & Silaturahmi Majelis</div>
-          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#475569;">Tradisi duduk bersama dan silaturahmi hangat yang menjadi ruh kekeluargaan Al-Muttaqin.</p>
-        </figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -819,18 +838,18 @@ section#beranda.hero-section .btn-outline:hover {
             </div>
           </div>
           <p style="font-size:0.82rem;color:#C6D0CA;">
-            Portal Induk <strong>Al Muttaqin Family Ecosystem</strong> — Berpedoman pada <em>Master Brand &amp; Visual Identity Guidelines V2.1</em> dan Manhaj Mazhab Syafi'i – Ahlussunnah wal Jama'ah.
+            Portal Induk <strong>Al Muttaqin Family Ecosystem</strong> — Satu rumah pembinaan keluarga lintas generasi di bawah naungan Majelis Ta'lim Al Muttaqin (Mazhab Syafi'i – Ahlussunnah wal Jama'ah).
           </p>
         </div>
 
         <div>
           <h4 style="color:var(--mtm-gold-soft);margin-bottom:8px;font-size:0.95rem;">Navigasi 5 Pilar</h4>
           <ul class="footer-links" id="footerPilarLinks">
-            <li><a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">1. Al Muttaqin Kids (LIVE v8.5) ↗</a></li>
-            <li><a href="al-muttaqin-brothers.html">2. Al Muttaqin Brothers (LIVE v1.2) ↗</a></li>
-            <li><a href="al-muttaqin-sisters.html">3. Al Muttaqin Sisters (LIVE v1.2) ↗</a></li>
-            <li><a href="al-muttaqin-mothers.html">4. Al Muttaqin Mothers (LIVE v2.5) ↗</a></li>
-            <li><a href="al-muttaqin-fathers.html">5. Al Muttaqin Fathers (LIVE v2.6) ↗</a></li>
+            <li><a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">1. Al Muttaqin Kids ↗</a></li>
+            <li><a href="al-muttaqin-brothers.html">2. Al Muttaqin Brothers</a></li>
+            <li><a href="al-muttaqin-sisters.html">3. Al Muttaqin Sisters</a></li>
+            <li><a href="al-muttaqin-mothers.html">4. Al Muttaqin Mothers</a></li>
+            <li><a href="al-muttaqin-fathers.html">5. Al Muttaqin Fathers</a></li>
           </ul>
         </div>
 
@@ -845,7 +864,7 @@ section#beranda.hero-section .btn-outline:hover {
         </div>
       </div>
       <div style="text-align:center;font-size:0.78rem;color:#A9B5AE;padding-top:18px;">
-        <div class="cms-footer-bar">&copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Al Muttaqin Family Ecosystem v2.9 Full-Sync 5 Pilar • <span id="cmsSyncBadge">Mode Data Bawaan (Siap CMS Sheets)</span> • <button type="button" id="btnForceCmsRefresh" class="cms-refresh-btn">↻ Segarkan CMS</button></div>
+        <div class="cms-footer-bar">&copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Musholla Al-Muttaqin, Rawa Buaya, Jakarta Barat <span id="cmsSyncBadge" class="cms-sync-hidden"></span><button type="button" id="btnForceCmsRefresh" class="cms-sync-hidden"></button></div>
       </div>
     </div>
   </footer>
@@ -916,7 +935,7 @@ section#beranda.hero-section .btn-outline:hover {
       if (!modal || !box || !item) return;
       const fin = isFinalVisual(item.vis, item.kategori);
       const ribbonCls = fin ? "is-final" : "is-ilus";
-      const ribbonTxt = fin ? "Visual / Cover Final ✓" : "Ilustrasi • Belum Final";
+      const ribbonTxt = fin ? "Visual / Cover Final Resmi" : "Ilustrasi • Belum Final";
       const ilusNote = fin ? "" : `<div class="ilus-notice-bar" style="margin:12px 0;"><strong>Catatan Visual (Ilustrasi):</strong> Gambar ini masih berupa <strong>ilustrasi / simulasi konsep (belum final)</strong> dan akan otomatis diperbarui setelah foto atau desain produksi resmi tersedia di Google Drive.</div>`;
       const imgUrl = normalizeDriveImg(item.img);
       box.innerHTML = `
@@ -1124,10 +1143,11 @@ section#beranda.hero-section .btn-outline:hover {
     function renderReleases() {
       const el = document.getElementById("releasesGrid");
       if (!el) return;
-      el.innerHTML = RELEASES.map((r, idx) => {
+      el.innerHTML = RELEASES.map((r, idx) => Object.assign({ _origIdx: idx }, r)).filter(r => isFinalVisual(r.vis, "BUKU")).map((r) => {
+        const idx = r._origIdx;
         const fin = isFinalVisual(r.vis, "BUKU");
         const visBadge = fin
-          ? `<span class="vis-ribbon is-final">Final ✓</span>`
+          ? `<span class="vis-ribbon is-final">Final Resmi</span>`
           : `<span class="vis-ribbon is-ilus">Ilustrasi • Belum Final</span>`;
         const thumbHtml = r.img ? `
           <div class="release-thumb-wrap" onclick="openReleasePreview(${idx})">
@@ -1226,8 +1246,9 @@ section#beranda.hero-section .btn-outline:hover {
     let showAllGaleri = false;
 
     function updateGaleriFilterCounts() {
-      const counts = { ALL: GALERI_ITEMS.length, KIDS: 0, BROTHERS: 0, SISTERS: 0, MOTHERS: 0, FATHERS: 0 };
-      GALERI_ITEMS.forEach(g => {
+      const finalItems = GALERI_ITEMS.filter(g => isFinalVisual(g.vis, g.kategori));
+      const counts = { ALL: finalItems.length, KIDS: 0, BROTHERS: 0, SISTERS: 0, MOTHERS: 0, FATHERS: 0 };
+      finalItems.forEach(g => {
         const p = String(g.pilar || "").toUpperCase();
         if (counts[p] !== undefined) counts[p]++;
       });
@@ -1245,10 +1266,10 @@ section#beranda.hero-section .btn-outline:hover {
       const el = document.getElementById("galeriGrid");
       const moreWrap = document.getElementById("galeriMoreWrap");
       if (!el) return;
-      const indexed = GALERI_ITEMS.map((g, i) => Object.assign({ _idx: i }, g));
+      const indexed = GALERI_ITEMS.map((g, i) => Object.assign({ _idx: i }, g)).filter(g => isFinalVisual(g.vis, g.kategori));
       const fullList = curGalFilter === "ALL" ? indexed : indexed.filter(g => String(g.pilar || "").toUpperCase() === curGalFilter);
       if (!fullList.length) {
-        el.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:24px;background:var(--mtm-ivory);border:1px dashed var(--mtm-border);border-radius:12px;color:var(--mtm-muted);font-size:0.86rem;">Belum ada showcase visual untuk pilar ini — akan tampil otomatis begitu produksi masuk ke Google Sheets / Drive.</div>`;
+        el.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:24px;background:var(--mtm-ivory);border:1px dashed var(--mtm-border);border-radius:12px;color:var(--mtm-muted);font-size:0.86rem;">Karya cetak resmi untuk pilar ini sedang disiapkan dan akan segera hadir di sini.</div>`;
         if (moreWrap) moreWrap.innerHTML = "";
         return;
       }
@@ -1257,7 +1278,7 @@ section#beranda.hero-section .btn-outline:hover {
       el.innerHTML = list.map(g => {
         const fin = isFinalVisual(g.vis, g.kategori);
         const visBadge = fin
-          ? `<span class="vis-ribbon is-final">Final ✓</span>`
+          ? `<span class="vis-ribbon is-final">Final Resmi</span>`
           : `<span class="vis-ribbon is-ilus">Ilustrasi • Belum Final</span>`;
         return `
         <article class="galeri-card">
@@ -1458,8 +1479,8 @@ section#beranda.hero-section .btn-outline:hover {
         if (badge) {
           const hasPeta = data.syncMeta && data.syncMeta.masterPetaConnected;
           badge.textContent = hasPeta
-            ? "Auto-Sync 5 Pilar + Master Peta Drive Aktif ✓"
-            : "Auto-Sync Google Sheets CMS 5 Pilar Aktif ✓";
+            ? "Auto-Sync 5 Pilar + Master Peta Drive Aktif Resmi"
+            : "Auto-Sync Google Sheets CMS 5 Pilar Aktif Resmi";
         }
       } catch (err) {
         console.info("CMS Ecosystem fallback ke data bawaan v2.8:", err.message);

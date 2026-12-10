@@ -48,12 +48,12 @@
   };
 
   const THEMES = {
-    INDUK:    { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#125A3E', accent: '#B07D18', border: 'rgba(18,90,62,0.16)', radius: '14px', fontHead: "'Cinzel', serif", eyebrow: 'Rekam Jejak Nyata 5 Pilar • Auto-Sync CMS', title: 'Prestasi, Kegiatan Lintas Generasi & Pustaka Kitab', subtitle: 'Terhubung otomatis ke Pusat Data Google Sheets & Drive Majelis Ta\'lim Al Muttaqin.' },
-    KIDS:     { bg: '#F4FBF6', cardBg: '#FFFFFF', primary: '#0F6B3E', accent: '#B45309', border: '#D1FAE5', radius: '20px', fontHead: "inherit", eyebrow: '✨ Jejak Seru & Pustaka Santri • Auto-Sync', title: 'Kegiatan Nyata & Syiar Santri Al Muttaqin Kids', subtitle: 'Update otomatis dari Pusat Data Majelis — dari panggung Marawis hingga Pesantren Ramadhan!' },
-    BROTHERS: { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#0B6B3A', accent: '#B07D18', border: 'rgba(30,41,59,0.18)', radius: '4px', fontHead: "'Montserrat', sans-serif", eyebrow: 'Rekam Jejak Pemuda & Moresco 05 • Auto-Sync', title: 'Prestasi, Program Ramadhan & Pustaka Kitab Brothers', subtitle: 'Seluruh data kegiatan, prestasi & kitab PDF diperbarui otomatis dari Pusat Data Majelis.' },
+    INDUK:    { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#125A3E', accent: '#B07D18', border: 'rgba(18,90,62,0.16)', radius: '14px', fontHead: "'Cinzel', serif", eyebrow: 'Rekam Jejak Nyata 5 Pilar • Arsip Resmi Majelis', title: 'Prestasi, Kegiatan Lintas Generasi & Pustaka Kitab', subtitle: 'Terhubung otomatis ke Pusat Data Google Sheets & Drive Majelis Ta\'lim Al Muttaqin.' },
+    KIDS:     { bg: '#F4FBF6', cardBg: '#FFFFFF', primary: '#0F6B3E', accent: '#B45309', border: '#D1FAE5', radius: '20px', fontHead: "inherit", eyebrow: '✨ Jejak Seru & Pustaka Santri • Arsip Resmi', title: 'Kegiatan Nyata & Syiar Santri Al Muttaqin Kids', subtitle: 'Dokumentasi nyata kegiatan santri — dari panggung Marawis hingga Pesantren Ramadhan.' },
+    BROTHERS: { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#0B6B3A', accent: '#B07D18', border: 'rgba(30,41,59,0.18)', radius: '4px', fontHead: "'Montserrat', sans-serif", eyebrow: 'Rekam Jejak Pemuda & Moresco 05 • Arsip Resmi', title: 'Prestasi, Program Ramadhan & Pustaka Kitab Brothers', subtitle: 'Seluruh data kegiatan, prestasi & kitab PDF diperbarui otomatis dari Pusat Data Majelis.' },
     SISTERS:  { bg: '#FFFFFF', cardBg: '#FAF7F5', primary: '#4A7C59', accent: '#A66374', border: 'rgba(216,167,177,0.45)', radius: '16px', fontHead: "'Playfair Display', serif", eyebrow: 'Rekam Jejak Keputrian • 100% Zero Face Policy', title: 'Program Ramadhan, Kolaborasi & Pustaka Kitab Sisters', subtitle: 'Tersinkron otomatis dari Pusat Data Majelis dengan perlindungan privasi Zero Face Muslimah.' },
     MOTHERS:  { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#2F523A', accent: '#B07D18', border: 'rgba(74,124,89,0.2)', radius: '16px', fontHead: "'Playfair Display', serif", eyebrow: 'Rekam Jejak Ummahat • 100% Zero Face Muslimah', title: 'Kemitraan, Tradisi Majelis & Pustaka Kitab Ummahat', subtitle: 'Tersinkron otomatis dari Pusat Data Majelis Ta\'lim Al Muttaqin.' },
-    FATHERS:  { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#125A3E', accent: '#B07D18', border: 'rgba(18,90,62,0.2)', radius: '2px', fontHead: "'Cinzel', serif", eyebrow: 'Rekam Jejak Khidmat • Auto-Sync CMS', title: 'Khidmat Imam, Prestasi & Pustaka Kitab Rijalul Muttaqin', subtitle: 'Terhubung otomatis ke Pusat Data Google Sheets & Drive Musholla Al-Muttaqin.' }
+    FATHERS:  { bg: '#FFFFFF', cardBg: '#F8F5EB', primary: '#125A3E', accent: '#B07D18', border: 'rgba(18,90,62,0.2)', radius: '2px', fontHead: "'Cinzel', serif", eyebrow: 'Rekam Jejak Khidmat • Arsip Resmi Majelis', title: 'Khidmat Imam, Prestasi & Pustaka Kitab Rijalul Muttaqin', subtitle: 'Terhubung otomatis ke Pusat Data Google Sheets & Drive Musholla Al-Muttaqin.' }
   };
 
   function esc(str) {
@@ -108,7 +108,7 @@
           blocks.map(b => `
             <div style="background:${t.cardBg};border:1.5px solid ${t.border};border-left:5px solid ${t.primary};border-radius:${t.radius};padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
               <div style="flex:1;min-width:240px;">
-                <div style="font-size:0.7rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:${t.accent};margin-bottom:4px;">${esc(b.TIPE_BANNER || 'INFO')} • AUTO-SYNC</div>
+                <div style="font-size:0.7rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:${t.accent};margin-bottom:4px;">${esc(b.TIPE_BANNER || 'INFO')} • RESMI MAJELIS</div>
                 <div style="font-family:${t.fontHead};font-size:1rem;font-weight:700;color:${t.primary};margin-bottom:4px;">${esc(b.JUDUL)}</div>
                 <div style="font-size:0.85rem;color:#475569;line-height:1.55;">${esc(b.ISI)}</div>
               </div>
@@ -127,8 +127,33 @@
     const t = THEMES[pilar] || THEMES.INDUK;
     const strictZeroFace = (pilar === 'SISTERS' || pilar === 'MOTHERS');
 
-    const jejakItems = (data.jejak || []).filter(j => matchPilar(j.PILAR, pilar));
-    const kitabItems = (data.kitab || []).filter(k => matchPilar(k.PILAR, pilar));
+// Quality & Child-Safety Guard (permanently filters raw auto-sync clutter & adult marital fiqh from Kids)
+    const RAW_CLUTTER_RE = /(20\d{6}T\d{6}Z|\[ARSIP\]\s*BAHAN|ASUS\b|SEKATIVE|50\s*Lembar\s*Karpin|AMAKDesign|Dokumen\s*dari\s*Ahmad|Fallen\s*Leader|One\s*Drive\s*Archive|BULANAN\s*PEREMPUAN)/i;
+    const ADULT_FIQH_RE = /(fathul[\s-]*izar|qurrotul[\s-]*uyun|uqudul[\s-]*lujain|munakahat)/i;
+    const isCleanPublicItem = (title) => !RAW_CLUTTER_RE.test(String(title || ''));
+    const isSafeKitabForPilar = (title, p) => {
+      const tStr = String(title || '');
+      if (!isCleanPublicItem(tStr)) return false;
+      if (/(fathul[\s-]*izar|qurrotul[\s-]*uyun)/i.test(tStr)) return false;
+      if (p === 'KIDS' && ADULT_FIQH_RE.test(tStr)) return false;
+      return true;
+    };
+    const seenJejak = new Set();
+    const jejakItems = (data.jejak || []).filter(j => {
+      if (!matchPilar(j.PILAR, pilar) || !isCleanPublicItem(j.JUDUL)) return false;
+      const key = String(j.JUDUL || '').toLowerCase().trim();
+      if (seenJejak.has(key)) return false;
+      seenJejak.add(key);
+      return true;
+    });
+    const seenKitab = new Set();
+    const kitabItems = (data.kitab || []).filter(k => {
+      if (!matchPilar(k.PILAR, pilar) || !isSafeKitabForPilar(k.JUDUL, pilar)) return false;
+      const key = String(k.JUDUL || '').toLowerCase().trim();
+      if (seenKitab.has(key)) return false;
+      seenKitab.add(key);
+      return true;
+    });
 
     const HOSTED_JEJAK_BASE = 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/assets/jejak/';
     function pickEditorialJejak(item) {
@@ -185,12 +210,12 @@
           <div style="text-align:center;max-width:760px;margin:0 auto 32px;">
             <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.13em;text-transform:uppercase;color:${t.accent};margin-bottom:8px;">${t.eyebrow}</div>
             <h2 style="font-family:${t.fontHead};font-size:clamp(1.45rem,2.8vw,2.05rem);color:${t.primary};margin:0 0 10px;">${t.title}</h2>
-            <p style="font-size:0.9rem;color:#475569;line-height:1.6;margin:0;">${t.subtitle} <span style="display:inline-block;margin-left:6px;font-size:0.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:${isLive ? '#DCFCE7' : '#FEF3C7'};color:${isLive ? '#166534' : '#92400E'};">${isLive ? '● LIVE AUTO-SYNC' : '● READY HUB V2'}</span></p>
+            <p style="font-size:0.9rem;color:#475569;line-height:1.6;margin:0;">${t.subtitle} <span style="display:inline-block;margin-left:6px;font-size:0.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:${isLive ? '#DCFCE7' : '#FEF3C7'};color:${isLive ? '#166534' : '#92400E'};">${isLive ? '● ARSIP TERVERIFIKASI' : '● READY HUB V2'}</span></p>
           </div>
           ${jejakItems.length ? `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-bottom:32px;">${jejakHtml}</div>` : ''}
           ${kitabItems.length ? `
             <div>
-              <div style="font-size:0.75rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:${t.accent};margin-bottom:12px;">Pustaka Kitab Rujukan Digital (PDF Google Drive — Auto-Sync)</div>
+              <div style="font-size:0.75rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:${t.accent};margin-bottom:12px;">Pustaka Kitab Rujukan Digital (PDF Resmi Majelis)</div>
               <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;">${kitabHtml}</div>
             </div>
           ` : ''}

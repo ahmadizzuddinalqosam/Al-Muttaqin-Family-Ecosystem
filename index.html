@@ -459,6 +459,65 @@
     .eco-pill.active { background: var(--mtm-gold); border-color: var(--mtm-gold); color: #162B22; }
     .eco-pill.soon { opacity: 0.65; border-style: dashed; }
 
+  
+    /* === V11 FULL-BLEED CINEMA PHOTO HERO (PORTAL INDUK) === */
+    #beranda.hero-section {
+      position: relative;
+      background:
+        linear-gradient(115deg, rgba(6, 28, 19, 0.90) 0%, rgba(11, 59, 40, 0.72) 52%, rgba(6, 24, 17, 0.88) 100%),
+        url('./foto-musyawarah-aula.jpg') center center / cover no-repeat !important;
+      min-height: 74vh;
+      display: flex;
+      align-items: center;
+      color: #FBF9F4;
+      border-bottom: 1px solid rgba(212, 160, 55, 0.35);
+    }
+    #beranda.hero-section .hero-watermark { display: none !important; }
+    #beranda.hero-section .kicker-pill {
+      background: rgba(212, 160, 55, 0.18) !important;
+      color: #F6DF9C !important;
+      border: 1px solid rgba(212, 160, 55, 0.55) !important;
+      backdrop-filter: blur(8px);
+    }
+    #beranda.hero-section .hero-title,
+    #beranda.hero-section h1 {
+      color: #FFFFFF !important;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.48);
+    }
+    #beranda.hero-section .hero-title span,
+    #beranda.hero-section h1 span { color: #F2C96B !important; }
+    #beranda.hero-section .hero-desc,
+    #beranda.hero-section p { color: rgba(248, 245, 238, 0.92) !important; }
+    #beranda.hero-section .trust-chip {
+      background: rgba(10, 34, 24, 0.62) !important;
+      color: #F4EFE6 !important;
+      border: 1px solid rgba(255, 255, 255, 0.22) !important;
+      backdrop-filter: blur(8px);
+    }
+    #beranda.hero-section .btn-outline {
+      color: #FFFFFF !important;
+      border-color: rgba(255, 255, 255, 0.65) !important;
+      background: rgba(255, 255, 255, 0.08) !important;
+      backdrop-filter: blur(6px);
+    }
+    #beranda.hero-section .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2) !important;
+      color: #FFFFFF !important;
+    }
+    #beranda.hero-section .double-frame-card {
+      background: rgba(9, 28, 20, 0.72) !important;
+      border-color: rgba(212, 160, 55, 0.55) !important;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42);
+    }
+    #beranda.hero-section .double-frame-inner {
+      background: rgba(14, 42, 30, 0.55) !important;
+      border-color: rgba(212, 160, 55, 0.3) !important;
+      color: #FBF9F4 !important;
+    }
+    #beranda.hero-section .double-frame-inner * { color: #FBF9F4 !important; }
+    #beranda.hero-section .double-frame-inner .mono-label { color: #F2C96B !important; }
+
   </style>
   <script src="cms-config.js"></script>
   <script src="ecosystem-nav.js" defer></script>

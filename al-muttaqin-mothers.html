@@ -373,6 +373,35 @@ button, a { touch-action: manipulation; }
 }
 .spv3-mom-fs button.active { background: #1E5641; color: #FFF9EE; }
 </style>
+
+<style id="bl-v9-mom">
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* V9 BEYOND-LIMITS: TACTILE DIGITAL TASBIH 33/33 (100% ZERO FACE) */
+#mom-tasbih {
+  position: fixed; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); right: 14px; z-index: 9500;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #144A39; color: #FFFDF7; border: 2px solid #D6A13B;
+  border-radius: 999px; padding: 8px 14px; font-size: 12px; font-weight: 800;
+  box-shadow: 0 6px 18px rgba(20,74,57,0.28); cursor: pointer; touch-action: manipulation;
+  transition: transform 0.1s ease;
+}
+#mom-tasbih:active { transform: scale(0.95); }
+.mom-t-cnt { background: #D6A13B; color: #142B23; padding: 2px 8px; border-radius: 999px; font-weight: 900; }
+
+</style>
 </head>
 <body>
 
@@ -538,6 +567,31 @@ document.querySelectorAll('#spineStack .spine-btn').forEach(btn => {
   hero.insertAdjacentElement('afterend', bar);
   apply(cur);
 })();
+</script>
+
+<button id="mom-tasbih" type="button" aria-label="Tasbih Digital 33"><span id="mom-t-dz">Subhanallah</span><span class="mom-t-cnt" id="mom-t-num">0/33</span></button>
+
+<script id="bl-v9-mom-js">
+
+(function(){
+  var btn = document.getElementById('mom-tasbih');
+  var dz = document.getElementById('mom-t-dz');
+  var num = document.getElementById('mom-t-num');
+  if (!btn || !dz || !num) return;
+  var phrases = ['Subhanallah','Alhamdulillah','Allahu Akbar'];
+  var st = {p:0, c:0};
+  try { var s = JSON.parse(localStorage.getItem('am_mom_tasbih')||'null'); if (s) st = s; } catch(e){}
+  function draw(){ dz.textContent = phrases[st.p % 3]; num.textContent = st.c + '/33'; }
+  draw();
+  btn.addEventListener('click', function(){
+    st.c++;
+    if (st.c > 33) { st.c = 1; st.p = (st.p + 1) % 3; }
+    if (navigator.vibrate) try { navigator.vibrate(12); } catch(e){}
+    try { localStorage.setItem('am_mom_tasbih', JSON.stringify(st)); } catch(e){}
+    draw();
+  });
+})();
+
 </script>
 </body>
 </html>

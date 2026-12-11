@@ -1,0 +1,210 @@
+/* ==========================================================================
+   AL-MUTTAQIN ARCADE ATELIER V4.0 — PLAY FIRST, READ LATER
+   Nintendo / Apple Arcade Tactile Sanctuary Aesthetic for Games V1–V4
+   ========================================================================== */
+
+:root {
+  --aa-emerald: #0D3D2B;
+  --aa-emerald-deep: #072218;
+  --aa-emerald-mid: #145C40;
+  --aa-gold: #E5B43B;
+  --aa-gold-deep: #B88614;
+  --aa-cream: #F8F3E6;
+  --aa-glass: rgba(7, 34, 24, 0.86);
+  --aa-glass-border: rgba(229, 180, 59, 0.38);
+  --aa-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* --- SHARED CONSOLE POLISH (V1, V2, V3 HUB GAMES) --- */
+html[data-game="v1"] body,
+html[data-game="v2"] body,
+html[data-game="v3"] body {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(229, 180, 59, 0.16), transparent 60%),
+    radial-gradient(ellipse 80% 60% at 10% 100%, rgba(20, 92, 64, 0.22), transparent 65%),
+    #EFE8D8 !important;
+  padding-bottom: 76px !important;
+}
+
+/* Transform White Website Topbar into Sleek Dark-Emerald Arcade HUD */
+html[data-game="v1"] .topbar,
+html[data-game="v2"] .topbar,
+html[data-game="v3"] .topbar {
+  background: var(--aa-glass) !important;
+  backdrop-filter: blur(18px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(150%) !important;
+  border: 1.5px solid var(--aa-glass-border) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 14px 34px rgba(7, 34, 24, 0.24) !important;
+  color: #FAF6EE !important;
+}
+html[data-game="v1"] .brand-title,
+html[data-game="v2"] .brand-name,
+html[data-game="v3"] .brand-title {
+  color: #FAF6EE !important;
+  letter-spacing: -0.01em;
+}
+html[data-game="v1"] .brand-sub,
+html[data-game="v2"] .brand-org,
+html[data-game="v3"] .brand-sub {
+  color: rgba(250, 246, 238, 0.72) !important;
+}
+html[data-game="v1"] .hud-btn,
+html[data-game="v2"] .hud-btn,
+html[data-game="v3"] .hud-btn {
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1.5px solid rgba(250, 246, 238, 0.22) !important;
+  color: #FAF6EE !important;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.28) !important;
+  transition: transform 0.14s var(--aa-ease), background 0.18s ease !important;
+}
+html[data-game="v1"] .hud-btn:hover,
+html[data-game="v2"] .hud-btn:hover,
+html[data-game="v3"] .hud-btn:hover {
+  background: var(--aa-gold) !important;
+  border-color: var(--aa-gold) !important;
+  color: #072218 !important;
+}
+html[data-game="v1"] .hud-btn:active,
+html[data-game="v2"] .hud-btn:active,
+html[data-game="v3"] .hud-btn:active {
+  transform: translateY(2px) !important;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.28) !important;
+}
+
+/* Tactile Nintendo-Style Arcade Navigation Tabs */
+html[data-game="v1"] .nav-tab,
+html[data-game="v2"] .nav-tab,
+html[data-game="v3"] .nav-tab {
+  border-radius: 14px !important;
+  border: 1.5px solid rgba(13, 61, 43, 0.18) !important;
+  background: #FFFDF8 !important;
+  box-shadow: 0 4px 0 rgba(13, 61, 43, 0.16) !important;
+  transition: transform 0.14s var(--aa-ease), box-shadow 0.14s ease, background 0.18s ease !important;
+}
+html[data-game="v1"] .nav-tab:active,
+html[data-game="v2"] .nav-tab:active,
+html[data-game="v3"] .nav-tab:active {
+  transform: translateY(3px) !important;
+  box-shadow: 0 1px 0 rgba(13, 61, 43, 0.16) !important;
+}
+html[data-game="v1"] .nav-tab.active,
+html[data-game="v2"] .nav-tab.active,
+html[data-game="v3"] .nav-tab.active {
+  background: linear-gradient(180deg, #166849 0%, #0D3D2B 100%) !important;
+  color: #FAF6EE !important;
+  border-color: var(--aa-gold) !important;
+  box-shadow: 0 4px 0 #072218, 0 10px 22px rgba(13, 61, 43, 0.24) !important;
+}
+
+/* Tactile Cartridge Elevation for Game Cards & Hero Banners */
+html[data-game="v1"] .hero-card,
+html[data-game="v2"] .hero-card,
+html[data-game="v3"] .hero-card,
+html[data-game="v1"] .mission-card,
+html[data-game="v2"] .mission-card,
+html[data-game="v3"] .game-card,
+html[data-game="v3"] .hub-card {
+  border-radius: 20px !important;
+  border: 1.5px solid rgba(13, 61, 43, 0.16) !important;
+  box-shadow: 0 6px 0 rgba(13, 61, 43, 0.10), 0 14px 28px rgba(13, 61, 43, 0.08) !important;
+  transition: transform 0.25s var(--aa-ease), border-color 0.2s ease !important;
+}
+html[data-game="v1"] .mission-card:hover,
+html[data-game="v2"] .mission-card:hover,
+html[data-game="v3"] .game-card:hover,
+html[data-game="v3"] .hub-card:hover {
+  transform: translateY(-4px) !important;
+  border-color: var(--aa-gold) !important;
+}
+
+/* --- V4 HEARTOPIA 3D: ZELDA / STUDIO GLASS HUD --- */
+html[data-game="v4"] .chip,
+html[data-game="v4"] .hud-btn,
+html[data-game="v4"] .dock-btn {
+  background: rgba(7, 34, 24, 0.80) !important;
+  color: #FAF6EE !important;
+  border: 1.5px solid rgba(229, 180, 59, 0.42) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.26) !important;
+}
+html[data-game="v4"] .chip-coin {
+  background: linear-gradient(135deg, #F6C84C, #D49A1A) !important;
+  color: #072218 !important;
+  border-color: #FFF3C4 !important;
+}
+html[data-game="v4"] .hud-btn:hover,
+html[data-game="v4"] .dock-btn:hover {
+  background: rgba(20, 92, 64, 0.92) !important;
+  border-color: #F6C84C !important;
+  color: #FFFFFF !important;
+}
+html[data-game="v4"] .tp-btn {
+  background: rgba(7, 34, 24, 0.78) !important;
+  border: 1.5px solid rgba(229, 180, 59, 0.36) !important;
+  backdrop-filter: blur(12px) !important;
+}
+html[data-game="v4"] #start-overlay {
+  background: radial-gradient(ellipse at center, rgba(13, 61, 43, 0.78) 0%, rgba(5, 20, 14, 0.92) 100%) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+/* --- FLOATING ARCADE CARTRIDGE DOCK (ALL 4 GAMES) --- */
+#aa-dock {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  z-index: 9600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 7px;
+  background: rgba(7, 34, 24, 0.90);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid rgba(229, 180, 59, 0.42);
+  border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.34);
+  font-family: 'Nunito', system-ui, sans-serif;
+}
+html[data-game="v4"] #aa-dock {
+  bottom: auto;
+  top: 10px;
+  right: auto;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.aa-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: rgba(250, 246, 238, 0.86);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+.aa-pill:hover {
+  background: rgba(229, 180, 59, 0.22);
+  color: #FFFFFF;
+}
+.aa-pill.active {
+  background: var(--aa-gold);
+  color: #072218;
+}
+.aa-sep {
+  width: 1px;
+  height: 15px;
+  background: rgba(250, 246, 238, 0.2);
+}
+@media (max-width: 640px) {
+  #aa-dock { gap: 3px; padding: 4px 6px; }
+  .aa-pill { padding: 5px 8px; font-size: 0.66rem; }
+}

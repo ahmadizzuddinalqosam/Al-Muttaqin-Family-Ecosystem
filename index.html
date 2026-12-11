@@ -279,6 +279,39 @@ button, a { touch-action: manipulation; }
 }
 #spv3-serambi-clock i { width: 7px; height: 7px; border-radius: 50%; background: #34D399; display: inline-block; }
 </style>
+
+<style id="bl-v9-eco">
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* V9 BEYOND-LIMITS: 3-SECOND DOORWAY FINDER & BRASS LANTERN ILLUMINATION */
+#eco-finder {
+  position: fixed; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%);
+  z-index: 9500; display: flex; align-items: center; gap: 5px; flex-wrap: nowrap;
+  background: rgba(7, 26, 19, 0.94); border: 1.5px solid rgba(217,164,65,0.65);
+  border-radius: 999px; padding: 5px 7px; backdrop-filter: blur(10px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.38); max-width: calc(100vw - 16px); overflow-x: auto;
+}
+#eco-finder a {
+  color: #F4EFE6; text-decoration: none; font-size: 11px; font-weight: 800;
+  padding: 6px 10px; border-radius: 999px; white-space: nowrap; transition: background 0.18s ease, color 0.18s ease;
+}
+#eco-finder a:hover, #eco-finder a:focus { background: #D9A441; color: #071A13; }
+.eco-f-lbl { color: #D9A441; font-size: 10px; font-weight: 900; letter-spacing: 0.08em; padding: 0 6px; white-space: nowrap; }
+@media (max-width: 480px) { .eco-f-lbl { display: none; } }
+
+</style>
 </head>
 <body>
 
@@ -521,5 +554,16 @@ calcZakat();
   setInterval(upd, 30000);
 })();
 </script>
+
+
+<nav id="eco-finder" aria-label="Pintu Cepat 5 Pilar">
+  <span class="eco-f-lbl">5 PINTU:</span>
+  <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">Kids</a>
+  <a href="al-muttaqin-brothers.html">Brothers</a>
+  <a href="al-muttaqin-sisters.html">Sisters</a>
+  <a href="al-muttaqin-mothers.html">Mothers</a>
+  <a href="al-muttaqin-fathers.html">Fathers</a>
+</nav>
+
 </body>
 </html>

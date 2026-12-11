@@ -3,86 +3,351 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Al Muttaqin Mothers (Ummahat Al-Muttaqin) — Portal Kajian Ibu-Ibu &amp; Muslimat | Majelis Ta'lim Al Muttaqin</title>
-<meta name="description" content="Madrasah Pertama Keluarga, Penyejuk Rumah Tangga. Portal Ummahat Al-Muttaqin dengan 11 seri buku Muslimat dan tipografi nyaman baca.">
+<title>Al-Muttaqin Mothers (Ummahat) — Madrasah Pertama Keluarga | Majelis Ta'lim Al-Muttaqin</title>
+<meta name="description" content="Ruang pengajian ibu-ibu Ummahat Al-Muttaqin yang hangat, nyaman dibaca, 11 seri buku Muslimat A5, dan 100% Zero Face.">
 <link rel="icon" type="image/png" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
 <style>
 :root {
-  --parchment: #F9F4EC;
-  --card: #F2E9DC;
-  --plum: #2B1F2E;
-  --gold: #A9763B;
-  --text: #2D252C;
-  --muted: #655964;
-  --line: rgba(43,31,46,0.14);
   --base-size: 18px;
+  --bg: #FAF4E8;
+  --page: #FFFCF6;
+  --apricot: #F2E5CF;
+  --plum: #3A2130;
+  --plum-soft: #F3E9EF;
+  --honey: #A36B1E;
+  --honey-soft: #FBF1DE;
+  --sage: #2D5242;
+  --ink: #2A2024;
+  --muted: #5A4B51;
+  --line: rgba(58, 33, 48, 0.16);
+  --display: 'Playfair Display', Georgia, serif;
+  --body: 'Lora', Georgia, serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; background: var(--parchment); color: var(--text); font-family: 'Lora', serif; font-size: var(--base-size); }
+html { font-size: var(--base-size); scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  line-height: 1.72;
+  overflow-x: clip;
+}
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 
+/* STICKY READING-COMFORT BAR */
 .hearth-nav {
-  position: sticky; top: 0; z-index: 50;
-  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
-  padding: 14px clamp(18px, 4vw, 56px);
-  background: rgba(249,244,236,0.95); backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 244, 232, 0.94);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
+  padding: 12px clamp(16px, 4vw, 48px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
-.h-brand { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.25rem; color: var(--plum); }
-.font-controls { display: flex; align-items: center; gap: 6px; }
-.font-controls span { font-size: 0.72rem; color: var(--muted); margin-right: 4px; }
+.h-brand {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--plum);
+}
+.font-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 8px 5px 14px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
 .f-btn {
-  padding: 5px 11px; border: 1px solid var(--plum); background: transparent; color: var(--plum);
-  font-family: 'Playfair Display', serif; font-weight: 700; cursor: pointer; border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--plum);
+  font-family: var(--display);
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: all 0.2s var(--ease);
 }
-.f-btn.active, .f-btn:hover { background: var(--plum); color: var(--parchment); }
+.f-btn.active {
+  background: var(--honey-soft);
+  border-color: var(--honey);
+  color: var(--plum);
+}
 
-.book-spread {
-  max-width: 1120px; margin: 32px auto; padding: 0 18px;
-  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 0;
-  border: 1px solid var(--line); background: #FFFDF9;
-  box-shadow: 0 18px 40px rgba(43,31,46,0.08);
+/* SIGNATURE MOMENT 1: OPEN LIVING BOOK SPREAD */
+.folio-wrap {
+  max-width: 1200px;
+  margin: clamp(22px, 4vw, 48px) auto;
+  padding: 0 clamp(14px, 4vw, 40px);
 }
-.spread-page { padding: clamp(28px, 4.5vw, 56px); }
-.spread-page.right { background: var(--card); border-left: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; }
-.kicker { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 12px; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 3.8vw, 3.1rem); line-height: 1.12; color: var(--plum); margin-bottom: 18px; }
-.spread-p { line-height: 1.8; color: var(--muted); margin-bottom: 24px; }
+.open-book {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--page);
+  border: 1.5px solid rgba(58, 33, 48, 0.22);
+  border-radius: 20px;
+  box-shadow: 0 22px 54px rgba(58, 33, 48, 0.08);
+  overflow: hidden;
+}
+.open-book::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 34px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(58, 33, 48, 0.08), transparent);
+  pointer-events: none;
+}
+.ribbon-mark {
+  position: absolute;
+  top: 0;
+  right: 36px;
+  width: 28px;
+  height: 54px;
+  background: var(--honey);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  opacity: 0.9;
+}
+.folio-page {
+  padding: clamp(26px, 4.5vw, 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.folio-page.right {
+  background: #FCF7EE;
+  border-left: 1px solid var(--line);
+}
+.kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--honey);
+  margin-bottom: 14px;
+}
+.folio-h1 {
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  line-height: 1.12;
+  color: var(--plum);
+  margin-bottom: 18px;
+}
+.folio-p {
+  font-size: 0.98rem;
+  color: var(--muted);
+  margin-bottom: 26px;
+}
 .btn-plum {
-  display: inline-block; padding: 13px 24px; background: var(--plum); color: var(--parchment);
-  border-radius: 6px; font-size: 0.86rem; font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  padding: 13px 24px;
+  border-radius: 999px;
+  background: var(--plum-soft);
+  color: var(--plum);
+  border: 2px solid var(--plum);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  transition: all 0.25s var(--ease);
 }
-.btn-plum:hover { background: var(--gold); }
-.hearth-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); }
-@media (max-width: 860px) { .book-spread { grid-template-columns: 1fr; } .spread-page.right { border-left: none; border-top: 1px solid var(--line); } }
-
-.m-sec { max-width: 1120px; margin: 0 auto; padding: 48px 18px; border-top: 1px solid var(--line); }
-.m-h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem, 3vw, 2.4rem); color: var(--plum); margin-bottom: 24px; }
-
-/* UMMAHAT BOOKSHELF */
-.shelf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.book-spine {
-  background: var(--card); border-left: 6px solid var(--plum); padding: 20px;
-  border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+.btn-plum:hover {
+  background: var(--honey-soft);
+  border-color: var(--honey);
+  transform: translateY(-2px);
 }
-.book-spine small { color: var(--gold); font-weight: 600; font-size: 0.74rem; text-transform: uppercase; }
-.book-spine h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--plum); margin: 6px 0 8px; }
-.book-spine p { font-size: 0.88rem; line-height: 1.6; color: var(--muted); }
-@media (max-width: 820px) { .shelf { grid-template-columns: 1fr; } }
+.hearth-frame {
+  border: 1px solid var(--line);
+  padding: 10px;
+  background: var(--page);
+  border-radius: 14px;
+}
+.hearth-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.folio-quote {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--plum);
+}
+@media (max-width: 880px) {
+  .open-book { grid-template-columns: 1fr; }
+  .open-book::after { display: none; }
+  .folio-page.right { border-left: 0; border-top: 1px solid var(--line); }
+}
 
-.ummahat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.u-card { background: #FFFDF9; border: 1px solid var(--line); padding: 10px; text-align: center; }
-.u-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
-.u-card figcaption { font-size: 0.84rem; color: var(--plum); margin-top: 8px; font-weight: 600; }
-@media (max-width: 760px) { .ummahat-grid { grid-template-columns: 1fr 1fr; } }
+/* SIGNATURE MOMENT 2: INTERACTIVE BOOK-SPINE SHELF */
+.m-sec {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 68px) clamp(14px, 4vw, 40px);
+}
+.m-h2 {
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 3.2vw, 2.5rem);
+  color: var(--plum);
+  line-height: 1.15;
+  margin-bottom: 26px;
+}
+.shelf-desk {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 24px;
+  align-items: stretch;
+}
+.spine-stack { display: flex; flex-direction: column; gap: 12px; }
+.spine-btn {
+  width: 100%;
+  text-align: left;
+  background: var(--page);
+  border: 1.5px solid var(--line);
+  border-left: 8px solid var(--honey);
+  border-radius: 14px;
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: all 0.25s var(--ease);
+  font-family: var(--body);
+}
+.spine-btn:nth-child(2) { border-left-color: var(--plum); }
+.spine-btn:nth-child(3) { border-left-color: var(--sage); }
+.spine-btn.active {
+  background: var(--honey-soft);
+  border-color: var(--honey);
+  transform: translateX(6px);
+  box-shadow: 0 10px 26px rgba(58, 33, 48, 0.08);
+}
+.spine-btn small {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--honey);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.spine-btn strong {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  color: var(--plum);
+}
+.reading-pane {
+  background: var(--page);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(24px, 3.5vw, 40px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  box-shadow: 0 14px 36px rgba(58, 33, 48, 0.06);
+}
+.reading-tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--plum-soft);
+  color: var(--plum);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.reading-pane h3 {
+  font-family: var(--display);
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  color: var(--plum);
+  margin: 10px 0 12px;
+}
+.reading-pane p { color: var(--muted); font-size: 0.96rem; }
+@media (max-width: 820px) {
+  .shelf-desk { grid-template-columns: 1fr; }
+  .spine-btn.active { transform: none; }
+}
 
-#eco-adaptive-hub { max-width: 1120px; margin: 0 auto; padding: 36px 18px; }
-.m-footer { background: var(--plum); color: var(--parchment); padding: 42px 18px; text-align: center; font-size: 0.88rem; }
-.m-footer .navs { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-top: 14px; color: #E8C794; }
+/* DOUBLE-RULE PRINT CARDS (UMMAHAT SERIES) */
+.ummahat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.u-card {
+  background: var(--page);
+  border: 1px solid var(--line);
+  outline: 4px solid var(--page);
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 8px 22px rgba(58, 33, 48, 0.05);
+}
+.u-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--apricot);
+}
+.u-card figcaption {
+  padding: 12px 4px 4px;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--plum);
+  text-align: center;
+}
+@media (max-width: 900px) { .ummahat-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .ummahat-grid { grid-template-columns: 1fr; } }
+
+/* BRIGHT FOOTER */
+.m-footer {
+  background: var(--apricot);
+  border-top: 1px solid var(--line);
+  padding: 40px clamp(16px, 4vw, 48px);
+  margin-top: 32px;
+}
+.m-footer-in {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+.navs { display: flex; flex-wrap: wrap; gap: 10px; }
+.navs a {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--plum);
+}
+.navs a:hover { border-color: var(--honey); }
 </style>
 </head>
 <body>
@@ -91,58 +356,87 @@ h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 3.8vw, 3.1re
   <a href="index.html" class="h-brand">Ummahat Al-Muttaqin · Pilar 04</a>
   <div class="font-controls" aria-label="Pengatur Ukuran Huruf Nyaman Baca">
     <span>Ukuran Baca:</span>
-    <button class="f-btn active" onclick="setSize('18px', this)">A</button>
-    <button class="f-btn" onclick="setSize('20px', this)">A+</button>
-    <button class="f-btn" onclick="setSize('22px', this)">A++</button>
+    <button type="button" class="f-btn active" onclick="setSize('18px', this)">A</button>
+    <button type="button" class="f-btn" onclick="setSize('20px', this)">A+</button>
+    <button type="button" class="f-btn" onclick="setSize('22px', this)">A++</button>
   </div>
 </header>
 
 <main>
-  <section class="book-spread">
-    <div class="spread-page">
-      <div class="kicker">Pilar 04 · Majelis Ibu-Ibu &amp; Muslimat</div>
-      <h1>Madrasah Pertama Keluarga, Penyejuk Rumah Tangga.</h1>
-      <p class="spread-p">Ruang pengajian ibu-ibu yang hangat, santun, dan nyaman dibaca—memadukan kajian fikih rumah tangga, tahsin, 11 seri buku Muslimat A5, serta privasi penuh tanpa foto wajah.</p>
-      <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-plum">Gabung Pengajian Ibu-Ibu →</a>
-    </div>
-    <div class="spread-page right">
-      <img src="./foto-mothers-hero-v2.jpg" alt="Suasana Teduh Madrasah Pertama Al-Muttaqin Mothers (Zero Face)" class="hearth-img">
-      <p style="font-style:italic;font-size:0.86rem;color:var(--muted);margin-top:16px;">“Dari ketenangan seorang ibu, lahir rumah tangga yang teduh dan generasi yang cinta Al-Qur'an.” — Kebijakan Zero Face 100%.</p>
+  <section class="folio-wrap">
+    <div class="open-book">
+      <div class="ribbon-mark" aria-hidden="true"></div>
+      <div class="folio-page">
+        <div class="kicker">Pilar 04 · Majelis Ibu-Ibu &amp; Muslimat</div>
+        <h1 class="folio-h1">Madrasah Pertama Keluarga, Penyejuk Rumah Tangga.</h1>
+        <p class="folio-p">Ruang pengajian ibu-ibu yang hangat, santun, dan nyaman dibaca—memadukan kajian fikih rumah tangga, tahsin, 11 seri buku Muslimat ISO A5, serta privasi penuh tanpa foto wajah.</p>
+        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-plum">Gabung Pengajian Ibu-Ibu →</a>
+      </div>
+      <div class="folio-page right">
+        <figure class="hearth-frame">
+          <img src="./foto-mothers-hero-v2.jpg" alt="Suasana Teduh Madrasah Pertama Al-Muttaqin Mothers (Zero Face)">
+        </figure>
+        <p class="folio-quote">“Dari ketenangan seorang ibu, lahir rumah tangga yang teduh dan generasi yang cinta Al-Qur'an.” — Kebijakan Zero Face 100%.</p>
+      </div>
     </div>
   </section>
 
   <section class="m-sec">
     <div class="kicker">Rak Pustaka Ummahat · ISO A5</div>
     <h2 class="m-h2">Program Utama &amp; 11 Seri Buku Muslimat</h2>
-    <div class="shelf">
-      <div class="book-spine"><small>Program 01</small><h3>Pengajian Rutin Muslimat</h3><p>Kajian kitab fikih ibadah, adab keluarga sakinah, dan penguatan rohani ibu-ibu setiap pekan.</p></div>
-      <div class="book-spine"><small>Program 02</small><h3>Katalog 11 Buku Ummahat</h3><p>Edisi buku cetak A5 &amp; edisi kolaborasi yang mudah dibaca di rumah bersama keluarga.</p></div>
-      <div class="book-spine"><small>Program 03</small><h3>Tata Kelola &amp; Ukhuwah</h3><p>Administrasi majelis yang tertib, santunan sosial, dan sinergi nyata lintas pilar keluarga.</p></div>
+    <div class="shelf-desk">
+      <div class="spine-stack" id="spineStack">
+        <button type="button" class="spine-btn active" data-idx="0">
+          <small>Program 01 · Pekanan</small>
+          <strong>Pengajian Rutin Muslimat</strong>
+        </button>
+        <button type="button" class="spine-btn" data-idx="1">
+          <small>Program 02 · Literasi A5</small>
+          <strong>Katalog 11 Buku Ummahat</strong>
+        </button>
+        <button type="button" class="spine-btn" data-idx="2">
+          <small>Program 03 · Sinergi Keluarga</small>
+          <strong>Tata Kelola &amp; Ukhuwah</strong>
+        </button>
+      </div>
+      <article class="reading-pane" id="readingPane">
+        <div>
+          <span class="reading-tag" id="rpTag">Program 01 · Pekanan</span>
+          <h3 id="rpTitle">Pengajian Rutin Muslimat</h3>
+          <p id="rpDesc">Kajian kitab fikih ibadah, adab keluarga sakinah, dan penguatan rohani ibu-ibu setiap pekan di Musholla Al-Muttaqin dengan suasana hangat dan ramah jamaah.</p>
+        </div>
+        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-plum">Tanya Jadwal &amp; Katalog Buku →</a>
+      </article>
     </div>
   </section>
 
   <section class="m-sec">
-    <div class="kicker">Perlengkapan Eksklusif · Zero Face</div>
+    <div class="kicker">Perlengkapan Eksklusif · 100% Zero Face</div>
     <h2 class="m-h2">Ummahat Series &amp; Ruang Teduh</h2>
     <div class="ummahat-grid">
-      <figure class="u-card"><img src="./foto-ruang-teduh-v3.jpg" alt="Ruang Teduh"><figcaption>Ruang Kajian Teduh</figcaption></figure>
+      <figure class="u-card"><img src="./foto-ruang-teduh-v3.jpg" alt="Ruang Kajian Teduh"><figcaption>Ruang Kajian Teduh</figcaption></figure>
       <figure class="u-card"><img src="./assets/merch/ummahat-02-mukena.jpg" alt="Mukena Ummahat"><figcaption>Mukena Ummahat</figcaption></figure>
-      <figure class="u-card"><img src="./assets/merch/ummahat-01-totebag.jpg" alt="Totebag Ummahat"><figcaption>Totebag Kajian</figcaption></figure>
-      <figure class="u-card"><img src="./assets/merch/ummahat-04-jurnal.jpg" alt="Jurnal Ummahat"><figcaption>Jurnal Catatan Ibu</figcaption></figure>
+      <figure class="u-card"><img src="./assets/merch/ummahat-01-totebag.jpg" alt="Totebag Kajian"><figcaption>Totebag Kajian</figcaption></figure>
+      <figure class="u-card"><img src="./assets/merch/ummahat-04-jurnal.jpg" alt="Jurnal Catatan Ibu"><figcaption>Jurnal Catatan Ibu</figcaption></figure>
     </div>
   </section>
 
-  <section id="eco-adaptive-hub" data-eco-pillar="MOTHERS"></section>
+  <section id="eco-adaptive-hub" data-eco-pillar="MOTHERS" class="m-sec"></section>
 </main>
 
 <footer class="m-footer">
-  <div style="font-family:'Playfair Display',serif;font-size:1.3rem;">Al-Muttaqin Mothers (Ummahat Al-Muttaqin)</div>
-  <div class="navs">
-    <a href="index.html">← Portal Induk</a>
-    <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">Kids</a>
-    <a href="al-muttaqin-brothers.html">Brothers</a>
-    <a href="al-muttaqin-sisters.html">Sisters</a>
-    <a href="al-muttaqin-fathers.html">Fathers</a>
+  <div class="m-footer-in">
+    <div>
+      <div style="font-family:var(--display);font-size:1.25rem;font-weight:700;color:var(--plum);">Al-Muttaqin Mothers (Ummahat Al-Muttaqin)</div>
+      <div style="font-size:0.8rem;color:var(--muted);margin-top:4px;">Musholla Al-Muttaqin, Rawa Buaya, Jakarta Barat · 100% Zero Face</div>
+    </div>
+    <nav class="navs" aria-label="Lintas Pilar">
+      <a href="index.html">← Portal Induk</a>
+      <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">Kids</a>
+      <a href="al-muttaqin-brothers.html">Brothers</a>
+      <a href="al-muttaqin-sisters.html">Sisters</a>
+      <a href="al-muttaqin-fathers.html">Fathers</a>
+    </nav>
   </div>
 </footer>
 
@@ -151,7 +445,46 @@ function setSize(sz, btn) {
   document.documentElement.style.setProperty('--base-size', sz);
   document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
+  try { localStorage.setItem('ummahat_font_size', sz); } catch(e) {}
 }
+try {
+  const saved = localStorage.getItem('ummahat_font_size');
+  if (saved) {
+    document.documentElement.style.setProperty('--base-size', saved);
+    document.querySelectorAll('.f-btn').forEach(b => {
+      b.classList.toggle('active', b.getAttribute('onclick').includes(saved));
+    });
+  }
+} catch(e) {}
+
+const shelfItems = [
+  {
+    tag: 'Program 01 · Pekanan',
+    title: 'Pengajian Rutin Muslimat',
+    desc: 'Kajian kitab fikih ibadah, adab keluarga sakinah, dan penguatan rohani ibu-ibu setiap pekan di Musholla Al-Muttaqin dengan suasana hangat dan ramah jamaah.'
+  },
+  {
+    tag: 'Program 02 · Literasi A5',
+    title: 'Katalog 11 Buku Ummahat',
+    desc: 'Edisi buku cetak ISO A5 dan edisi kolaborasi yang disusun rapi, berhuruf nyaman dibaca di rumah bersama keluarga, dan dirawat sebagai pegangan panjang.'
+  },
+  {
+    tag: 'Program 03 · Sinergi Keluarga',
+    title: 'Tata Kelola & Ukhuwah',
+    desc: 'Administrasi majelis yang tertib, santunan sosial warga sekitar, serta sinergi nyata lintas pilar Kids, Brothers, Sisters, dan Fathers.'
+  }
+];
+
+document.querySelectorAll('#spineStack .spine-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#spineStack .spine-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const item = shelfItems[Number(btn.dataset.idx)];
+    document.getElementById('rpTag').textContent = item.tag;
+    document.getElementById('rpTitle').textContent = item.title;
+    document.getElementById('rpDesc').textContent = item.desc;
+  });
+});
 </script>
 <script src="mothers-cms-config.js"></script>
 <script src="cms-config.js"></script>

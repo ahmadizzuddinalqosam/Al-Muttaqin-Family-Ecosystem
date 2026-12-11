@@ -149,6 +149,33 @@ button, a { touch-action: manipulation; }
 }
 .spv3-silk-btn.active { background: #7D4A5B; color: #FAF6EE; border-color: #7D4A5B; }
 </style>
+
+<style id="bl-v9-sis">
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* V9 BEYOND-LIMITS: SERENE READING VEIL MODE (100% ZERO FACE) */
+#sis-veil-btn {
+  position: fixed; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); right: 14px; z-index: 9500;
+  background: rgba(91,42,94,0.92); color: #FAF6EE; border: 1.5px solid #D9B89C;
+  border-radius: 999px; padding: 8px 14px; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.06em; cursor: pointer; backdrop-filter: blur(8px); touch-action: manipulation;
+}
+body.sis-veil-on header, body.sis-veil-on footer { opacity: 0.25; transition: opacity 0.35s ease; }
+body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
+
+</style>
 </head>
 <body>
 
@@ -256,6 +283,20 @@ button, a { touch-action: manipulation; }
   hero.insertAdjacentElement('afterend', el);
   render();
 })();
+</script>
+
+<button id="sis-veil-btn" type="button">✦ Mode Fokus Baca</button>
+
+<script id="bl-v9-sis-js">
+
+(function(){
+  var b = document.getElementById('sis-veil-btn');
+  if (b) b.addEventListener('click', function(){
+    var on = document.body.classList.toggle('sis-veil-on');
+    b.textContent = on ? '✦ Keluar Fokus' : '✦ Mode Fokus Baca';
+  });
+})();
+
 </script>
 </body>
 </html>

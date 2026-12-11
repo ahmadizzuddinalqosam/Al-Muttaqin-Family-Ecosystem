@@ -1,239 +1,241 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Al Muttaqin Fathers (Rijalul Muttaqin) — Portal Pengajian Bapak-Bapak | Majelis Ta'lim Al Muttaqin</title>
-  <meta name="description" content="Pilar 05 Rijalul Muttaqin — ruang kajian, silaturahmi, dan penguatan kepemimpinan keluarga bagi bapak-bapak dan sesepuh Majelis Ta'lim Al Muttaqin." />
-  <link rel="icon" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #F7F2E6;
-      --paper: #FFFDFA;
-      --sand: #EBE2CE;
-      --ink: #163B2D;
-      --text: #1F2622;
-      --muted: #4E5851;
-      --brass: #9D6B1B;
-      --brass-soft: #FBF1DA;
-      --line: rgba(22, 59, 45, 0.22);
-      --serif: 'Cormorant Garamond', Georgia, serif;
-      --sans: 'Inter', sans-serif;
-      --mono: 'JetBrains Mono', monospace;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 17px; line-height: 1.65; overflow-x: clip; }
-    a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Muttaqin Fathers (Rijalul Muttaqin) — Portal Pengajian Bapak-Bapak | Majelis Ta'lim Al Muttaqin</title>
+<meta name="description" content="Ayah Berilmu, Keluarga Bertakwa. Portal Rijalul Muttaqin dengan logbook kajian, jadwal imam, 13 buku A5, dan Qawwam Series.">
+<link rel="icon" type="image/png" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --teak: #111618;
+  --slate: #1A2226;
+  --brass: #C59B43;
+  --map: #F2EDE4;
+  --muted: #9BA5A9;
+  --line: rgba(197,155,67,0.25);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--teak); color: var(--map); font-family: 'Newsreader', serif; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
 
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(18px, 4.5vw, 48px); }
+.compass-nav {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px clamp(18px, 4vw, 52px);
+  background: rgba(17,22,24,0.94); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.c-brand { font-family: 'Cinzel', serif; font-size: 1rem; letter-spacing: 0.14em; color: var(--brass); font-weight: 700; }
+.c-links { display: flex; gap: 22px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+.c-links a:hover { color: var(--brass); }
+@media (max-width: 800px) { .c-links { display: none; } }
 
-    /* Nautical Ledger Topbar */
-    .topbar {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(247, 242, 230, 0.94);
-      backdrop-filter: blur(8px);
-      border-bottom: 2px solid var(--ink);
-      padding: 13px clamp(18px, 4.5vw, 48px);
-      display: flex; justify-content: space-between; align-items: center; gap: 12px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
-    .brand img { width: 30px; height: 30px; object-fit: contain; }
-    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
-    .pill {
-      font-family: var(--mono); font-size: 11px; font-weight: 600; text-transform: uppercase;
-      padding: 7px 14px; border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink);
-      border-radius: 4px;
-    }
-    .pill:hover { background: var(--brass-soft); }
-    .pill.brass { background: var(--brass); color: #FFFFFF; border-color: var(--brass); }
+.ledger-hero {
+  max-width: 1180px; margin: 0 auto;
+  padding: clamp(40px, 6vw, 84px) clamp(18px, 4vw, 48px);
+  display: grid; grid-template-columns: 1.1fr 0.95fr; gap: 44px; align-items: center;
+}
+.mono { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; letter-spacing: 0.16em; color: var(--brass); text-transform: uppercase; }
+h1 { font-family: 'Cinzel', serif; font-size: clamp(2.1rem, 4.2vw, 3.6rem); line-height: 1.1; margin: 14px 0 20px; color: var(--map); }
+.hero-lead { font-size: 1.12rem; line-height: 1.7; color: var(--muted); margin-bottom: 28px; max-width: 46ch; }
+.btn-brass {
+  display: inline-block; padding: 13px 24px; border: 1px solid var(--brass); color: var(--brass);
+  font-family: 'IBM Plex Mono', monospace; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase;
+  transition: all .25s ease;
+}
+.btn-brass:hover { background: var(--brass); color: var(--teak); font-weight: 600; }
 
-    /* Sunlit Maritime Chart Hero */
-    .hero {
-      padding: clamp(36px, 6vh, 72px) 0 clamp(44px, 7vh, 76px);
-      border-bottom: 3px double var(--ink);
-    }
-    .coord-line {
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-      font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--brass); padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 22px;
-    }
-    .hero-title {
-      font-family: var(--serif);
-      font-size: clamp(2.8rem, 7.2vw, 5.8rem);
-      font-weight: 700;
-      line-height: 0.94;
-      color: var(--ink);
-      margin: 0 0 26px 0;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 28px;
-      align-items: stretch;
-    }
-    .chart-frame {
-      border: 2px solid var(--ink);
-      outline: 1px solid var(--brass);
-      outline-offset: -7px;
-      background: var(--paper);
-      padding: 14px;
-    }
-    .chart-frame img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-    .ledger-panel {
-      border: 2px solid var(--ink);
-      background: var(--paper);
-      padding: 26px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
-    }
-    .ledger-panel p { margin: 0; color: var(--muted); }
-    .ledger-quote {
-      font-family: var(--serif); font-style: italic; font-size: 1.55rem; line-height: 1.32;
-      color: var(--ink); border-left: 3px solid var(--brass); padding-left: 16px; margin: 0;
-    }
+.compass-frame {
+  position: relative; padding: 16px; border: 1px solid var(--brass); background: var(--slate);
+}
+.compass-frame::before {
+  content: 'N · QAWWAM LEDGER · 05'; position: absolute; top: -10px; left: 20px;
+  background: var(--teak); padding: 0 10px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 0.66rem; color: var(--brass); letter-spacing: 0.16em;
+}
+.compass-frame img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+@media (max-width: 860px) { .ledger-hero { grid-template-columns: 1fr; } }
 
-    section.block { padding: clamp(50px, 7vh, 84px) 0; border-bottom: 1.5px solid var(--line); }
-    .sec-kicker { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); margin: 0 0 8px 0; }
-    .sec-title { font-family: var(--serif); font-size: clamp(2rem, 4.2vw, 3.2rem); font-weight: 700; line-height: 1.05; color: var(--ink); margin: 0 0 26px 0; }
+.l-sec { max-width: 1180px; margin: 0 auto; padding: 56px clamp(18px, 4vw, 48px); border-top: 1px solid var(--line); }
+.l-h2 { font-family: 'Cinzel', serif; font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 10px 0 28px; color: var(--map); }
 
-    /* 3-Column Documentation & Merch */
-    .three-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-    .card {
-      border: 1.5px solid var(--ink);
-      background: var(--paper);
-      padding: 12px;
-      display: flex; flex-direction: column; gap: 10px;
-    }
-    .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-    .card h3 { font-family: var(--serif); font-size: 1.45rem; margin: 4px 0 0 0; color: var(--ink); }
-    .card p { font-size: 14.5px; color: var(--muted); margin: 0; }
+/* CAPTAIN'S LOGBOOK TABLE */
+.logbook { width: 100%; border-collapse: collapse; font-family: 'IBM Plex Mono', monospace; font-size: 0.82rem; }
+.logbook th, .logbook td { padding: 16px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.logbook th { color: var(--brass); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; background: var(--slate); }
+.logbook td.title { font-family: 'Newsreader', serif; font-size: 1.05rem; color: var(--map); }
+.logbook td.desc { font-family: 'Newsreader', serif; font-size: 0.96rem; color: var(--muted); }
 
-    .pillar-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-    footer { padding: 40px 0 56px; background: var(--sand); border-top: 2px solid var(--ink); }
-    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-family: var(--mono); font-size: 11.5px; font-weight: 600; color: var(--ink); }
+.field-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 24px; }
+.field-strip figure { border: 1px solid var(--line); background: var(--slate); padding: 10px; }
+.field-strip img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.field-strip figcaption { font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem; color: var(--brass); margin-top: 10px; }
+@media (max-width: 780px) { .field-strip { grid-template-columns: 1fr; } }
 
-    @media (max-width: 860px) {
-      .hero-grid, .three-grid { grid-template-columns: 1fr; }
-      .hide-sm { display: none; }
-    }
-  </style>
+/* QAWWAM TRACKER + GEAR */
+.qawwam-split { display: grid; grid-template-columns: 1fr 1.1fr; gap: 36px; align-items: start; }
+.q-box { background: var(--slate); border: 1px solid var(--brass); padding: 26px; }
+.q-score { font-family: 'Cinzel', serif; font-size: 2.3rem; color: var(--brass); margin: 8px 0 16px; }
+.q-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 0.98rem; cursor: pointer; }
+.q-item input { accent-color: var(--brass); width: 17px; height: 17px; }
+.gear-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.gear-card { border: 1px solid var(--line); background: var(--slate); padding: 8px; text-align: center; }
+.gear-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+.gear-card figcaption { font-family: 'IBM Plex Mono', monospace; font-size: 0.68rem; color: var(--muted); margin-top: 8px; }
+@media (max-width: 860px) { .qawwam-split { grid-template-columns: 1fr; } }
+
+#eco-adaptive-hub { max-width: 1180px; margin: 0 auto; padding: 40px clamp(18px, 4vw, 48px); }
+.f-footer { border-top: 1px solid var(--line); padding: 42px clamp(18px, 4vw, 52px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--muted); }
+.f-footer a:hover { color: var(--brass); }
+</style>
+
+<style id="unleashed-v7-teak-brass">
+/* ==========================================================================
+   AL-MUTTAQIN FATHERS V7 UNLEASHED: MIDNIGHT TEAK, IRON & BURNISHED BRASS LEDGER
+   Deep Midnight Teak #0D1512 • Aged Iron #15211C • Burnished Brass #D4A146 • Archival Bone #F4EFE6
+   ========================================================================== */
+:root {
+  --bg: #0D1512 !important;
+  --paper: #141F1B !important;
+  --sand: #1C2A24 !important;
+  --ink: #F4EFE6 !important;
+  --text: #EDE7DC !important;
+  --muted: #A9B5AE !important;
+  --brass: #D4A146 !important;
+  --brass-soft: rgba(212, 161, 70, 0.16) !important;
+  --line: rgba(212, 161, 70, 0.28) !important;
+}
+html, body {
+  background: linear-gradient(180deg, #0D1512 0%, #101A16 100%) !important;
+  color: #EDE7DC !important;
+}
+.topbar {
+  background: rgba(13, 21, 18, 0.94) !important;
+  border-bottom: 2px solid #D4A146 !important;
+}
+.brand { color: #F4EFE6 !important; }
+.pill {
+  background: #141F1B !important;
+  color: #F4EFE6 !important;
+  border-color: rgba(212, 161, 70, 0.55) !important;
+}
+.pill:hover { background: rgba(212, 161, 70, 0.22) !important; }
+.pill.brass { background: #D4A146 !important; color: #0D1512 !important; border-color: #D4A146 !important; font-weight: 700; }
+
+.hero { border-bottom: 3px double #D4A146 !important; }
+.coord-line { color: #D4A146 !important; border-bottom-color: rgba(212, 161, 70, 0.26) !important; }
+.hero-title, .sec-title { color: #FFFBF2 !important; }
+.chart-frame {
+  background: #141F1B !important;
+  border: 2px solid #D4A146 !important;
+  outline-color: rgba(244, 239, 230, 0.28) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55) !important;
+}
+.ledger-panel, .card, .qawwam-row, .log-item {
+  background: #141F1B !important;
+  border-color: rgba(212, 161, 70, 0.36) !important;
+  color: #EDE7DC !important;
+}
+.ledger-quote { color: #F4EFE6 !important; border-left-color: #D4A146 !important; }
+</style>
+
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="index.html">
-      <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Al Muttaqin" />
-      <span>PILAR 05 · FATHERS (RIJALUL MUTTAQIN)</span>
-    </a>
-    <nav class="nav-links" aria-label="Navigasi Fathers">
-      <a class="pill hide-sm" href="index.html">← Portal Induk</a>
-      <a class="pill brass" href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener">Hubungi Pengurus →</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <div class="coord-line">
-          <span>PILAR 05 · RIJALUL MUTTAQIN</span>
-          <span>BAPAK-BAPAK, KEPALA KELUARGA &amp; SESEPUH · RAWA BUAYA</span>
-        </div>
-        <h1 class="hero-title">Ayah Berilmu,<br />Keluarga Bertakwa.</h1>
-        <div class="hero-grid">
-          <div class="chart-frame">
-            <img src="./foto-fathers-hero.jpg" alt="Kebersamaan Rijalul Muttaqin Fathers" />
-          </div>
-          <div class="ledger-panel">
-            <div>
-              <p class="sec-kicker">KOMPAS QAWWAM</p>
-              <p>
-                Ruang kajian rutin, tadarus, dan silaturahmi bagi kaum bapak serta sesepuh Majelis Ta'lim Al Muttaqin. Menguatkan ilmu, keteladanan di rumah, serta kekompakan jamaah Musholla.
-              </p>
-            </div>
-            <blockquote class="ledger-quote">
-              “Ketika seorang ayah rajin duduk di majelis ilmu, rumah tangganya ikut menemukan arah dan ketenangan.”
-            </blockquote>
-            <a class="pill brass" style="text-align:center;padding:12px;" href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener">Info Jadwal Kajian Bapak-Bapak →</a>
-          </div>
-        </div>
-      </div>
-    </section>
+<header class="compass-nav">
+  <a href="index.html" class="c-brand">RIJALUL MUTTAQIN · PILAR 05</a>
+  <nav class="c-links">
+    <a href="#logbook">Logbook Kajian</a>
+    <a href="#qawwam">Qawwam 100</a>
+    <a href="index.html">Portal Induk</a>
+  </nav>
+</header>
 
-    <section class="block">
-      <div class="wrap">
-        <p class="sec-kicker">01 / JEJAK KEBERSAMAAN</p>
-        <h2 class="sec-title">Kajian, Jamaah &amp; Silaturahmi</h2>
-        <div class="three-grid">
-          <article class="card">
-            <img src="./foto-fathers-kajian.jpg" alt="Kajian Rutin Rijalul Muttaqin" loading="lazy" />
-            <h3>Kajian Rutin Kitab</h3>
-            <p>Mempelajari aqidah, fiqih ibadah, dan peran kepemimpinan keluarga secara tenang dan mendalam.</p>
-          </article>
-          <article class="card">
-            <img src="./foto-fathers-jamaah.jpg" alt="Kebersamaan Jamaah Musholla Al Muttaqin" loading="lazy" />
-            <h3>Kekompakan Jamaah</h3>
-            <p>Menjaga shaf, memakmurkan Musholla Al-Muttaqin, dan menjadi teladan bagi generasi muda.</p>
-          </article>
-          <article class="card">
-            <img src="./foto-fathers-silaturahmi.jpg" alt="Silaturahmi Bapak-Bapak Al Muttaqin" loading="lazy" />
-            <h3>Silaturahmi &amp; Musyawarah</h3>
-            <p>Merawat persaudaraan antarwarga melalui pertemuan hangat dan kerja bakti bersama.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="block">
-      <div class="wrap">
-        <p class="sec-kicker">02 / PERLENGKAPAN QAWWAM</p>
-        <h2 class="sec-title">Identitas Resmi Rijalul Muttaqin</h2>
-        <div class="three-grid">
-          <article class="card">
-            <img src="./assets/merch/qawwam-01-koko.jpg" alt="Baju Koko Qawwam" loading="lazy" />
-            <h3>Koko Qawwam</h3>
-            <p>Seragam rapi dan nyaman untuk kajian pekanan serta peringatan hari besar.</p>
-          </article>
-          <article class="card">
-            <img src="./assets/merch/qawwam-02-peci.jpg" alt="Peci Resmi Qawwam" loading="lazy" />
-            <h3>Peci Rijalul Muttaqin</h3>
-            <p>Pelengkap ibadah harian yang sederhana dan berwibawa.</p>
-          </article>
-          <article class="card">
-            <img src="./assets/merch/qawwam-04-jurnal.jpg" alt="Jurnal Catatan Kajian Qawwam" loading="lazy" />
-            <h3>Jurnal Catatan Kajian</h3>
-            <p>Buku catatan ukuran ringkas untuk merangkum faedah ilmu di majelis.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" style="border-bottom:none;">
-      <div class="wrap">
-        <p class="sec-kicker">03 / ARSIP &amp; UPDATE LIVE CMS</p>
-        <h2 class="sec-title">Pustaka &amp; Kabar Fathers</h2>
-        <div id="eco-adaptive-hub" data-eco-pillar="FATHERS"></div>
-        <div class="pillar-bar">
-          <a class="pill" href="index.html">Portal Induk</a>
-          <a class="pill" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">01 Kids</a>
-          <a class="pill" href="al-muttaqin-brothers.html">02 Brothers</a>
-          <a class="pill" href="al-muttaqin-sisters.html">03 Sisters</a>
-          <a class="pill" href="al-muttaqin-mothers.html">04 Mothers</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap foot-row">
-      <span>MAJELIS TA'LIM AL MUTTAQIN · PILAR 05 FATHERS</span>
-      <span>MEMBANGUN GENERASI CINTA AL-QUR'AN</span>
+<main>
+  <section class="ledger-hero">
+    <div>
+      <div class="mono">Pilar 05 · Al-Muttaqin Fathers · Rawa Buaya</div>
+      <h1>Ayah Berilmu, Keluarga Bertakwa.</h1>
+      <p class="hero-lead">Mengokohkan aqidah, sunnah, dan tanggung jawab Qawwam melalui kajian kitab bersanad, halaqah tahsin, jadwal imam harian, dan 13 seri buku cetak ISO A5.</p>
+      <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-brass">Gabung Majelis Bapak-Bapak →</a>
     </div>
-  </footer>
+    <figure class="compass-frame">
+      <img src="./foto-fathers-hero.jpg" alt="Pengajian Bapak-Bapak Al-Muttaqin Fathers">
+    </figure>
+  </section>
 
-  <script src="fathers-cms-config.js"></script>
-  <script src="cms-config.js"></script>
-  <script src="ecosystem-adaptive-hub.js"></script>
+  <section id="logbook" class="l-sec">
+    <div class="mono">Captain's Logbook · Siklus Resmi</div>
+    <h2 class="l-h2">Program &amp; Keteladanan Rijalul Muttaqin</h2>
+    <table class="logbook">
+      <thead>
+        <tr><th>Kode</th><th>Program Utama</th><th>Fokus Pembinaan</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>LOG-01</td><td class="title">Kajian Kitab &amp; Aqidah</td><td class="desc">Pembinaan fikih Mazhab Syafi'i, aqidah Ahlussunnah, dan adab pemimpin rumah tangga.</td></tr>
+        <tr><td>LOG-02</td><td class="title">Halaqah Tahsin &amp; Imam Harian</td><td class="desc">Jadwal imam sholat rawatib Senin–Ahad dan perbaikan bacaan Al-Qur'an kaum bapak.</td></tr>
+        <tr><td>LOG-03</td><td class="title">13 Buku &amp; Modul Kajian A5</td><td class="desc">Pustaka cetak mandiri seri Qawwam sebagai pegangan belajar keluarga.</td></tr>
+        <tr><td>LOG-04</td><td class="title">Silaturahmi &amp; Khidmat Jamaah</td><td class="desc">Musyawarah kemakmuran musholla, zakat, qurban, dan solidaritas warga.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="field-strip">
+      <figure><img src="./foto-fathers-kajian.jpg" alt="Kajian Fathers"><figcaption>01 / KAJIAN KITAB KAUM BAPAK</figcaption></figure>
+      <figure><img src="./foto-fathers-jamaah.jpg" alt="Jamaah Fathers"><figcaption>02 / SHAF JAMAAH MUSHOLLA</figcaption></figure>
+      <figure><img src="./foto-fathers-silaturahmi.jpg" alt="Silaturahmi Fathers"><figcaption>03 / SILATURAHMI RIJALUL MUTTAQIN</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="qawwam" class="l-sec">
+    <div class="qawwam-split">
+      <div class="q-box">
+        <div class="mono">Audit Harian Pemimpin Keluarga</div>
+        <div class="q-score"><span id="qScore">0</span> / 100</div>
+        <label class="q-item"><span>Sholat berjamaah &amp; menjaga waktu (25)</span><input type="checkbox" class="q-chk" value="25"></label>
+        <label class="q-item"><span>Memimpin doa / dzikir di rumah (25)</span><input type="checkbox" class="q-chk" value="25"></label>
+        <label class="q-item"><span>Hadir kajian / tahsin pekan ini (25)</span><input type="checkbox" class="q-chk" value="25"></label>
+        <label class="q-item"><span>Membersamai anak belajar adab (25)</span><input type="checkbox" class="q-chk" value="25"></label>
+      </div>
+      <div>
+        <div class="mono">Atribut Eksklusif · Qawwam Series</div>
+        <h2 class="l-h2" style="margin-bottom:18px;">Perlengkapan Khidmat</h2>
+        <div class="gear-grid">
+          <figure class="gear-card"><img src="./assets/merch/qawwam-01-koko.jpg" alt="Koko Qawwam"><figcaption>Koko Qawwam</figcaption></figure>
+          <figure class="gear-card"><img src="./assets/merch/qawwam-02-peci.jpg" alt="Peci Qawwam"><figcaption>Peci Identitas</figcaption></figure>
+          <figure class="gear-card"><img src="./assets/merch/qawwam-04-jurnal.jpg" alt="Jurnal Qawwam"><figcaption>Jurnal Kajian</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="eco-adaptive-hub" data-eco-pillar="FATHERS"></section>
+</main>
+
+<footer class="f-footer">
+  <span>AL-MUTTAQIN FATHERS (RIJALUL MUTTAQIN) · MUSHOLLA AL-MUTTAQIN</span>
+  <div style="display:flex;gap:18px;flex-wrap:wrap;">
+    <a href="index.html">← Portal Induk</a>
+    <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">Kids</a>
+    <a href="al-muttaqin-brothers.html">Brothers</a>
+    <a href="al-muttaqin-sisters.html">Sisters</a>
+    <a href="al-muttaqin-mothers.html">Mothers</a>
+  </div>
+</footer>
+
+<script>
+const qChks = document.querySelectorAll('.q-chk');
+qChks.forEach(c => c.addEventListener('change', () => {
+  let s = 0; qChks.forEach(x => { if (x.checked) s += Number(x.value); });
+  document.getElementById('qScore').textContent = s;
+}));
+</script>
+<script src="fathers-cms-config.js"></script>
+<script src="cms-config.js"></script>
+<script src="ecosystem-adaptive-hub.js"></script>
 </body>
 </html>

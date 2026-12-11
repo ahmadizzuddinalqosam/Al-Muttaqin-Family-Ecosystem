@@ -1,259 +1,483 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Al Muttaqin Family Ecosystem — Portal Induk 5 Pilar | Majelis Ta'lim Al Muttaqin</title>
-  <meta name="description" content="Satu Rumah Pembinaan, Lima Pilar Keluarga — Majelis Ta'lim Al Muttaqin Rawa Buaya: Kids, Brothers, Sisters, Mothers, dan Fathers." />
-  <link rel="icon" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #F8F6F0;
-      --paper: #FFFFFF;
-      --stone: #EDE8DC;
-      --emerald: #125A3E;
-      --emerald-soft: #E5F2EC;
-      --gold: #B07D20;
-      --ink: #1C201E;
-      --muted: #4E5652;
-      --line: rgba(18, 90, 62, 0.18);
-      --serif: 'Cormorant Garamond', Georgia, serif;
-      --sans: 'Inter', sans-serif;
-      --mono: 'JetBrains Mono', monospace;
-      --ease: cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; overflow-x: clip; }
-    a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Muttaqin Family Ecosystem — Portal Induk 5 Pilar | Majelis Ta'lim Al Muttaqin</title>
+<meta name="description" content="Satu Rumah Pembinaan, Lima Pilar Keluarga: Kids, Brothers, Sisters, Mothers, dan Fathers. Musholla Al-Muttaqin Rawa Buaya, Jakarta Barat.">
+<link rel="icon" type="image/png" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --stone: #EFECE6;
+  --stone-deep: #E2DDD3;
+  --moss: #0F261D;
+  --moss-soft: #1B3B2E;
+  --brass: #B88A3E;
+  --ink: #121714;
+  --muted: #525B55;
+  --line: rgba(15, 38, 29, 0.14);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--stone); color: var(--ink); font-family: 'Plus Jakarta Sans', sans-serif; }
+body { overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
 
-    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 clamp(18px, 4.5vw, 48px); }
+/* TOP ARCHITECTURAL RAIL */
+.rail {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px clamp(18px, 4vw, 48px);
+  background: rgba(239, 236, 230, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand img { width: 34px; height: 34px; object-fit: contain; }
+.brand-name { font-family: 'Fraunces', serif; font-weight: 800; font-size: 1.05rem; letter-spacing: -0.02em; color: var(--moss); }
+.brand-sub { font-family: 'Space Mono', monospace; font-size: 0.65rem; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+.rail-nav { display: flex; align-items: center; gap: 22px; font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.rail-nav a:hover { color: var(--brass); }
+.rail-cta {
+  padding: 8px 16px; border: 1px solid var(--moss); color: var(--moss);
+  font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+  transition: all .25s ease;
+}
+.rail-cta:hover { background: var(--moss); color: var(--stone); }
+@media (max-width: 860px) { .rail-nav { display: none; } }
 
-    .topbar {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(248, 246, 240, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1.5px solid var(--emerald);
-      padding: 13px clamp(18px, 4.5vw, 48px);
-      display: flex; justify-content: space-between; align-items: center; gap: 12px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--emerald); }
-    .brand img { width: 32px; height: 32px; object-fit: contain; }
-    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
-    .pill {
-      font-family: var(--mono); font-size: 11px; font-weight: 600; text-transform: uppercase;
-      padding: 7px 13px; border-radius: 999px; border: 1.5px solid var(--emerald); background: var(--paper); color: var(--emerald);
-    }
-    .pill:hover { background: var(--emerald-soft); }
-    .pill.solid { background: var(--emerald); color: #FFFFFF; }
+/* ATRIUM HEADER */
+.atrium-head {
+  padding: clamp(32px, 5vw, 64px) clamp(18px, 4vw, 48px) 24px;
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: end;
+}
+.coord { font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.16em; color: var(--brass); text-transform: uppercase; margin-bottom: 12px; }
+h1 {
+  font-family: 'Fraunces', serif; font-weight: 600;
+  font-size: clamp(2.4rem, 5.4vw, 5rem); line-height: 0.98; letter-spacing: -0.03em; color: var(--moss);
+}
+h1 em { font-style: italic; font-weight: 300; color: var(--brass); }
+.atrium-lead { font-size: 1rem; line-height: 1.65; color: var(--muted); max-width: 44ch; justify-self: end; }
+@media (max-width: 860px) {
+  .atrium-head { grid-template-columns: 1fr; }
+  .atrium-lead { justify-self: start; }
+}
 
-    /* Sunlit Architectural Atrium Hero */
-    .hero { padding: clamp(36px, 6vh, 68px) 0 clamp(44px, 7vh, 76px); border-bottom: 1.5px solid var(--line); }
-    .kicker { font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin: 0 0 10px 0; }
-    .hero-title {
-      font-family: var(--serif);
-      font-size: clamp(2.8rem, 7vw, 5.8rem);
-      font-weight: 700;
-      line-height: 0.94;
-      color: var(--emerald);
-      margin: 0 0 18px 0;
-      max-width: 16ch;
-    }
-    .hero-sub { font-size: 16.5px; color: var(--muted); max-width: 60ch; margin: 0 0 36px 0; }
+/* SIGNATURE CENTERPIECE: THE FIVE DOORS */
+.doors-wrap {
+  padding: 12px clamp(12px, 3vw, 48px) 48px;
+}
+.doors {
+  display: flex; gap: 10px; height: clamp(460px, 68vh, 660px);
+  width: 100%;
+}
+.door {
+  position: relative; flex: 1; min-width: 0; overflow: hidden;
+  border-radius: 180px 180px 10px 10px;
+  background: var(--moss);
+  cursor: pointer;
+  transition: flex 0.65s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.5s ease;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 26px 22px; color: #fff;
+}
+.door::before {
+  content: ''; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(180deg, rgba(15,38,29,0.55) 0%, rgba(15,38,29,0.2) 40%, rgba(10,22,17,0.88) 100%);
+  transition: opacity .45s ease;
+}
+.door img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  filter: saturate(0.75) contrast(1.05);
+  transform: scale(1.04);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+}
+.door:hover, .door.active { flex: 3.4; border-radius: 28px 28px 10px 10px; }
+.door:hover img, .door.active img { transform: scale(1); filter: saturate(1.08) contrast(1.05); }
+.door-top, .door-bottom { position: relative; z-index: 2; }
+.door-num {
+  font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.18em;
+  color: #E7C888; display: inline-block; padding: 4px 10px;
+  border: 1px solid rgba(231,200,136,0.45); border-radius: 99px;
+  background: rgba(15,38,29,0.45); backdrop-filter: blur(6px);
+}
+.door-title {
+  font-family: 'Fraunces', serif; font-size: clamp(1.35rem, 2.2vw, 2.2rem);
+  font-weight: 600; line-height: 1.05; margin-bottom: 8px;
+}
+.door-soul {
+  font-size: 0.9rem; line-height: 1.5; color: rgba(255,255,255,0.86);
+  max-height: 0; opacity: 0; overflow: hidden;
+  transition: opacity 0.4s ease 0.1s, max-height 0.5s ease;
+}
+.door:hover .door-soul, .door.active .door-soul { max-height: 140px; opacity: 1; margin-bottom: 16px; }
+.door-enter {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+  padding: 10px 16px; background: var(--stone); color: var(--moss); font-weight: 700;
+  opacity: 0; transform: translateY(10px);
+  transition: all 0.35s ease 0.15s;
+}
+.door:hover .door-enter, .door.active .door-enter { opacity: 1; transform: translateY(0); }
+.door-enter:hover { background: var(--brass); color: #fff; }
+@media (max-width: 900px) {
+  .doors { flex-direction: column; height: auto; }
+  .door { border-radius: 20px; min-height: 160px; flex: none; }
+  .door.active, .door:hover { flex: none; min-height: 320px; }
+  .door .door-soul { max-height: 140px; opacity: 1; margin-bottom: 12px; }
+  .door .door-enter { opacity: 1; transform: none; }
+}
 
-    /* FIVE SUNLIT ARCHED DOORS (ZERO DARK OVERLAYS!) */
-    .doors-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 16px;
-    }
-    .door {
-      border: 1.5px solid var(--emerald);
-      border-radius: 140px 140px 14px 14px;
-      background: var(--paper);
-      padding: 10px;
-      display: flex; flex-direction: column; gap: 12px;
-      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
-      box-shadow: 0 8px 24px rgba(18, 90, 62, 0.06);
-    }
-    .door:hover { transform: translateY(-6px); box-shadow: 0 16px 32px rgba(18, 90, 62, 0.14); }
-    .door-arch {
-      border-radius: 130px 130px 8px 8px;
-      overflow: hidden;
-      aspect-ratio: 3 / 4;
-      background: var(--stone);
-    }
-    .door-arch img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s var(--ease); }
-    .door:hover .door-arch img { transform: scale(1.05); }
-    .door-meta { padding: 4px 6px 8px; display: flex; flex-direction: column; gap: 4px; }
-    .door-num { font-family: var(--mono); font-size: 10.5px; font-weight: 700; color: var(--gold); letter-spacing: 0.12em; }
-    .door-name { font-family: var(--serif); font-size: 1.55rem; font-weight: 700; color: var(--emerald); line-height: 1.05; }
-    .door-desc { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+/* SANCTUARY QUIET STRIP */
+.section { padding: clamp(56px, 7vw, 96px) clamp(18px, 4vw, 48px); border-top: 1px solid var(--line); }
+.sec-label { font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); margin-bottom: 12px; }
+.sec-title { font-family: 'Fraunces', serif; font-size: clamp(1.9rem, 3.6vw, 3.1rem); line-height: 1.08; color: var(--moss); margin-bottom: 32px; max-width: 22ch; }
 
-    section.block { padding: clamp(50px, 7vh, 84px) 0; border-bottom: 1.5px solid var(--line); }
-    .sec-title { font-family: var(--serif); font-size: clamp(2rem, 4.2vw, 3.2rem); font-weight: 700; color: var(--emerald); margin: 0 0 24px 0; line-height: 1.05; }
+.sanctuary-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 16px; }
+.sanctuary-card { position: relative; overflow: hidden; background: var(--moss); aspect-ratio: 4/3; }
+.sanctuary-card.tall { aspect-ratio: auto; min-height: 360px; }
+.sanctuary-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+.sanctuary-card:hover img { transform: scale(1.04); }
+.sanctuary-cap {
+  position: absolute; bottom: 0; left: 0; right: 0; padding: 18px;
+  background: linear-gradient(transparent, rgba(15,38,29,0.88));
+  color: #fff; font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.08em;
+}
+@media (max-width: 860px) { .sanctuary-grid { grid-template-columns: 1fr; } }
 
-    /* Pustaka 5 Artikel SEO */
-    .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .article-card {
-      border: 1.5px solid var(--line);
-      background: var(--paper);
-      border-radius: 12px;
-      padding: 20px;
-      display: flex; flex-direction: column; gap: 8px;
-      transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
-    }
-    .article-card:hover { border-color: var(--emerald); transform: translateY(-2px); }
-    .article-card span { font-family: var(--mono); font-size: 10.5px; font-weight: 600; color: var(--gold); text-transform: uppercase; }
-    .article-card strong { font-family: var(--serif); font-size: 1.45rem; color: var(--emerald); line-height: 1.15; }
-    .article-card p { font-size: 13.5px; color: var(--muted); margin: 0; }
+/* 4 PAGAR ADAB */
+.adab-band {
+  background: var(--moss); color: var(--stone);
+  padding: clamp(48px, 6vw, 84px) clamp(18px, 4vw, 48px);
+}
+.adab-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 32px; }
+.adab-item { border-top: 1px solid rgba(239,236,230,0.22); padding-top: 18px; }
+.adab-item span { font-family: 'Space Mono', monospace; font-size: 0.72rem; color: #E7C888; }
+.adab-item h3 { font-family: 'Fraunces', serif; font-size: 1.3rem; margin: 8px 0; font-weight: 600; }
+.adab-item p { font-size: 0.88rem; line-height: 1.6; color: rgba(239,236,230,0.78); }
+@media (max-width: 900px) { .adab-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .adab-grid { grid-template-columns: 1fr; } }
 
-    footer { padding: 42px 0 56px; background: var(--stone); }
-    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--emerald); }
+/* PUSTAKA + ZAKAT UTILITY SPLIT */
+.utility-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+.pustaka-list { list-style: none; border-top: 1px solid var(--line); }
+.pustaka-list li a {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 20px 4px; border-bottom: 1px solid var(--line);
+  transition: padding-left .25s ease, color .25s ease;
+}
+.pustaka-list li a:hover { padding-left: 14px; color: var(--brass); }
+.pustaka-title { font-family: 'Fraunces', serif; font-size: 1.2rem; font-weight: 600; }
+.pustaka-meta { font-family: 'Space Mono', monospace; font-size: 0.7rem; color: var(--muted); white-space: nowrap; }
 
-    @media (max-width: 1024px) { .doors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 720px) {
-      .doors-grid, .article-grid { grid-template-columns: 1fr; }
-      .door { border-radius: 28px; }
-      .door-arch { border-radius: 20px; aspect-ratio: 16 / 10; }
-      .hide-sm { display: none; }
-    }
-  </style>
+.zakat-box {
+  background: var(--stone-deep); padding: 32px; border: 1px solid var(--line);
+}
+.zakat-box h3 { font-family: 'Fraunces', serif; font-size: 1.5rem; color: var(--moss); margin-bottom: 6px; }
+.zakat-box p { font-size: 0.86rem; color: var(--muted); margin-bottom: 20px; line-height: 1.5; }
+.zakat-field { margin-bottom: 14px; }
+.zakat-field label { display: block; font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; color: var(--moss); }
+.zakat-field input {
+  width: 100%; padding: 12px 14px; border: 1px solid var(--line); background: var(--stone);
+  font-family: 'Space Mono', monospace; font-size: 0.95rem; color: var(--ink);
+}
+.zakat-res {
+  margin-top: 18px; padding: 16px; background: var(--moss); color: var(--stone);
+  font-family: 'Space Mono', monospace; font-size: 0.82rem; line-height: 1.6;
+}
+.zakat-res strong { color: #E7C888; font-size: 1.05rem; display: block; margin-top: 4px; }
+@media (max-width: 900px) { .utility-grid { grid-template-columns: 1fr; } }
+
+/* CMS HUB WRAPPER */
+#eco-adaptive-hub { padding: 48px clamp(18px, 4vw, 48px); border-top: 1px solid var(--line); }
+
+/* FOOTER */
+footer {
+  background: #0A1913; color: rgba(239,236,230,0.82);
+  padding: 56px clamp(18px, 4vw, 48px);
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px;
+  font-size: 0.88rem; line-height: 1.7;
+}
+footer h4 { font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.14em; color: #E7C888; text-transform: uppercase; margin-bottom: 14px; }
+footer a { display: block; padding: 3px 0; color: rgba(239,236,230,0.75); }
+footer a:hover { color: #fff; }
+@media (max-width: 800px) { footer { grid-template-columns: 1fr; } }
+</style>
+
+<style id="unleashed-v7-sanctuary-atrium">
+/* ==========================================================================
+   PORTAL INDUK V7 UNLEASHED: NOCTURNAL EMERALD & BRASS SANCTUARY ATRIUM
+   Maghrib/Isya Musholla Glow (#071A13) × Burnished Brass (#D9A441) × Warm Limestone Lower Deck (#F6F2E9)
+   ========================================================================== */
+.topbar {
+  background: rgba(7, 26, 19, 0.94) !important;
+  color: #F6F2E9 !important;
+  border-bottom: 1.5px solid rgba(217, 164, 65, 0.42) !important;
+}
+.topbar .brand { color: #F6F2E9 !important; }
+.topbar .pill {
+  background: rgba(255,255,255,0.06) !important;
+  color: #F6F2E9 !important;
+  border-color: rgba(217, 164, 65, 0.5) !important;
+}
+.topbar .pill.solid { background: #D9A441 !important; color: #071A13 !important; border-color: #D9A441 !important; font-weight: 700; }
+
+/* HERO ATRIUM: DEEP SANCTUARY EMERALD WITH 5 ILLUMINATED ARCHED DOORS */
+.hero {
+  background: radial-gradient(circle at 50% 0%, rgba(217, 164, 65, 0.20), transparent 55%),
+              linear-gradient(180deg, #071A13 0%, #0D2B20 100%) !important;
+  color: #F6F2E9 !important;
+  border-bottom: 3px solid #D9A441 !important;
+}
+.hero .kicker { color: #E8BC66 !important; }
+.hero .hero-title { color: #FFFDF8 !important; }
+.hero .hero-sub { color: rgba(246, 242, 233, 0.82) !important; }
+
+.door {
+  background: #103326 !important;
+  border: 1.5px solid rgba(217, 164, 65, 0.55) !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42) !important;
+}
+.door:hover {
+  transform: translateY(-8px) !important;
+  border-color: #F2CB78 !important;
+  box-shadow: 0 24px 54px rgba(217, 164, 65, 0.26) !important;
+}
+.door-num { color: #F2CB78 !important; }
+.door-name { color: #FFFDF8 !important; }
+.door-desc { color: rgba(246, 242, 233, 0.78) !important; }
+
+footer {
+  background: #071A13 !important;
+  color: #F6F2E9 !important;
+  border-top: 2px solid #D9A441 !important;
+}
+footer a, footer p { color: rgba(246, 242, 233, 0.80) !important; }
+</style>
+
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./index.html">
-      <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Majelis Ta'lim Al Muttaqin" />
-      <span>MAJELIS TA'LIM AL MUTTAQIN · PORTAL INDUK</span>
-    </a>
-    <nav class="nav-links" aria-label="Navigasi Portal Induk">
-      <a class="pill hide-sm" href="https://ahmadizzuddinalqosam.github.io/">Arah Pulang</a>
-      <a class="pill solid" href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener">Hubungi Kami →</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <p class="kicker">MEMBANGUN GENERASI CINTA AL-QUR'AN · RAWA BUAYA, JAKARTA BARAT</p>
-        <h1 class="hero-title">Satu Rumah Pembinaan, Lima Pintu Keluarga.</h1>
-        <p class="hero-sub">
-          Pilih pintu sesuai usia dan kebutuhan belajar keluarga Anda. Setiap pilar dirancang khusus dengan kurikulum, buku cetak ISO A5, dan ruang dokumentasi yang saling terhubung.
-        </p>
-
-        <div class="doors-grid">
-          <a class="door" data-door="0" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">
-            <div class="door-arch">
-              <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/foto-kids-tpa-v2.jpg" alt="Al Muttaqin Kids" />
-            </div>
-            <div class="door-meta">
-              <span class="door-num">PINTU 01 · PAUD–SD</span>
-              <span class="door-name">Kids</span>
-              <span class="door-desc">TPA, 4 Game Edukasi 3D, dan buku cerita anak.</span>
-            </div>
-          </a>
-
-          <a class="door" data-door="1" href="al-muttaqin-brothers.html">
-            <div class="door-arch">
-              <img src="./foto-brothers-hero.jpg" alt="Al Muttaqin Brothers" />
-            </div>
-            <div class="door-meta">
-              <span class="door-num">PINTU 02 · PEMUDA</span>
-              <span class="door-name">Brothers</span>
-              <span class="door-desc">Tahsin pemuda, hadroh, dan kepemimpinan lapangan.</span>
-            </div>
-          </a>
-
-          <a class="door" data-door="2" href="al-muttaqin-sisters.html">
-            <div class="door-arch">
-              <img src="./foto-sisters-hero-v2.jpg" alt="Al Muttaqin Sisters — ruang teduh tanpa wajah" />
-            </div>
-            <div class="door-meta">
-              <span class="door-num">PINTU 03 · MUSLIMAH MUDA</span>
-              <span class="door-name">Sisters</span>
-              <span class="door-desc">Kajian muslimah muda yang teduh &amp; menjaga privasi.</span>
-            </div>
-          </a>
-
-          <a class="door" data-door="3" href="al-muttaqin-mothers.html">
-            <div class="door-arch">
-              <img src="./foto-mothers-hero-v2.jpg" alt="Al Muttaqin Mothers — Ummahat" />
-            </div>
-            <div class="door-meta">
-              <span class="door-num">PINTU 04 · UMMAHAT</span>
-              <span class="door-name">Mothers</span>
-              <span class="door-desc">Tahsin Malam Kamis dan kajian ibu-ibu keluarga.</span>
-            </div>
-          </a>
-
-          <a class="door" data-door="4" href="al-muttaqin-fathers.html">
-            <div class="door-arch">
-              <img src="./foto-fathers-hero.jpg" alt="Al Muttaqin Fathers — Rijalul Muttaqin" />
-            </div>
-            <div class="door-meta">
-              <span class="door-num">PINTU 05 · RIJALUL MUTTAQIN</span>
-              <span class="door-name">Fathers</span>
-              <span class="door-desc">Kajian bapak-bapak, sesepuh, dan silaturahmi jamaah.</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="block">
-      <div class="wrap">
-        <p class="kicker">PUSTAKA TERBUKA AL MUTTAQIN</p>
-        <h2 class="sec-title">Panduan Ibadah &amp; Adab Keluarga</h2>
-        <div class="article-grid">
-          <a class="article-card" href="panduan-tahsin-alquran-pemula.html">
-            <span>AL-QUR'AN</span>
-            <strong>Panduan Tahsin Al-Qur'an Pemula</strong>
-            <p>Langkah dasar memperbaiki makhraj dan tajwid dari nol.</p>
-          </a>
-          <a class="article-card" href="panduan-wudhu-mazhab-syafii.html">
-            <span>FIQIH IBADAH</span>
-            <strong>Panduan Wudhu Mazhab Syafi'i</strong>
-            <p>Rukun, sunnah, dan hal yang membatalkan wudhu secara ringkas.</p>
-          </a>
-          <a class="article-card" href="bacaan-ratib-al-athas-al-haddad.html">
-            <span>DZIKIR &amp; WIRID</span>
-            <strong>Bacaan Ratib Al-Athas &amp; Al-Haddad</strong>
-            <p>Susunan wirid rutin yang dibaca bersama di majelis.</p>
-          </a>
-          <a class="article-card" href="panduan-zakat-fitrah-mal-syafii.html">
-            <span>FIQIH ZAKAT</span>
-            <strong>Panduan Zakat Fitrah &amp; Mal</strong>
-            <p>Ketentuan, nisab, dan tata cara penyaluran zakat.</p>
-          </a>
-          <a class="article-card" href="panduan-adab-anak-muslim-sehari-hari.html">
-            <span>PENDIDIKAN ANAK</span>
-            <strong>Panduan Adab Anak Sehari-hari</strong>
-            <p>Pembiasaan akhlak mulia untuk anak di rumah dan sekolah.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" style="border-bottom:none;">
-      <div class="wrap">
-        <p class="kicker">AUTO-SYNC GOOGLE SHEETS CMS</p>
-        <h2 class="sec-title">Kabar &amp; Arsip Terbaru Ekosistem</h2>
-        <div id="eco-adaptive-hub" data-eco-pillar="ALL"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap foot-row">
-      <span>© 2026 MAJELIS TA'LIM AL MUTTAQIN · RAWA BUAYA, JAKARTA BARAT</span>
-      <span>SATU RUMAH PEMBINAAN, LIMA PILAR KELUARGA</span>
+<header class="rail">
+  <a href="./index.html" class="brand">
+    <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Majelis Ta'lim Al Muttaqin">
+    <div>
+      <div class="brand-name">Al-Muttaqin Family Ecosystem</div>
+      <div class="brand-sub">Musholla Al-Muttaqin · Rawa Buaya</div>
     </div>
-  </footer>
+  </a>
+  <nav class="rail-nav">
+    <a href="#pintu">5 Pilar</a>
+    <a href="#musholla">Musholla</a>
+    <a href="#pustaka">Pustaka &amp; Zakat</a>
+    <a href="https://ahmadizzuddinalqosam.github.io/">Arah Pulang</a>
+  </nav>
+  <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="rail-cta">Hubungi Majelis</a>
+</header>
 
-  <script src="cms-config.js"></script>
-  <script src="ecosystem-adaptive-hub.js"></script>
+<main>
+  <section class="atrium-head">
+    <div>
+      <div class="coord">6°09'S 106°43'E · Portal Induk 5 Pilar · Jakarta Barat</div>
+      <h1>Satu Rumah Pembinaan, <em>Lima Pintu</em> Keluarga.</h1>
+    </div>
+    <p class="atrium-lead">Dari anak yang baru mengeja Iqro hingga ayah yang memimpin keluarga—pilih satu pintu di bawah untuk masuk ke ruang pembinaan yang dibangun khusus sesuai jiwa dan tahap usianya.</p>
+  </section>
+
+  <section id="pintu" class="doors-wrap" aria-label="Lima Pintu Pilar Al-Muttaqin">
+    <div class="doors" id="fiveDoors">
+      <article class="door active" data-door="0">
+        <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/foto-kids-tpa-v2.jpg" alt="Santri TPA Al-Muttaqin Kids">
+        <div class="door-top"><span class="door-num">01 · KIDS</span></div>
+        <div class="door-bottom">
+          <h2 class="door-title">Al-Muttaqin Kids</h2>
+          <p class="door-soul">Dunia ceria mengaji, 4 game edukasi kampung Islam, dan buku pintar 3-in-1 untuk menumbuhkan cinta Al-Qur'an sejak dini.</p>
+          <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="door-enter">Masuk Ruang Kids →</a>
+        </div>
+      </article>
+
+      <article class="door" data-door="1">
+        <img src="./foto-brothers-hero.jpg" alt="Pemuda Al-Muttaqin Brothers">
+        <div class="door-top"><span class="door-num">02 · BROTHERS</span></div>
+        <div class="door-bottom">
+          <h2 class="door-title">Al-Muttaqin Brothers</h2>
+          <p class="door-soul">Ruang gerak pemuda masjid: kajian tajam, hadroh, musyawarah aksi lapangan, dan ukhuwah tanpa ikhtilat.</p>
+          <a href="al-muttaqin-brothers.html" class="door-enter">Masuk Ruang Brothers →</a>
+        </div>
+      </article>
+
+      <article class="door" data-door="2">
+        <img src="./foto-sisters-hero-v2.jpg" alt="Ruang Hening Al-Muttaqin Sisters">
+        <div class="door-top"><span class="door-num">03 · SISTERS</span></div>
+        <div class="door-bottom">
+          <h2 class="door-title">Al-Muttaqin Sisters</h2>
+          <p class="door-soul">Halqah keputrian yang teduh, menjaga sanad ilmu dan privasi penuh dengan kebijakan Zero Face &amp; No-Camera Zone.</p>
+          <a href="al-muttaqin-sisters.html" class="door-enter">Masuk Ruang Sisters →</a>
+        </div>
+      </article>
+
+      <article class="door" data-door="3">
+        <img src="./foto-mothers-hero-v2.jpg" alt="Madrasah Pertama Al-Muttaqin Mothers">
+        <div class="door-top"><span class="door-num">04 · MOTHERS</span></div>
+        <div class="door-bottom">
+          <h2 class="door-title">Al-Muttaqin Mothers</h2>
+          <p class="door-soul">Madrasah pertama keluarga dan penyejuk rumah tangga: kajian Ummahat, 11 seri buku Muslimat, dan ruang belajar yang nyaman.</p>
+          <a href="al-muttaqin-mothers.html" class="door-enter">Masuk Ruang Mothers →</a>
+        </div>
+      </article>
+
+      <article class="door" data-door="4">
+        <img src="./foto-fathers-hero.jpg" alt="Pengajian Bapak-Bapak Al-Muttaqin Fathers">
+        <div class="door-top"><span class="door-num">05 · FATHERS</span></div>
+        <div class="door-bottom">
+          <h2 class="door-title">Al-Muttaqin Fathers</h2>
+          <p class="door-soul">Rijalul Muttaqin: mengokohkan aqidah, sunnah, dan kepemimpinan Qawwam lewat kajian kitab, tahsin, dan keteladanan harian.</p>
+          <a href="al-muttaqin-fathers.html" class="door-enter">Masuk Ruang Fathers →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="musholla" class="section">
+    <div class="sec-label">Dokumentasi Nyata · Bukan Stok AI</div>
+    <h2 class="sec-title">Denyut Asli Musholla Al-Muttaqin</h2>
+    <div class="sanctuary-grid">
+      <figure class="sanctuary-card tall">
+        <img src="./foto-musyawarah-aula.jpg" alt="Musyawarah Aula Musholla Al-Muttaqin">
+        <figcaption class="sanctuary-cap">01 / AULA MUSYAWARAH · KOORDINASI LINTAS PILAR</figcaption>
+      </figure>
+      <figure class="sanctuary-card">
+        <img src="./foto-silaturahmi-majelis.jpg" alt="Silaturahmi Majelis Ta'lim Al-Muttaqin">
+        <figcaption class="sanctuary-cap">02 / SILATURAHMI MAJELIS</figcaption>
+      </figure>
+      <figure class="sanctuary-card">
+        <img src="./foto-ruang-teduh-v3.jpg" alt="Ruang Teduh Musholla Al-Muttaqin">
+        <figcaption class="sanctuary-cap">03 / RUANG TEDUH &amp; HALQAH</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="adab-band">
+    <div class="sec-label" style="color:#E7C888;">Kompas Etika Ekosistem</div>
+    <h2 class="sec-title" style="color:var(--stone); margin-bottom: 12px;">4 Pagar Adab Syar'i Lintas Pilar</h2>
+    <div class="adab-grid">
+      <div class="adab-item">
+        <span>01 / PRIVASI</span>
+        <h3>Zero Face Muslimah</h3>
+        <p>Seluruh dokumentasi publik pilar Sisters dan Mothers menjaga privasi wajah tanpa kompromi.</p>
+      </div>
+      <div class="adab-item">
+        <span>02 / INTERAKSI</span>
+        <h3>Zero Ikhtilat</h3>
+        <p>Pemisahan ruang belajar, forum pemuda, dan tata kelola kegiatan sesuai adab syar'i.</p>
+      </div>
+      <div class="adab-item">
+        <span>03 / KEILMUAN</span>
+        <h3>Sanad &amp; Mazhab Syafi'i</h3>
+        <p>Dikawal 9 Dewan Asatidz dengan rujukan fikih yang jelas dan terdokumentasi ilmiah.</p>
+      </div>
+      <div class="adab-item">
+        <span>04 / PENERBITAN</span>
+        <h3>Buku A5 Mandiri</h3>
+        <p>Kurikulum buku cetak ISO A5 disusun internal lintas generasi untuk kebutuhan nyata jamaah.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pustaka" class="section">
+    <div class="utility-grid">
+      <div>
+        <div class="sec-label">Pustaka Ibadah Keluarga</div>
+        <h2 class="sec-title">5 Panduan Praktis Siap Baca</h2>
+        <ul class="pustaka-list">
+          <li><a href="panduan-wudhu-mazhab-syafii.html"><span class="pustaka-title">Panduan Wudhu Lengkap Mazhab Syafi'i</span><span class="pustaka-meta">FIKIH →</span></a></li>
+          <li><a href="bacaan-ratib-al-athas-al-haddad.html"><span class="pustaka-title">Bacaan Ratib Al-Athas &amp; Ratib Al-Haddad</span><span class="pustaka-meta">DZIKIR →</span></a></li>
+          <li><a href="panduan-tahsin-alquran-pemula.html"><span class="pustaka-title">Panduan Tahsin Al-Qur'an untuk Pemula</span><span class="pustaka-meta">AL-QUR'AN →</span></a></li>
+          <li><a href="panduan-adab-anak-muslim-sehari-hari.html"><span class="pustaka-title">Panduan Adab Anak Muslim Sehari-hari</span><span class="pustaka-meta">TARBIYAH →</span></a></li>
+          <li><a href="panduan-zakat-fitrah-mal-syafii.html"><span class="pustaka-title">Panduan Zakat Fitrah &amp; Mal Mazhab Syafi'i</span><span class="pustaka-meta">ZAKAT →</span></a></li>
+        </ul>
+      </div>
+
+      <div class="zakat-box">
+        <div class="sec-label">Alat Bantu Syafi'i</div>
+        <h3>Kalkulator Zakat Mal (2,5%)</h3>
+        <p>Hitung estimasi kewajiban zakat harta yang telah mencapai nisab setara 85 gram emas dan haul 1 tahun hijriah.</p>
+        <div class="zakat-field">
+          <label for="zakatHarta">Total Harta Bersih (Rp)</label>
+          <input type="number" id="zakatHarta" value="150000000" min="0" step="500000">
+        </div>
+        <div class="zakat-field">
+          <label for="zakatEmas">Harga Emas per Gram Saat Ini (Rp)</label>
+          <input type="number" id="zakatEmas" value="1500000" min="0" step="10000">
+        </div>
+        <div class="zakat-res" id="zakatOut">
+          Nisab (85 gr emas): Rp 127.500.000
+          <strong>Wajib Zakat (2,5%): Rp 3.750.000</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="eco-adaptive-hub" data-eco-pillar="INDUK"></section>
+</main>
+
+<footer>
+  <div>
+    <h4>Majelis Ta'lim Al-Muttaqin</h4>
+    <p>Musholla Al-Muttaqin, Jl. H. Djairi, Rawa Buaya, Cengkareng, Jakarta Barat. Ekosistem pembinaan keluarga Islam berbasis 5 pilar usia.</p>
+  </div>
+  <div>
+    <h4>Pintu 5 Pilar</h4>
+    <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">01 · Al-Muttaqin Kids</a>
+    <a href="al-muttaqin-brothers.html">02 · Al-Muttaqin Brothers</a>
+    <a href="al-muttaqin-sisters.html">03 · Al-Muttaqin Sisters</a>
+    <a href="al-muttaqin-mothers.html">04 · Al-Muttaqin Mothers</a>
+    <a href="al-muttaqin-fathers.html">05 · Al-Muttaqin Fathers</a>
+  </div>
+  <div>
+    <h4>Jaringan Resmi</h4>
+    <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener">WhatsApp Pengurus Majelis</a>
+    <a href="https://maps.google.com/?q=Musholla+Al+Muttaqin+Jl+H+Djairi+Rawa+Buaya+Cengkareng+Jakarta+Barat" target="_blank" rel="noopener">Google Maps Musholla</a>
+    <a href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener">Instagram @majelisalmuttaqin05</a>
+    <a href="https://www.youtube.com/@MajelisAlMuttaqin05" target="_blank" rel="noopener">YouTube @MajelisAlMuttaqin05</a>
+    <a href="https://repository.unusia.ac.id/id/eprint/1002/" target="_blank" rel="noopener">Arsip Penelitian UNUSIA</a>
+  </div>
+</footer>
+
+<script>
+const doors = document.querySelectorAll('#fiveDoors .door');
+doors.forEach(d => {
+  d.addEventListener('mouseenter', () => {
+    doors.forEach(x => x.classList.remove('active'));
+    d.classList.add('active');
+  });
+  d.addEventListener('click', (e) => {
+    if (!e.target.closest('a')) {
+      doors.forEach(x => x.classList.remove('active'));
+      d.classList.add('active');
+    }
+  });
+});
+
+function calcZakat() {
+  const harta = Number(document.getElementById('zakatHarta').value) || 0;
+  const emas = Number(document.getElementById('zakatEmas').value) || 0;
+  const nisab = emas * 85;
+  const fmt = n => 'Rp ' + Math.round(n).toLocaleString('id-ID');
+  const out = document.getElementById('zakatOut');
+  if (harta >= nisab && nisab > 0) {
+    out.innerHTML = `Status: Mencapai Nisab (${fmt(nisab)})<strong>Wajib Zakat (2,5%): ${fmt(harta * 0.025)}</strong>`;
+  } else {
+    out.innerHTML = `Status: Belum Mencapai Nisab (${fmt(nisab)})<strong>Belum Wajib Zakat Mal (Dianjurkan Sedekah)</strong>`;
+  }
+}
+document.getElementById('zakatHarta').addEventListener('input', calcZakat);
+document.getElementById('zakatEmas').addEventListener('input', calcZakat);
+calcZakat();
+</script>
+<script src="cms-config.js"></script>
+<script src="ecosystem-adaptive-hub.js"></script>
 </body>
 </html>

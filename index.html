@@ -4,2470 +4,320 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Al Muttaqin Family Ecosystem — Portal Induk 5 Pilar | Majelis Ta'lim Al Muttaqin</title>
-  <meta name="description" content="Portal Induk Resmi Majelis Ta'lim Al Muttaqin (Mazhab Syafi'i – Ahlussunnah wal Jama'ah). Menyatukan 5 Pilar Pembinaan Keluarga: Al Muttaqin Kids, Brothers, Sisters, Mothers, dan Fathers." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Al Muttaqin Family Ecosystem — Satu Rumah Pembinaan, Lima Pilar Keluarga" />
-  <meta property="og:description" content="Satu rumah, lima pintu — semua buku panduan Ramadhan, jadwal kajian, dan kegiatan anak sampai orang tua di Majelis Ta'lim Al Muttaqin." />
-  <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/og-image.jpg?v=20261210v9" />
+  <meta name="description" content="Portal induk 5 pilar Majelis Ta'lim Al Muttaqin Jakarta Barat: Kids, Brothers, Sisters, Mothers, dan Fathers." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" />
   <link rel="icon" type="image/png" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- Master Brand Guidelines V2.2 Top-Tier Typography (2 Latin + 1 Arabic) -->
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      /* 4 Universal Anchor Colors — Master Brand Guidelines V2.2 (45-25-15-10-5) */
-      --mtm-ivory:          #F8F5EB;   /* 45% Kanvas Hangat & Header 15% */
-      --mtm-ivory-deep:     #F1EBDC;   /* Permukaan Sekunder Hangat */
-      --mtm-emerald:        #125A3E;   /* 25% Muttaqin Deep Emerald */
-      --mtm-emerald-bright: #0B6B3A;   /* Hover / Aksen Hijau Segar */
-      --mtm-mint:           #F2F8F4;   /* Tint Hijau Lembut */
-      --mtm-charcoal:       #232323;   /* 15% Kohl Charcoal (Logo, Teks & Footer) */
-      --mtm-gold:           #D4A037;   /* 10% Waqar Gold (Bingkai & Garis Lockup) */
-      --mtm-gold-soft:      #FFF3C4;   /* Aksen Emas Muda di Latar Gelap */
-      --mtm-white:          #FFFFFF;   /* 5% Permukaan Kartu Bersih */
-      --mtm-border:         #DFD4BB;   /* Hairline Border Hangat */
-      --mtm-muted:          #546059;   /* Metadata & Sub-label */
-
-      /* 5-Pillar Authentic Spectrum (HEX Asli Brand Guideline Tiap Pilar) */
-      --pilar-kids-pri:     #0B6B3A;   --pilar-kids-sec:     #46A5D7;
-      --pilar-bro-pri:      #1E293B;   --pilar-bro-sec:      #C86D2D;
-      --pilar-sis-pri:      #4A7C59;   --pilar-sis-sec:      #D8A7B1;
-      --pilar-mom-pri:      #4A7C59;   --pilar-mom-sec:      #D8A7B1;
-      --pilar-fth-pri:      #125A3E;   --pilar-fth-sec:      #232323;
-
-      /* Functional UI States (Bab 7 V2.1) */
-      --state-ok-fg:        #15803D;   --state-ok-bg:        #ECFDF5;
-      --state-warn-fg:      #B45309;   --state-warn-bg:      #FFFBEB;
-      --state-err-fg:       #B91C1C;   --state-err-bg:       #FEF2F2;
-      --state-dis-fg:       #6B7280;   --state-dis-bg:       #F3F4F6;
-
-      /* Harmonized Typography & Golden Mean Geometry */
-      --font-display:       'Playfair Display', Georgia, serif;
-      --font-ui:            'Poppins', sans-serif;
-      --font-body:          'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --font-mono:          'JetBrains Mono', monospace;
-      --font-arabic:        'Noto Naskh Arabic', serif;
-      --radius-card:        12px;
-      --radius-btn:         10px;
-      --radius-pill:        999px;
-      --shadow-soft:        0 8px 24px rgba(18, 90, 62, 0.06);
-      --shadow-hover:       0 14px 32px rgba(18, 90, 62, 0.11);
+      --paper: #F5F1E8;
+      --ink: #0C1411;
+      --muted: #4A5450;
+      --dark: #081C16;
+      --bone: #F5F1E8;
+      --accent: #B8923A;
+      --hd: rgba(15,18,22,0.14);
+      --hl: rgba(244,240,232,0.16);
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; background: var(--paper); color: var(--ink); scroll-behavior: smooth; }
     body {
-      font-family: var(--font-body);
-      background-color: var(--mtm-ivory);
-      color: var(--mtm-charcoal);
-      font-size: 15.5px;
-      line-height: 1.65;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
+      line-height: 1.65;
+      padding-bottom: 68px;
     }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+    .f-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .f-mono { font-family: 'Space Mono', monospace; }
+    .wrap { max-width: 1320px; margin: 0 auto; }
+    .band-paper { background: var(--paper); color: var(--ink); padding: clamp(72px, 10vw, 136px) clamp(22px, 5vw, 68px); border-bottom: 1px solid var(--hd); }
+    .band-dark { background: var(--dark); color: var(--bone); padding: clamp(72px, 10vw, 136px) clamp(22px, 5vw, 68px); border-bottom: 1px solid var(--hl); }
+    .eyebrow { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent); }
+    .sec-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid var(--hd); margin-bottom: clamp(40px, 5vw, 72px); }
+    .band-dark .sec-head { border-bottom-color: var(--hl); }
+    .sec-title { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(2.2rem, 5vw, 4.2rem); line-height: 1.02; letter-spacing: -0.02em; margin-top: 10px; }
 
-    h1, h2, .display-font { font-family: var(--font-display); }
-    h3, h4, .ui-font { font-family: var(--font-ui); }
-    .mono-label {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-    .arabic-text {
-      font-family: var(--font-arabic);
-      direction: rtl;
-      unicode-bidi: isolate;
-      font-size: clamp(1.65rem, 3vw, 2.15rem);
-      line-height: 2.05;
-      color: var(--mtm-emerald);
-      font-weight: 700;
-    }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
-
-    .top-brand-bar {
-      height: 7px;
-      background: linear-gradient(180deg, var(--mtm-emerald) 0%, var(--mtm-emerald) 65%, var(--mtm-gold) 65%, var(--mtm-gold) 100%);
-    }
-
-    .top-announcement {
-      display: none;
-      background: var(--mtm-emerald);
-      color: var(--mtm-gold-soft);
-      text-align: center;
-      padding: 8px 18px;
-      font-family: var(--font-ui);
-      font-size: 0.82rem;
-      font-weight: 600;
-      
-    }
-    .top-announcement.show { display: block; }
-
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 46px; padding: 10px 20px; border-radius: var(--radius-btn);
-      font-family: var(--font-ui); font-weight: 700; font-size: 0.86rem;
-      text-decoration: none; cursor: pointer; border: 1.5px solid transparent;
-      transition: transform 0.14s ease, background 0.16s ease, box-shadow 0.16s ease;
-    }
-    .btn:active { transform: translateY(1px); }
-    .btn-emerald { background: var(--mtm-emerald); color: var(--mtm-white); border-color: var(--mtm-emerald); }
-    .btn-emerald:hover { background: var(--mtm-emerald-bright); box-shadow: 0 6px 16px rgba(18, 90, 62, 0.22); }
-    .btn-gold { background: var(--mtm-gold); color: var(--mtm-charcoal); border-color: var(--mtm-gold); }
-    .btn-gold:hover { filter: brightness(1.05); box-shadow: 0 6px 16px rgba(212, 160, 55, 0.25); }
-    .btn-outline { background:transparent; color: var(--mtm-emerald); border-color: var(--mtm-emerald); }
-    .btn-outline:hover { background:transparent; }
-    .btn-sm { min-height: 40px; padding: 8px 14px; font-size: 0.8rem; }
-
-    /* ZONA 1: STICKY HEADER */
-    .site-header {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(248, 245, 235, 0.96);
-      backdrop-filter: blur(10px);
-      
-      box-shadow: 0 2px 12px rgba(35, 35, 35, 0.05);
-    }
-    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0; }
-    .brand-lockup { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit; flex-shrink: 0; }
-    .brand-logo-img { height: 56px; width: 56px; object-fit: contain; display: block; }
-    .brand-divider { width: 2px; height: 42px; background: var(--mtm-gold); flex-shrink: 0; }
-    .brand-text-col { display: flex; flex-direction: column; line-height: 1.18; }
-    .brand-parent { font-family: var(--font-ui); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; color: var(--mtm-emerald); text-transform: uppercase; }
-    .brand-sub { font-family: var(--font-display); font-size: 1.24rem; font-weight: 800; color: var(--mtm-charcoal); }
-    .brand-tag { font-size: 0.72rem; color: var(--mtm-muted); font-weight: 600; }
-
-    .nav-links { display: flex; align-items: center; gap: 4px; list-style: none; }
-    .nav-links a {
-      text-decoration: none; color: var(--mtm-charcoal); font-family: var(--font-ui);
-      font-size: 0.81rem; font-weight: 600; padding: 8px 11px; border-radius:4px; white-space: nowrap;
-      transition: background 0.15s, color 0.15s;
-    }
-    .nav-links a:hover { background: var(--mtm-ivory-deep); color: var(--mtm-emerald); }
-    .nav-cta {
-      background: var(--mtm-emerald) !important; color: var(--mtm-white) !important;
-      padding: 8px 15px !important; border-radius: var(--radius-btn) !important;
-    }
-    .nav-cta:hover { background: var(--mtm-emerald-bright) !important; }
-    .mobile-toggle {
-      display: none; background: var(--mtm-emerald); color: var(--mtm-white);
-      border: none; border-radius:4px; width: 44px; height: 44px; font-size: 1.25rem; cursor: pointer;
-    }
-
-    /* ZONA 2A: EDITORIAL HERO */
-    .hero-section {
-      position: relative;
-      background:transparent;
-      padding: 46px 0 54px;
-      
-      overflow: hidden;
-    }
-    .hero-watermark {
-      position: absolute; top: -48px; right: -48px; width: 340px; height: 340px;
-      opacity: 0.05; pointer-events: none; z-index: 0;
-    }
-    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 32px; align-items: center; }
-    .kicker-pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--mtm-ivory); color: var(--mtm-emerald);
-      border: 1px solid var(--mtm-gold); border-radius: var(--radius-pill);
-      padding: 5px 14px; margin-bottom: 14px;
-    }
-    .hero-title {
-      font-size: clamp(2.15rem, 4.1vw, 3.15rem);
-      line-height: 1.12; color: var(--mtm-charcoal); margin-bottom: 14px;
-    }
-    .hero-title em { color: var(--mtm-emerald); font-style: italic; }
-    .hero-desc { font-size: 0.98rem; color: #37413C; margin-bottom: 22px; max-width: 590px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
-    .hero-trust-row { display: flex; flex-wrap: wrap; gap: 8px; }
-    .trust-chip {
-      font-family: var(--font-ui); font-size: 0.74rem; font-weight: 600;
-      padding: 5px 12px; border-radius: var(--radius-pill);
-      background: var(--mtm-ivory); color: var(--mtm-charcoal); border: 1px solid var(--mtm-border);
-    }
-
-    .double-frame-card {
-      background: var(--mtm-ivory);
-      border: 2px solid var(--mtm-emerald);
-      border-radius: var(--radius-card);
-      padding: 5px;
-      box-shadow: var(--shadow-soft);
-    }
-    .double-frame-inner {
-      border: 1px solid var(--mtm-gold);
-      border-radius:4px;
-      padding: 22px 20px;
-      background: var(--mtm-ivory);
-    }
-
-    section.block { padding: 56px 0; }
-    section.ivory-bg { background: var(--mtm-ivory);   }
-    section.white-bg { background:transparent; }
-    .sec-head { margin-bottom: 26px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px; }
-    .sec-title { font-size: clamp(1.65rem, 3vw, 2.25rem); color: var(--mtm-charcoal); line-height: 1.18; margin-top: 4px; }
-    .sec-sub { color: var(--mtm-muted); max-width: 700px; font-size: 0.93rem; margin-top: 5px; }
-
-    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn {
-      padding: 7px 14px; border-radius: var(--radius-pill);
-      border: 1.5px solid var(--mtm-border); background:transparent;
-      font-family: var(--font-ui); font-size: 0.78rem; font-weight: 600;
-      color: var(--mtm-charcoal); cursor: pointer; transition: all 0.15s;
-    }
-    .filter-btn.active, .filter-btn:hover {
-      background: var(--mtm-emerald); border-color: var(--mtm-emerald); color: var(--mtm-white);
-    }
-
-    /* ZONA 2B: 5-PILLAR DIRECTORY */
-    .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .pillar-card {
-      background:transparent;
-      border: 1.5px solid var(--mtm-border);
-      border-radius: var(--radius-card);
-      overflow: hidden;
-      display: flex; flex-direction: column; justify-content: space-between;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-    }
-    .pillar-card:hover { transform: translateY(-3px); border-color: var(--mtm-emerald); box-shadow: var(--shadow-hover); }
-    .pillar-top-bar { height: 7px; width: 100%; }
-    .pillar-body { padding: 18px 18px 14px; flex: 1; }
-    .pillar-foot { padding: 0 18px 18px; }
-    .pillar-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
-    .pillar-dot-wrap { display: inline-flex; align-items: center; gap: 7px; }
-    .pillar-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
-
-    .st-badge {
-      display: inline-block; font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700;
-      padding: 3px 9px; border-radius: 6px; border: 1px solid transparent; letter-spacing: 0.04em;
-    }
-    .st-live { background: var(--state-ok-bg); color: var(--state-ok-fg); border-color: #BBF7D0; }
-    .st-prog { background: var(--state-warn-bg); color: var(--state-warn-fg); border-color: #FDE68A; }
-    .st-soon { background: var(--state-dis-bg); color: var(--state-dis-fg); border-color: #E5E7EB; }
-
-    /* ZONA 2C: RILISAN TERBARU LINTAS PILAR (DENGAN GAMBAR PRODUK & STATUS VISUAL) */
-    .releases-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
-    .release-card {
-      background: var(--mtm-ivory);
-      border: 1.5px solid var(--mtm-border);
-      border-radius: var(--radius-card);
-      overflow: hidden;
-      display: flex; flex-direction: column; justify-content: space-between;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-    }
-    .release-card:hover { transform: translateY(-3px); border-color: var(--mtm-emerald); box-shadow: var(--shadow-hover); }
-    .release-thumb-wrap {
-      position: relative; width: 100%; aspect-ratio: 4 / 3;
-      background: var(--mtm-ivory-deep); overflow: hidden; cursor: pointer;
-      
-    }
-    .release-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
-    .release-card:hover .release-thumb-wrap img { transform: scale(1.04); }
-    .release-body { padding: 14px 16px 12px; flex: 1; }
-    .release-foot { padding: 0 16px 16px; }
-    .release-card h3 { font-size: 0.98rem; color: var(--mtm-charcoal); margin-top: 6px; line-height: 1.32; }
-    .release-card p { font-size: 0.82rem; color: var(--mtm-muted); margin-top: 5px; }
-
-    /* Ribbon Status Visual (FINAL vs ILUSTRASI • BELUM FINAL — Adopsi Kids v8.0) */
-    .vis-ribbon {
-      position: absolute; top: 8px; right: 8px; z-index: 4;
-      font-family: var(--font-ui); font-size: 0.65rem; font-weight: 800;
-      padding: 3px 9px; border-radius:4px; letter-spacing: 0.02em;
-      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
-    }
-    .vis-ribbon.is-final {
-      background: rgba(18, 90, 62, 0.94); color: var(--mtm-gold-soft); border: 1px solid var(--mtm-gold);
-    }
-    .vis-ribbon.is-ilus {
-      background: rgba(180, 83, 9, 0.94); color: #FFFDF7; border: 1px solid #FDE68A;
-    }
-    .zoom-hint {
-      position: absolute; bottom: 8px; right: 8px; z-index: 4;
-      background: rgba(35, 35, 35, 0.82); color: var(--mtm-white);
-      font-family: var(--font-ui); font-size: 0.66rem; font-weight: 700;
-      padding: 3px 8px; border-radius:4px;
-    }
-    .ilus-notice-bar {
-      background: var(--state-warn-bg); border: 1.5px solid #F59E0B; border-left: 5px solid var(--state-warn-fg);
-      border-radius:4px; padding: 10px 14px; margin-bottom: 16px;
-      font-size: 0.83rem; color: #78350F;
-    }
-
-    /* Galeri Visual & Contoh Produk Lintas Pilar */
-    .galeri-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; margin-top: 12px; }
-    .galeri-card {
-      background:transparent; border: 1.5px solid var(--mtm-border); border-radius: var(--radius-card);
-      overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
-      box-shadow: var(--shadow-soft); transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-    .galeri-card:hover { transform: translateY(-3px); border-color: var(--mtm-emerald); }
-    .galeri-thumb-wrap {
-      position: relative; width: 100%; aspect-ratio: 4 / 3; background: var(--mtm-ivory-deep);
-      overflow: hidden; cursor: pointer;
-    }
-    .galeri-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
-    .galeri-card:hover .galeri-thumb-wrap img { transform: scale(1.04); }
-    .galeri-tag {
-      position: absolute; top: 8px; left: 8px; z-index: 4;
-      background: rgba(18, 90, 62, 0.92); color: var(--mtm-gold-soft);
-      font-family: var(--font-mono); font-size: 0.63rem; font-weight: 700; padding: 3px 8px; border-radius: 6px;
-      border: 1px solid var(--mtm-gold);
-    }
-    .galeri-body { padding: 12px 14px 14px; }
-    .galeri-body h4 { font-size: 0.88rem; color: var(--mtm-charcoal); line-height: 1.3; margin-top: 4px; }
-    .galeri-body p { font-size: 0.77rem; color: var(--mtm-muted); margin-top: 4px; }
-
-    /* Lightbox Preview Modal */
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(18, 35, 28, 0.78);
-      display: none; align-items: center; justify-content: center; padding: 18px; z-index: 250;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-box {
-      background: var(--mtm-ivory); border: 2.5px solid var(--mtm-gold); border-radius:4px;
-      max-width: 720px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 22px; position: relative;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
-    }
-    .modal-close {
-      position: absolute; top: 12px; right: 12px; width: 38px; height: 38px;
-      border-radius: 50%; border: none; background: var(--mtm-emerald); color: var(--mtm-white);
-      font-size: 1.25rem; cursor: pointer; z-index: 5;
-    }
-
-    /* SONIC BRANDING & ADAB STRIP */
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    .info-panel {
-      background:transparent; border: 1.5px solid var(--mtm-border);
-      border-radius: var(--radius-card); padding: 22px; box-shadow: var(--shadow-soft);
-    }
-    .adab-list { list-style: none; display: grid; gap: 10px; margin-top: 12px; }
-    .adab-list li {
-      background: var(--mtm-ivory); border-left: 4px solid var(--mtm-emerald);
-      padding: 9px 12px; border-radius: 0 8px 8px 0; font-size: 0.86rem;
-    }
-
-    /* ZONA 3A: DARK AUTHORITY BAND */
-    .authority-band {
-      background: var(--mtm-emerald);
-      color: var(--mtm-white);
-      
-      
-      padding: 54px 0;
-    }
-    .asatidz-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
-    .asatidz-item {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(212, 160, 55, 0.35);
-      border-left: 4px solid var(--mtm-gold);
-      border-radius:4px;
-      padding: 13px 15px;
-    }
-    .asatidz-item strong { display: block; font-family: var(--font-ui); font-size: 0.88rem; color: var(--mtm-white); }
-    .asatidz-item span { display: block; font-size: 0.78rem; color: #D5E8DD; margin-top: 3px; }
-
-    /* SEKRETARIAT & KEUANGAN */
-    .sec-form-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 24px; align-items: start; }
-    .form-group { margin-bottom: 12px; }
-    .form-group label { display: block; font-family: var(--font-ui); font-size: 0.8rem; font-weight: 700; color: var(--mtm-emerald); margin-bottom: 4px; }
-    .form-group input, .form-group select {
-      width: 100%; padding: 10px 13px; border-radius:4px;
-      border: 1.5px solid var(--mtm-border); background:transparent;
-      font-family: var(--font-body); font-size: 0.9rem; color: var(--mtm-charcoal);
-    }
-    .form-group input:focus, .form-group select:focus { outline: none; border-color: var(--mtm-emerald); }
-
-    /* ZONA 3B: FOOTER KOHL CHARCOAL */
-    .site-footer {
-      background: var(--mtm-charcoal);
-      color: #EAECEB;
-      
-      padding: 46px 0 26px;
-    }
-    .footer-grid { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 28px; padding-bottom: 26px;  }
-    .footer-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
-    .footer-brand img { width: 68px; height: 68px; object-fit: contain; }
-    .footer-links { list-style: none; line-height: 2; font-size: 0.86rem; }
-    .footer-links a { color: var(--mtm-gold-soft); text-decoration: none; font-weight: 600; }
-    .footer-links a:hover { text-decoration: underline; }
-    .cms-footer-bar { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; }
-    .cms-refresh-btn {
-      background: rgba(255, 255, 255, 0.1); color: var(--mtm-gold-soft);
-      border: 1px solid rgba(212, 160, 55, 0.55); border-radius:4px;
-      padding: 2px 10px; font-size: 0.74rem; cursor: pointer; font-family: var(--font-ui);
-    }
-    .cms-refresh-btn:hover { background: rgba(212, 160, 55, 0.22); }
-
-    @media (max-width: 980px) {
-      .hero-grid, .pillars-grid, .asatidz-grid, .grid-2, .sec-form-grid, .footer-grid { grid-template-columns: 1fr; }
-      .nav-links {
-        display: none; position: absolute; top: 100%; left: 0; right: 0;
-        background: var(--mtm-ivory); flex-direction: column; padding: 14px 20px;
-         box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
-      }
-      .nav-links.open { display: flex; }
-      .mobile-toggle { display: inline-flex; align-items: center; justify-content: center; }
-    }
-    @media (min-width: 640px) and (max-width: 980px) {
-      .pillars-grid, .asatidz-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-  
-    /* ECOSYSTEM CROSS-PILLAR SWITCHER BAR (v2.8) */
-    .eco-switcher-bar {
-      background: #0D422E;
-      
-      font-family: var(--font-ui);
-      font-size: 0.74rem;
-      color: #DCE8E1;
-    }
-    .eco-switcher-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 6px 0;
-      flex-wrap: wrap;
-    }
-    .eco-switcher-label {
-      font-weight: 800;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--mtm-gold-soft);
-      white-space: nowrap;
-    }
-    .eco-switcher-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .eco-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 3px 10px;
-      border: 1px solid rgba(255,255,255,0.22);
-      color: #EBF3EE;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.72rem;
-      transition: all 0.2s ease;
-      background: rgba(255,255,255,0.06);
-    }
-    .eco-pill:hover { background: rgba(212,160,55,0.22); border-color: var(--mtm-gold-soft); color: #FFF; }
-    .eco-pill.active { background: var(--mtm-gold); border-color: var(--mtm-gold); color: #162B22; }
-    .eco-pill.soon { opacity: 0.65; border-style: dashed; }
-
-  
-    /* === V11 FULL-BLEED CINEMA PHOTO HERO (PORTAL INDUK) === */
-    #beranda.hero-section {
-      position: relative;
-      background:
-        linear-gradient(115deg, rgba(6, 28, 19, 0.90) 0%, rgba(11, 59, 40, 0.72) 52%, rgba(6, 24, 17, 0.88) 100%),
-        url('./foto-musyawarah-aula.jpg?v=20261210v9') center center / cover no-repeat !important;
-      min-height: 74vh;
-      display: flex;
-      align-items: center;
-      color: #FBF9F4;
-      
-    }
-    #beranda.hero-section .hero-watermark { display: none !important; }
-    #beranda.hero-section .kicker-pill {
-      background: rgba(212, 160, 55, 0.18) !important;
-      color: #F6DF9C !important;
-      border: 1px solid rgba(212, 160, 55, 0.55) !important;
-      backdrop-filter: blur(8px);
-    }
-    #beranda.hero-section .hero-title,
-    #beranda.hero-section h1 {
-      color: #FFFFFF !important;
-      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.48);
-    }
-    #beranda.hero-section .hero-title span,
-    #beranda.hero-section h1 span { color: #F2C96B !important; }
-    #beranda.hero-section .hero-desc,
-    #beranda.hero-section p { color: rgba(248, 245, 238, 0.92) !important; }
-    #beranda.hero-section .trust-chip {
-      background: rgba(10, 34, 24, 0.62) !important;
-      color: #F4EFE6 !important;
-      border: 1px solid rgba(255, 255, 255, 0.22) !important;
-      backdrop-filter: blur(8px);
-    }
-    #beranda.hero-section .btn-outline {
-      color: #FFFFFF !important;
-      border-color: rgba(255, 255, 255, 0.65) !important;
-      background: rgba(255, 255, 255, 0.08) !important;
-      backdrop-filter: blur(6px);
-    }
-    #beranda.hero-section .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.2) !important;
-      color: #FFFFFF !important;
-    }
-    #beranda.hero-section .double-frame-card {
-      background: rgba(9, 28, 20, 0.72) !important;
-      border-color: rgba(212, 160, 55, 0.55) !important;
+    /* TOP BAR */
+    .top-bar {
+      position: sticky; top: 0; z-index: 45;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 15px clamp(20px, 4vw, 52px);
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
       backdrop-filter: blur(12px);
-      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42);
+      border-bottom: 1px solid var(--hd);
     }
-    #beranda.hero-section .double-frame-inner {
-      background: rgba(14, 42, 30, 0.55) !important;
-      border-color: rgba(212, 160, 55, 0.3) !important;
-      color: #FBF9F4 !important;
+    .brand-link { display: flex; align-items: center; gap: 11px; }
+    .brand-link img { width: 32px; height: 32px; object-fit: contain; }
+    .brand-txt { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; }
+    .top-nav { display: flex; align-items: center; gap: clamp(12px, 2.2vw, 28px); font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
+    .top-nav a:hover, .top-nav button:hover { color: var(--accent); }
+    @media (max-width: 720px) { .hide-sm { display: none; } }
+
+    /* HERO SPLIT */
+    .hero-split { min-height: calc(100svh - 64px); display: grid; grid-template-columns: 1.3fr 1fr; border-bottom: 1px solid var(--hd); }
+    .hero-split.dark-hero { background: var(--dark); color: var(--bone); border-bottom-color: var(--hl); }
+    @media (max-width: 920px) { .hero-split { grid-template-columns: 1fr; } }
+    .hero-l { display: flex; flex-direction: column; justify-content: space-between; padding: clamp(36px, 5vw, 68px) clamp(22px, 5vw, 68px); gap: 36px; }
+    .hero-mega { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(3.3rem, 8.2vw, 7.8rem); line-height: 0.88; letter-spacing: -0.03em; margin-top: 14px; }
+    .hero-mega em { display: block; font-style: italic; color: var(--accent); padding-left: clamp(16px, 4vw, 64px); }
+    .hero-lead { margin-top: 28px; max-width: 500px; font-size: 0.98rem; line-height: 1.82; color: var(--muted); }
+    .dark-hero .hero-lead { color: rgba(244, 240, 232, 0.76); }
+    .hero-cta-row { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+    .btn-solid { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; background: var(--ink); color: var(--paper); font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; transition: background 0.24s ease, color 0.24s ease; }
+    .dark-hero .btn-solid, .band-dark .btn-solid { background: var(--bone); color: var(--dark); }
+    .btn-solid:hover { background: var(--accent); color: #fff; }
+    .link-line { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; padding-bottom: 4px; border-bottom: 1px solid currentColor; }
+    .link-line:hover { color: var(--accent); }
+    .hero-r { position: relative; min-height: 52vh; overflow: hidden; background: #101418; }
+    .hero-r img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1); }
+    .hero-r:hover img { transform: scale(1.035); }
+    .hero-r::after { content: ""; position: absolute; inset: auto 0 0 0; height: 34%; background: linear-gradient(to top, rgba(8,12,14,0.72), transparent); pointer-events: none; }
+    .hero-cap { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 2; color: #F5F1E8; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+
+    /* HAIRLINE LEDGER */
+    .ledger { border-top: 1px solid var(--hd); }
+    .band-dark .ledger { border-top-color: var(--hl); }
+    .l-row { display: grid; grid-template-columns: 64px 1.15fr 1.65fr auto; gap: 20px; align-items: baseline; padding: 26px 0; border-bottom: 1px solid var(--hd); transition: padding-left 0.28s ease; }
+    .band-dark .l-row { border-bottom-color: var(--hl); }
+    .l-row:hover { padding-left: 10px; }
+    @media (max-width: 820px) { .l-row { grid-template-columns: 1fr; gap: 8px; } .l-row:hover { padding-left: 0; } }
+    .l-num { font-family: 'Space Mono', monospace; font-size: 10.5px; color: var(--accent); letter-spacing: 0.16em; }
+    .l-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.5rem, 2.5vw, 2.15rem); font-weight: 500; line-height: 1.1; }
+    .l-sub { display: block; font-family: 'Space Mono', monospace; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
+    .band-dark .l-sub { color: rgba(244,240,232,0.56); }
+    .l-desc { font-size: 0.92rem; color: var(--muted); line-height: 1.72; }
+    .band-dark .l-desc { color: rgba(244,240,232,0.74); }
+
+    /* INTERACTIVE HABIT / TRACKER LEDGER */
+    .tracker-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: start; }
+    @media (max-width: 860px) { .tracker-grid { grid-template-columns: 1fr; } }
+    .chk-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--hd); cursor: pointer; user-select: none; }
+    .band-dark .chk-row { border-bottom-color: var(--hl); }
+    .chk-box { width: 22px; height: 22px; border: 1px solid currentColor; display: grid; place-items: center; font-family: 'Space Mono', monospace; font-size: 12px; flex-shrink: 0; transition: all 0.2s ease; }
+    .chk-row.is-done .chk-box { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .chk-row.is-done .chk-lbl { opacity: 0.55; text-decoration: line-through; }
+
+    /* PHOTO SPREAD */
+    .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .photo-item img { width: 100%; aspect-ratio: 4/3; object-fit: cover; transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+    .photo-item:hover img { transform: scale(1.035); }
+    .photo-item figcaption { margin-top: 10px; font-family: 'Space Mono', monospace; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.65; display: flex; justify-content: space-between; }
+
+    /* BOTTOM 6-PILLAR ARCHITECTURAL BAR */
+    .pillar-bar {
+      position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 60;
+      display: inline-flex; align-items: center; background: var(--dark);
+      border: 1px solid rgba(255,255,255,0.18); padding: 4px;
+      max-width: calc(100vw - 20px); overflow-x: auto; scrollbar-width: none;
     }
-    #beranda.hero-section .double-frame-inner * { color: #FBF9F4 !important; }
-    #beranda.hero-section .double-frame-inner .mono-label { color: #F2C96B !important; }
+    .pillar-bar::-webkit-scrollbar { display: none; }
+    .p-tab { font-family: 'Space Mono', monospace; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(245,241,232,0.72); padding: 7px 11px; white-space: nowrap; transition: all 0.2s ease; }
+    .p-tab:hover { color: #fff; }
+    .p-tab.is-now { background: var(--accent); color: #fff; font-weight: 700; }
 
-  </style>
-  <script src="cms-config.js"></script>
-  <script src="ecosystem-nav.js" defer></script>
-  <script src="ecosystem-adaptive-hub.js" defer></script>
-
-  <!-- SEO & Structured Data (Auto-Optimized) -->
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">
-  <meta property="og:url" content="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">
-  <meta property="og:locale" content="id_ID">
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Majelis Ta'lim Al Muttaqin",
-  "alternateName": "Al Muttaqin Family Ecosystem",
-  "url": "https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/",
-  "sameAs": [
-    "https://www.youtube.com/@MajelisAlMuttaqin05",
-    "https://www.instagram.com/majelisalmuttaqin05"
-  ]
-}
-  </script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet">
-
-
-<link id="v14-cinema-fonts" rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
-<style id="v14-surgical-cinema-editorial">
-/* ============================================================================
-   MAJELIS TA'LIM AL MUTTAQIN — V14 SURGICAL CLEAN CINEMA EDITORIAL SYSTEM
-   Calm Mixed-Case Editorial Serif + Zero Stray Lines + Preserved Native Layouts
-   ============================================================================ */
-:root {
-  --cin-void: #05140E;
-  --cin-deep: #071D15;
-  --cin-forest: #0E2F22;
-  --cin-emerald: #125A3E;
-  --cin-emerald-hover: #0B4630;
-  --cin-ivory: #F8F5EB;
-  --cin-parchment: #EFEADF;
-  --cin-surface: #FDFCF8;
-  --cin-gold: #D4A037;
-  --cin-gold-soft: #E8CA7A;
-  --cin-ink: #17231E;
-  --cin-muted: #52615A;
-  --cin-hairline: rgba(23, 35, 30, 0.11);
-
-  /* Remap legacy palette tokens cleanly */
-  --mtm-ivory: #F8F5EB; --mtm-ivory-deep: #EFEADF; --mtm-emerald: #125A3E;
-  --mtm-emerald-bright: #0E4D34; --mtm-mint: #EFEADF; --mtm-charcoal: #17231E;
-  --mtm-gold: #D4A037; --mtm-gold-soft: #E8CA7A; --mtm-white: #FDFCF8;
-  --mtm-border: rgba(23, 35, 30, 0.11); --mtm-muted: #52615A;
-
-  --bro-slate: #071D15; --bro-slate-dark: #05140E; --bro-ivory: #F8F5EB;
-  --bro-ivory-alt: #EFEADF; --bro-emerald: #125A3E; --bro-emerald-dark: #0B4630;
-  --bro-gold: #D4A037; --bro-terracotta: #B8862D; --bro-ink: #17231E; --bro-muted: #52615A;
-
-  --sis-ivory: #F8F5EB; --sis-ivory-soft: #FDFCF8; --sis-sage: #125A3E;
-  --sis-sage-deep: #071D15; --sis-rose: #D4A037; --sis-rose-bg: #EFEADF;
-  --sis-gold: #D4A037; --sis-terracotta: #125A3E; --sis-ink: #17231E; --sis-muted: #52615A;
-
-  --umm-ivory: #F8F5EB; --umm-ivory-alt: #EFEADF; --umm-sage: #125A3E;
-  --umm-sage-deep: #071D15; --umm-mauve: #D4A037; --umm-mauve-deep: #125A3E;
-  --umm-tanbih: #EFEADF; --umm-charcoal: #17231E; --umm-gold: #D4A037; --umm-gold-soft: #E8CA7A;
-
-  --fth-ivory: #F8F5EB; --fth-ivory-alt: #EFEADF; --fth-emerald: #125A3E;
-  --fth-emerald-dark: #071D15; --fth-charcoal: #17231E; --fth-gold: #D4A037;
-  --fth-gold-soft: #E8CA7A; --fth-slate: #52615A; --fth-dhawabit: #EFEADF; --fth-white: #FDFCF8;
-
-  --bg-canvas-cream: #F8F5EB; --bg-card-ivory: #FDFCF8; --bg-world-warm: #EFEADF;
-  --bg-story-mint: #EFEADF; --bg-alert-coral: #EFEADF; --brand-emerald-cover: #125A3E;
-  --brand-emerald-deep: #071D15; --brand-islamic-green: #125A3E;
-  --text-charcoal: #17231E; --text-muted: #52615A;
-}
-
-html { scroll-behavior: smooth; background-color: var(--cin-void); }
-body {
-  background-color: var(--cin-ivory) !important;
-  color: var(--cin-ink) !important;
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-}
-
-/* CALM MIXED-CASE EDITORIAL SERIF FOR H1/H2 + CRISP DM SANS FOR H3 CARD TITLES */
-h1, h2, .sec-title, .hero-title, .section-title {
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-h3, .card-title {
-  font-family: 'DM Sans', -apple-system, sans-serif !important;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-h1 em, h2 em, .hero-tagline, .brand-tagline, blockquote, .quote-text {
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-style: italic;
-}
-.arabic, .font-arabic, [dir="rtl"] { font-family: 'Noto Naskh Arabic', serif !important; }
-
-/* KILL ALL STRAY DECORATIVE LINES, SVG WATERMARKS & DOUBLE FRAMES */
-.hero-watermark,
-hr,
-.brand-divider,
-.pillar-top-bar,
-.sec-head::after, .sec-head::before,
-.section-head::after, .section-head::before,
-.hero-card::before, .hero-card::after,
-.arch-card::before, .arch-card::after,
-.authority-band::before, .authority-band::after,
-.tracker-band::before, .tracker-band::after {
-  display: none !important;
-  content: none !important;
-}
-section, .block, .section-alt, .section-rose, .section-sage, .section-dark,
-.ivory-bg, .white-bg, .alt-bg, .authority-band, .tracker-band,
-.sec-head, .section-head, header, .site-header, .top-brand-bar, .eco-switcher-bar,
-footer, .site-footer {
-  border-top: none !important;
-  border-bottom: none !important;
-}
-
-/* TOP SWITCHER & HEADER (PRESERVING DARK EMERALD CTA BUTTON CONTRAST!) */
-.top-brand-bar, #topAnnouncementBar {
-  background: var(--cin-void) !important;
-  color: var(--cin-gold-soft) !important;
-  font-size: 0.72rem !important;
-  letter-spacing: 0.12em !important;
-}
-.eco-switcher-bar { background: var(--cin-deep) !important; }
-.eco-switcher-bar a {
-  border-radius: 3px !important;
-  border: 1px solid rgba(232, 202, 122, 0.22) !important;
-  background: transparent !important;
-  color: rgba(248, 245, 235, 0.88) !important;
-}
-.eco-switcher-bar a:hover, .eco-switcher-bar a.active, .eco-switcher-bar a[aria-current="page"] {
-  background: var(--cin-gold) !important;
-  color: var(--cin-void) !important;
-  border-color: var(--cin-gold) !important;
-  font-weight: 700 !important;
-}
-header, .site-header, .navbar {
-  background: rgba(248, 245, 235, 0.96) !important;
-  backdrop-filter: blur(14px) !important;
-  -webkit-backdrop-filter: blur(14px) !important;
-  box-shadow: 0 1px 0 rgba(23, 35, 30, 0.08) !important;
-}
-/* Ensure header CTA buttons ALWAYS keep crisp white/ivory text */
-header a.btn, header a.cta-btn, header a[class*="cta"], header a[class*="btn-"],
-.site-header a.btn, .site-header a.cta-btn, .site-header a[class*="cta"], .site-header a[class*="btn-"] {
-  background: var(--cin-emerald) !important;
-  color: var(--cin-ivory) !important;
-  border-radius: 3px !important;
-  border: 1px solid var(--cin-emerald) !important;
-}
-header a.btn:hover, header a.cta-btn:hover, header a[class*="cta"]:hover {
-  background: var(--cin-emerald-hover) !important;
-  color: #FFFFFF !important;
-}
-
-/* FULL-BLEED CINEMA HERO (NATIVE BLOCK/CONTAINER LAYOUT INTACT!) */
-section.hero-section, section.hero, section#beranda, section#top {
-  position: relative !important;
-  background-size: cover !important;
-  background-position: center 35% !important;
-  background-repeat: no-repeat !important;
-  padding: 84px 20px 80px !important;
-  color: var(--cin-ivory) !important;
-  overflow: hidden !important;
-}
-section.hero-section::before, section.hero::before, section#beranda::before, section#top::before {
-  content: "" !important;
-  display: block !important;
-  position: absolute !important;
-  inset: 0 !important;
-  background: linear-gradient(180deg, rgba(5, 20, 14, 0.84) 0%, rgba(7, 29, 21, 0.44) 40%, rgba(7, 29, 21, 0.60) 70%, rgba(5, 20, 14, 0.94) 100%) !important;
-  z-index: 1 !important;
-  pointer-events: none !important;
-}
-section.hero-section > .container,
-section.hero > .container,
-section#beranda > .container,
-section#top > .container {
-  position: relative !important;
-  z-index: 2 !important;
-}
-section.hero-section h1, section.hero h1, section#beranda h1, section#top h1 {
-  color: var(--cin-ivory) !important;
-  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.42) !important;
-  line-height: 1.12 !important;
-}
-section.hero-section p, section.hero p, section#beranda p, section#top p {
-  color: rgba(248, 245, 235, 0.90) !important;
-}
-section.hero-section .hero-card, section.hero .hero-card,
-section.hero-section .arch-card, section.hero .arch-card,
-section.hero-section .hero-quote-card, section.hero .hero-quote-card,
-section.hero-section .hero-highlight-bar, section.hero .hero-highlight-bar {
-  background: rgba(5, 20, 14, 0.74) !important;
-  backdrop-filter: blur(12px) !important;
-  -webkit-backdrop-filter: blur(12px) !important;
-  border: 1px solid rgba(232, 202, 122, 0.28) !important;
-  border-radius: 4px !important;
-  color: var(--cin-ivory) !important;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.30) !important;
-}
-section.hero-section .kicker-pill, section.hero .kicker-pill,
-section.hero-section .kicker-bar, section.hero .kicker-bar,
-section.hero-section .eyebrow-pill, section.hero .eyebrow-pill,
-section.hero-section .hero-pill, section.hero .hero-pill {
-  background: rgba(5, 20, 14, 0.68) !important;
-  border: 1px solid rgba(232, 202, 122, 0.36) !important;
-  color: var(--cin-gold-soft) !important;
-  border-radius: 3px !important;
-}
-
-/* ALTERNATING CLEAN CINEMA BANDS (TOP -> MIDDLE -> BOTTOM) */
-section.ivory-bg, section#lima-pilar, section#tier, section#jadwal, section#buku,
-section#katalog, section#merch, section#merchandise, section#sekretariat,
-section#gabung, section#sahabat-jariyah {
-  background: var(--cin-ivory) !important;
-  color: var(--cin-ink) !important;
-}
-section.white-bg, section.alt-bg, section.section-alt, section.section-rose,
-section#rilisan, section#program, section#qawwam-series, section#ummahat-series,
-section#kampung, section#arena-game, section#tonton, section#asatidz,
-section#eco-adaptive-hub {
-  background: var(--cin-parchment) !important;
-  color: var(--cin-ink) !important;
-}
-section[id^="dokumentasi-"], section#cinema-4-game-banner, section#otoritas,
-section.authority-band, section#galeri, section.section-dark, section.section-sage,
-section#tracker, section.tracker-band {
-  background: var(--cin-deep) !important;
-  color: var(--cin-ivory) !important;
-}
-section[id^="dokumentasi-"] h2, section[id^="dokumentasi-"] h3, section[id^="dokumentasi-"] strong,
-section#cinema-4-game-banner h2, section#cinema-4-game-banner h3,
-section#otoritas h2, section#otoritas h3, section#otoritas strong,
-section#galeri h2, section#galeri h3, section#galeri strong,
-section#tracker h2, section#tracker h3, section#tracker strong {
-  color: var(--cin-ivory) !important;
-}
-section[id^="dokumentasi-"] p, section[id^="dokumentasi-"] figcaption,
-section#cinema-4-game-banner p,
-section#otoritas p, section#otoritas li,
-section#galeri p, section#galeri figcaption,
-section#tracker p, section#tracker label, section#tracker small {
-  color: rgba(248, 245, 235, 0.84) !important;
-}
-section[id^="dokumentasi-"] figure,
-section#otoritas .card, section#otoritas .authority-card,
-section#galeri .card, section#galeri figure,
-section#tracker .card, section#tracker .tracker-card, section#tracker .tracker-box, section#tracker .tracker-item {
-  background: var(--cin-forest) !important;
-  color: var(--cin-ivory) !important;
-  border: 1px solid rgba(232, 202, 122, 0.22) !important;
-  border-radius: 4px !important;
-}
-
-/* CLEAN ARCHITECTURAL CARDS & BUTTONS */
-.card, .pillar-card, .release-card, .book-card, .program-card, .tier-card,
-.schedule-card, .jadwal-card, .merch-card, .game-card, .video-card,
-.asatidz-card, .teacher-card, .info-panel, .form-panel, .series-card,
-.kampung-card, .jariyah-card, figure {
-  border-radius: 4px !important;
-}
-.btn, .btn-sharp, .btn-soft, .filter-btn, .tab-btn, a.btn, a.btn-sharp, a.btn-soft {
-  border-radius: 3px !important;
-}
-.badge, .pill, .tag, .vis-ribbon { border-radius: 3px !important; }
-input, select, textarea { border-radius: 3px !important; }
-
-/* CINEMA 4-GAME BANNER STRIP (KIDS) */
-.v12-game-cinema-strip { background: var(--cin-deep) !important; padding: 72px 20px !important; }
-.v12-game-cinema-inner { max-width: 1180px; margin: 0 auto; }
-.v12-game-cinema-kicker { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--cin-gold-soft); text-align: center; margin-bottom: 8px; }
-.v12-game-cinema-title { font-family: 'Cormorant Garamond', Georgia, serif !important; font-size: clamp(1.8rem, 3.2vw, 2.5rem); color: var(--cin-ivory) !important; text-align: center; margin: 0 0 10px 0; }
-.v12-game-cinema-sub { font-family: 'Cormorant Garamond', Georgia, serif !important; font-style: italic; font-size: 1.15rem; color: rgba(248, 245, 235, 0.80) !important; text-align: center; max-width: 680px; margin: 0 auto 36px auto; }
-.v12-game-banner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-.v12-game-banner-card { display: block; text-decoration: none; border: 1px solid rgba(232, 202, 122, 0.26) !important; border-radius: 4px !important; overflow: hidden; background: var(--cin-forest) !important; transition: transform 0.25s ease, border-color 0.25s ease; }
-.v12-game-banner-card:hover { transform: translateY(-4px); border-color: var(--cin-gold-soft) !important; }
-.v12-game-banner-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
-.v12-game-banner-cap { padding: 12px 15px; background: var(--cin-void); color: var(--cin-ivory); font-size: 0.80rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
-.v12-game-banner-cap span { color: var(--cin-gold-soft); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; }
-
-/* DEEP CINEMA FOOTER */
-footer, .site-footer {
-  background: var(--cin-void) !important;
-  color: rgba(248, 245, 235, 0.84) !important;
-}
-footer h2, footer h3, footer h4, .site-footer h2, .site-footer h3, .site-footer h4 { color: var(--cin-ivory) !important; }
-footer a, .site-footer a { color: var(--cin-gold-soft) !important; }
-footer a:hover, .site-footer a:hover { color: #FFFFFF !important; }
-
-/* Guarantee light cards (.arch-card, .soft-card, .double-frame-card) stay bright ivory outside hero */
-section:not(.hero-section):not(.hero):not(#beranda):not(#top) .arch-card,
-section:not(.hero-section):not(.hero):not(#beranda):not(#top) .soft-card,
-section:not(.hero-section):not(.hero):not(#beranda):not(#top) .double-frame-card {
-  background: var(--cin-surface) !important;
-  color: var(--cin-ink) !important;
-  border: 1px solid var(--cin-hairline) !important;
-  box-shadow: 0 2px 12px rgba(7, 29, 21, 0.04) !important;
-}
-section#tracker .tracker-item *,
-section#otoritas .card *,
-section#otoritas .authority-card * {
-  color: var(--cin-ivory) !important;
-}
-
-/* RESTORE CRISP INLINE SVG ICONS (.ico-24) SO THEY NEVER BLOW UP */
-svg.ico-24 {
-  width: 15px !important;
-  height: 15px !important;
-  min-width: 15px !important;
-  fill: none !important;
-  stroke: currentColor !important;
-  stroke-width: 2.2 !important;
-  stroke-linecap: round !important;
-  stroke-linejoin: round !important;
-  display: inline-block !important;
-  vertical-align: -0.18em !important;
-  flex-shrink: 0 !important;
-}
-svg.ico-24.ico-24-lg {
-  width: 22px !important;
-  height: 22px !important;
-  min-width: 22px !important;
-}
-section.hero-section .trust-chip, section.hero .trust-chip {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  background: rgba(5, 20, 14, 0.68) !important;
-  color: var(--cin-ivory) !important;
-  border: 1px solid rgba(232, 202, 122, 0.34) !important;
-  border-radius: 3px !important;
-  padding: 6px 12px !important;
-  font-size: 0.76rem !important;
-}
-section.hero-section .double-frame-card, section.hero .double-frame-card {
-  background: rgba(5, 20, 14, 0.76) !important;
-  border: 1px solid rgba(232, 202, 122, 0.38) !important;
-  color: var(--cin-ivory) !important;
-  border-radius: 4px !important;
-}
-section.hero-section .double-frame-card *, section.hero .double-frame-card * {
-  color: var(--cin-ivory) !important;
-}
-section.hero-section .double-frame-card .mono-label, section.hero .double-frame-card .mono-label {
-  color: var(--cin-gold-soft) !important;
-}
+    /* FOOTER */
+    .site-foot { padding: 56px clamp(22px, 5vw, 68px) 36px; background: var(--paper); color: var(--ink); border-top: 1px solid var(--hd); }
+    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'Space Mono', monospace; font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+    
+  .pillar-stage { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: start; }
+  @media (max-width: 900px) { .pillar-stage { grid-template-columns: 1fr; } }
+  .p-idx-row { display: grid; grid-template-columns: 56px 1fr auto; gap: 16px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--hl); cursor: pointer; transition: padding-left 0.25s ease; }
+  .p-idx-row:hover, .p-idx-row.is-active { padding-left: 14px; border-bottom-color: var(--accent); }
+  .p-preview-box { position: sticky; top: 96px; border: 1px solid var(--hl); padding: 28px; background: rgba(255,255,255,0.03); }
+  .zakat-input { width: 100%; padding: 14px 16px; background: transparent; border: 1px solid var(--hd); font-family: 'Space Mono', monospace; font-size: 1rem; color: var(--ink); margin-top: 10px; }
 </style>
-<style id="v14-hero-bg-override">
-section.hero-section, section.hero, section#beranda, section#top {
-  background-image: url("./foto-musyawarah-aula.jpg?v=20261210v9") !important;
-}
-</style>
-
-<style id="almuttaqin-levelup-styles">
-  .ibadah-section {
-    background: #FFFFFF;
-    padding: 64px 20px;
-    border-top: 1px solid #E5DFD0;
-    border-bottom: 1px solid #E5DFD0;
-  }
-  .ibadah-wrap {
-    max-width: 1120px;
-    margin: 0 auto;
-  }
-  .ibadah-header {
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto 36px;
-  }
-  .ibadah-eyebrow {
-    display: inline-block;
-    background: #FBF5E6;
-    color: #8C6414;
-    border: 1px solid #EBD7A7;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 5px 14px;
-    border-radius: 999px;
-    margin-bottom: 12px;
-  }
-  .ibadah-header h2 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(1.7rem, 3.2vw, 2.35rem);
-    color: #0C3F2B;
-    margin-bottom: 10px;
-  }
-  .ibadah-header p {
-    color: #525252;
-    font-size: 0.98rem;
-    line-height: 1.65;
-  }
-  .ibadah-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 24px;
-    align-items: start;
-  }
-  .tool-card {
-    background: #F8F5EB;
-    border: 1px solid #E5DFD0;
-    border-radius: 18px;
-    padding: 26px 24px;
-    box-shadow: 0 6px 22px rgba(18, 90, 62, 0.05);
-  }
-  .tool-card-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 12px;
-    margin-bottom: 18px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid #E5DFD0;
-  }
-  .tool-card-head h3 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 1.32rem;
-    color: #125A3E;
-    margin: 0 0 4px;
-  }
-  .tool-card-sub {
-    font-size: 0.84rem;
-    color: #525252;
-    margin: 0;
-  }
-  .hijri-pill {
-    background: #125A3E;
-    color: #FFFFFF;
-    font-size: 0.76rem;
-    font-weight: 600;
-    padding: 6px 11px;
-    border-radius: 999px;
-    white-space: nowrap;
-  }
-  .sholat-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    margin-bottom: 16px;
-  }
-  .sholat-item {
-    background: #FFFFFF;
-    border: 1px solid #E5DFD0;
-    border-radius: 12px;
-    padding: 12px 10px;
-    text-align: center;
-    transition: border-color .2s ease, transform .2s ease;
-  }
-  .sholat-item.next-prayer {
-    background: #125A3E;
-    border-color: #125A3E;
-    color: #FFFFFF;
-    box-shadow: 0 6px 16px rgba(18, 90, 62, 0.22);
-  }
-  .sholat-name {
-    display: block;
-    font-size: 0.78rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    opacity: 0.82;
-    margin-bottom: 4px;
-  }
-  .sholat-time {
-    display: block;
-    font-size: 1.15rem;
-    font-weight: 700;
-  }
-  .sholat-status {
-    font-size: 0.84rem;
-    color: #3D5A4C;
-    background: #E9F2EE;
-    padding: 10px 14px;
-    border-radius: 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-  .zakat-tabs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    margin-bottom: 16px;
-  }
-  .zakat-tab {
-    background: #FFFFFF;
-    border: 1.5px solid #D9D2C0;
-    color: #232323;
-    font-weight: 700;
-    font-size: 0.88rem;
-    padding: 10px 12px;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: all .2s ease;
-  }
-  .zakat-tab.active {
-    background: #125A3E;
-    border-color: #125A3E;
-    color: #FFFFFF;
-  }
-  .zakat-field {
-    margin-bottom: 12px;
-  }
-  .zakat-field label {
-    display: block;
-    font-size: 0.84rem;
-    font-weight: 600;
-    color: #232323;
-    margin-bottom: 5px;
-  }
-  .zakat-field input {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1.5px solid #D9D2C0;
-    border-radius: 10px;
-    font-size: 0.95rem;
-    font-family: inherit;
-    background: #FFFFFF;
-    color: #232323;
-  }
-  .zakat-field input:focus {
-    outline: none;
-    border-color: #125A3E;
-  }
-  .zakat-result {
-    background: #FFFFFF;
-    border: 1px solid #D9D2C0;
-    border-left: 4px solid #D4A037;
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-top: 14px;
-  }
-  .zakat-result-label {
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: #525252;
-    font-weight: 700;
-  }
-  .zakat-result-val {
-    font-size: 1.28rem;
-    font-weight: 800;
-    color: #125A3E;
-    margin: 4px 0 6px;
-  }
-  .zakat-result-note {
-    font-size: 0.84rem;
-    color: #525252;
-    line-height: 1.5;
-    margin: 0 0 12px;
-  }
-  .zakat-wa-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    background: #125A3E;
-    color: #FFFFFF !important;
-    font-weight: 700;
-    font-size: 0.9rem;
-    padding: 11px 16px;
-    border-radius: 10px;
-    text-decoration: none;
-  }
-  .zakat-wa-btn:hover { background: #0C3F2B; }
-
-  .pustaka-section {
-    background: #F8F5EB;
-    padding: 64px 20px;
-  }
-  .pustaka-grid {
-    max-width: 1120px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 18px;
-  }
-  .artikel-card {
-    background: #FFFFFF;
-    border: 1px solid #E5DFD0;
-    border-radius: 16px;
-    padding: 22px 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    text-decoration: none;
-    color: #232323;
-    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
-  }
-  .artikel-card:hover {
-    transform: translateY(-3px);
-    border-color: #125A3E;
-    box-shadow: 0 10px 24px rgba(18, 90, 62, 0.08);
-  }
-  .artikel-tag {
-    display: inline-block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: #8C6414;
-    background: #FBF5E6;
-    padding: 4px 10px;
-    border-radius: 999px;
-    margin-bottom: 10px;
-    width: fit-content;
-  }
-  .artikel-card h3 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 1.12rem;
-    line-height: 1.35;
-    color: #0C3F2B;
-    margin: 0 0 8px;
-  }
-  .artikel-card p {
-    font-size: 0.88rem;
-    color: #525252;
-    line-height: 1.55;
-    margin: 0 0 14px;
-  }
-  .artikel-more {
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: #125A3E;
-  }
-  @media (max-width: 520px) {
-    .sholat-list { grid-template-columns: repeat(2, 1fr); }
-  }
-</style>
-
-
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style id="v5-distinct-pillar-induk">
-  
-          /* PILAR 00 INDUK — "THE COURTYARD PAVILION" (Emerald × Limestone × Brass · Arch Geometry) */
-          body { background: #F5EFE4 !important; color: #12211C !important; font-family: 'Plus Jakarta Sans', sans-serif !important; padding-bottom: 72px !important; }
-          h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif !important; letter-spacing: -0.01em !important; }
-          section article, section .rounded-2xl {
-            border-radius: 24px 24px 8px 8px !important;
-            border: 1px solid rgba(10, 34, 27, 0.14) !important;
-            box-shadow: 0 14px 34px -22px rgba(10, 34, 27, 0.25) !important;
-            transition: transform 0.3s ease, border-color 0.3s ease !important;
-          }
-          section article:hover { border-color: #C99A3B !important; transform: translateY(-4px); }
-          section img { border-radius: 18px 18px 4px 4px !important; }
-        
-  /* Distinct Pillar Switcher Bar */
-  #pillarBar {
-    position: fixed;
-    bottom: 14px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 60;
-    display: inline-flex;
-    align-items: center;
-    gap: 2px;
-    background: #0A221B;
-    border: 1px solid rgba(255,255,255,0.18);
-    border-radius: 4px;
-    padding: 5px;
-    box-shadow: 0 16px 40px -12px rgba(0,0,0,0.45);
-    max-width: calc(100vw - 20px);
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  #pillarBar::-webkit-scrollbar { display: none; }
-  .p-tab {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #F5EFE4;
-    opacity: 0.72;
-    padding: 7px 12px;
-    border-radius: 2px;
-    white-space: nowrap;
-    text-decoration: none;
-    transition: all 0.2s ease;
-  }
-  .p-tab:hover { opacity: 1; }
-  .p-tab.is-now {
-    background: #C99A3B;
-    color: #fff;
-    opacity: 1;
-  }
-  </style>
-
 </head>
 <body>
-  <div class="top-brand-bar"></div>
-  <div class="top-announcement" id="topAnnouncementBar"></div>
 
-  <!-- ZONA 1: STICKY HEADER -->
-    <nav class="eco-switcher-bar" data-current-portal="induk" aria-label="Navigasi Al Muttaqin Family Ecosystem">
-    <div class="container eco-switcher-inner">
-      <span class="eco-switcher-label">Al Muttaqin Family Ecosystem</span>
-      <div class="eco-switcher-links">
-        <span class="eco-pill current" aria-current="page" style="gap:6px;"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg> Portal Induk</span>
-        <a class="eco-pill" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" target="_blank" rel="noopener">Kids ↗</a>
-        <a class="eco-pill" href="al-muttaqin-brothers.html">Brothers</a>
-        <a class="eco-pill" href="al-muttaqin-sisters.html">Sisters</a>
-        <a class="eco-pill" href="al-muttaqin-mothers.html">Mothers</a>
-        <a class="eco-pill" href="al-muttaqin-fathers.html">Fathers</a>
-      </div>
-    </div>
-  </nav>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#beranda" class="brand-lockup">
-        <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Resmi Majelis Ta'lim Al Muttaqin" class="brand-logo-img" />
-        <div class="brand-divider"></div>
-        <div class="brand-text-col">
-          <span class="brand-parent" id="brandParent">Majelis Ta'lim Al Muttaqin</span>
-          <span class="brand-sub" id="brandSub">Al Muttaqin Family Ecosystem</span>
-          <span class="brand-tag">Portal Induk 5 Pilar Pembinaan Keluarga</span>
-        </div>
-      </a>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu"><svg class="ico-24 ico-24-lg" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#lima-pilar">5 Pilar</a></li>
-        <li><a href="#rilisan">Karya Terbaru</a></li>
-        <li><a href="#otoritas">Manhaj &amp; Asatidz</a></li>
-        <li><a href="#sekretariat" class="nav-cta">Sekretariat &amp; WA</a></li>
-      </ul>
-    </div>
+  <header class="top-bar">
+    <a href="#beranda" class="brand-link">
+      <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Al Muttaqin" />
+      <span class="brand-txt">Al Muttaqin · Family Ecosystem</span>
+    </a>
+    <nav class="top-nav">
+      <a href="#lima-pilar">5 Pilar</a>
+      <a href="#dokumentasi" class="hide-sm">Ruang Nyata</a>
+      <a href="#layanan">Layanan</a>
+      <a href="https://wa.me/6285171108518" target="_blank" rel="noopener">Sekretariat ↗</a>
+    </nav>
   </header>
 
-  <!-- ZONA 2A: EDITORIAL HERO -->
-  <section id="beranda" class="hero-section">
-    <svg class="hero-watermark" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect x="35" y="35" width="130" height="130" stroke="#125A3E" stroke-width="2.5"/>
-      <rect x="35" y="35" width="130" height="130" transform="rotate(45 100 100)" stroke="#125A3E" stroke-width="2.5"/>
-      <rect x="55" y="55" width="90" height="90" stroke="#D4A037" stroke-width="1.5"/>
-      <rect x="55" y="55" width="90" height="90" transform="rotate(45 100 100)" stroke="#D4A037" stroke-width="1.5"/>
-    </svg>
-
-    <div class="container hero-grid">
+  <section id="beranda" class="hero-split">
+    <div class="hero-l">
+      <p class="eyebrow">MAJELIS TA'LIM AL MUTTAQIN · RAWA BUAYA, JAKARTA BARAT</p>
       <div>
-        <div class="kicker-pill mono-label" id="heroKicker">Majelis Ta'lim Al Muttaqin • Rawa Buaya, Jakarta Barat</div>
-        <h1 class="hero-title"><span id="heroTitle1">Satu Rumah Pembinaan,</span><br/><em id="heroTitle2">Lima Pilar Keluarga.</em></h1>
-        <p class="hero-desc" id="heroDesc">
-          Satu rumah, lima pintu—semua buku panduan, jadwal kajian, dan kegiatan anak sampai orang tua di <strong>Majelis Ta'lim Al Muttaqin</strong> sekarang cukup dibuka lewat satu link di HP, gratis tanpa instal aplikasi.
-        </p>
-        <div class="hero-actions">
-          <a href="#lima-pilar" class="btn btn-emerald">Masuk ke 5 Pilar →</a>
-          <a href="al-muttaqin-fathers.html" class="btn btn-gold">Portal Fathers</a>
-          <a href="al-muttaqin-mothers.html" class="btn btn-outline">Portal Mothers</a>
-          <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="btn btn-outline">Portal Kids ↗</a>
-        </div>
-        <div class="hero-trust-row">
-          <span class="trust-chip"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Gratis &amp; Tanpa Instal Aplikasi</span>
-          <span class="trust-chip"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Terpisah Rapi Sesuai Usia &amp; Adab</span>
-          <span class="trust-chip"><svg class="ico-24" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Siap Pakai Ramadhan &amp; Bebas Iklan</span>
+        <h1 class="hero-mega">RUMAH<em>KELUARGA</em></h1>
+        <p class="hero-lead">Satu rumah besar yang memayungi lima ruang tumbuh—dari anak-anak, remaja putra &amp; putri, ibu-ibu, hingga bapak-bapak. Teduh dalam ilmu, tertib dalam adab, hangat dalam silaturahmi.</p>
+        <div class="hero-cta-row">
+          <a href="#lima-pilar" class="btn-solid">Masuk ke 5 Pilar ↓</a>
+          <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="link-line">Portal Kids &amp; 4 Game ↗</a>
         </div>
       </div>
-
-      <div class="double-frame-card">
-        <div class="double-frame-inner">
-          <div class="mono-label" style="color:var(--mtm-emerald);text-align:center;margin-bottom:8px;">LANDASAN QUR'ANI EKOSISTEM KELUARGA</div>
-          <div class="arabic-text" dir="rtl" lang="ar" style="text-align:center;">يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا</div>
-          <p style="text-align:center;font-style:italic;font-size:0.86rem;color:var(--mtm-muted);margin:6px 0 16px;">
-            “Wahai orang-orang yang beriman, peliharalah dirimu dan keluargamu dari api neraka.” (QS. At-Tahrim: 6)
-          </p>
-          <div style="padding-top:14px;">
-            <div class="mono-label" style="color:var(--mtm-muted);">PEMBINA &amp; PENGASUH MAJELIS</div>
-            <div id="pembinaNama" style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;color:var(--mtm-charcoal);margin-top:2px;">
-              Abi Zainal Arifin &amp; Umi Kasih Nursyaibah
-            </div>
-            <p style="font-size:0.82rem;color:var(--mtm-emerald);font-weight:600;margin-top:4px;">
-              “Membangun Generasi Cinta Al-Qur'an” — Musholla Al-Muttaqin, Rawa Buaya, Jakarta Barat
-            </p>
-          </div>
-        </div>
+      <div class="f-mono" style="font-size:9.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--hd);padding-top:16px;">
+        6 PORTAL AKTIF · 18+ SERI BUKU ISO A5 · 4 GAME EDUKASI BEBAS IKLAN
+      </div>
+    </div>
+    <div class="hero-r">
+      <img src="./foto-musyawarah-aula.jpg?v=20261210v9" alt="Suasana Aula Majelis Ta'lim Al Muttaqin" />
+      <div class="hero-cap">
+        <p class="f-serif" style="font-style:italic;font-size:1.3rem;">“Ilmu yang hidup selalu kembali ke dalam rumah.”</p>
+        <span class="f-mono" style="font-size:9px;letter-spacing:0.2em;">AULA UTAMA</span>
       </div>
     </div>
   </section>
 
-<!-- EDITORIAL REAL PHOTOGRAPHY GALLERY V2 -->
-<section id="dokumentasi-asli" style="background:transparent;padding:68px 20px;">
-  <div style="max-width:1140px;margin:0 auto;">
-    <div style="max-width:740px;margin:0 auto 38px;text-align:center;">
-      <div style="display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:10px;">DOKUMENTASI NYATA MUSHOLLA AL-MUTTAQIN</div>
-      <h2 style="margin:0 0 12px;font-size:clamp(24px,3.2vw,34px);font-weight:800;line-height:1.22;">Wajah Asli Ekosistem Keluarga Al-Muttaqin</h2>
-      <p style="margin:0;font-size:15px;line-height:1.68;">Dokumentasi langsung dari Musholla Al-Muttaqin, Jl. H. Djairi RT 005/002, Rawa Buaya—menyatukan jamaah, pengurus, dan generasi muda dalam satu atap.</p>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:24px;">
-      
-      <figure style="margin:0;background:transparent;border:1px solid rgba(148,163,184,0.22);border-radius:4px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
-        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-fathers-jamaah.jpg?v=20261210v9" alt="Jamaah dan pengurus di dalam Musholla Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
-          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:1px solid rgba(255,255,255,0.20);">Musholla Al-Muttaqin</span>
+  <!-- MAGIC MOMENT #1: INTERACTIVE 5-PILAR ARCHITECTURAL STAGE -->
+  <section id="lima-pilar" class="band-dark">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">01 · GERBANG LIMA GENERASI</p>
+          <h2 class="sec-title">Pilih Ruang <em class="f-serif" style="font-style:italic;color:var(--accent);">Keluargamu</em></h2>
         </div>
-        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
-          <div style="font-size:16px;font-weight:700;line-height:1.35;">Kebersamaan Jamaah di Musholla Al-Muttaqin</div>
-          <p style="margin:0;font-size:13.5px;line-height:1.6;">Potret asli kebersamaan pengurus, ustadz, dan jamaah di dalam ruang Musholla Al-Muttaqin, Jl. H. Djairi RT 005/002.</p>
-        </figcaption>
-      </figure>
-      <figure style="margin:0;background:transparent;border:1px solid rgba(148,163,184,0.22);border-radius:4px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
-        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-musyawarah-aula.jpg?v=20261210v9" alt="Rapat gabungan lintas generasi di aula Musholla Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
-          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:1px solid rgba(255,255,255,0.20);">Musyawarah</span>
-        </div>
-        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
-          <div style="font-size:16px;font-weight:700;line-height:1.35;">Rapat Gabungan & Sinergi Lintas Pilar</div>
-          <p style="margin:0;font-size:13.5px;line-height:1.6;">Konsolidasi DKM, Remaja, dan jamaah di aula Musholla untuk menjaga kesinambungan program.</p>
-        </figcaption>
-      </figure>
-      <figure style="margin:0;background:transparent;border:1px solid rgba(148,163,184,0.22);border-radius:4px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,0.09);display:flex;flex-direction:column;">
-        <div style="position:relative;aspect-ratio:3/2;overflow:hidden;background:#0f172a;">
-          <img src="./foto-silaturahmi-majelis.jpg?v=20261210v9" alt="Silaturahmi dan halaqah Majelis Al-Muttaqin" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.45s ease;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
-          <span style="position:absolute;top:12px;left:12px;background:rgba(15,23,42,0.82);backdrop-filter:blur(6px);color:#f8fafc;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:4px 10px;border-radius:4px;border:1px solid rgba(255,255,255,0.20);">Silaturahmi</span>
-        </div>
-        <figcaption style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;">
-          <div style="font-size:16px;font-weight:700;line-height:1.35;">Halaqah & Silaturahmi Majelis</div>
-          <p style="margin:0;font-size:13.5px;line-height:1.6;">Tradisi duduk bersama dan silaturahmi hangat yang menjadi ruh kekeluargaan Al-Muttaqin.</p>
-        </figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+        <p class="f-mono" style="font-size:10px;letter-spacing:0.18em;opacity:0.65;">SENTUH / ARAHKAN KURSOR UNTUK MELIHAT KARAKTER PILAR</p>
+      </div>
 
-  <!-- ZONA 2B: DIREKTORI 5 PILAR EKOSISTEM -->
-  <div id="eco-custom-blocks" data-eco-pillar="INDUK"></div>
-  
-  <!-- Validasi Pihak Ketiga & Rekam Jejak Kelembagaan -->
-  <section aria-label="Pengakuan dan Rekam Jejak Lembaga" style="padding:18px 0 8px;">
-    <div class="container">
-      <div style="background:#FFFFFF;border:1.5px solid var(--mtm-border);border-radius:var(--radius-card);padding:18px 22px;box-shadow:var(--shadow-soft);">
-        <div style="font-family:var(--font-ui);font-size:0.74rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--mtm-emerald);margin-bottom:10px;">PENGAKUAN EKSTERNAL &amp; REKAM JEJAK TERVERIFIKASI</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
-          <a href="https://repository.unusia.ac.id/id/eprint/1002/" target="_blank" rel="noopener" style="text-decoration:none;background:var(--mtm-ivory);border:1px solid var(--mtm-border);border-radius:10px;padding:12px 14px;color:var(--mtm-charcoal);">
-            <div style="font-size:0.72rem;font-weight:700;color:var(--mtm-emerald);">VALIDASI AKADEMIK • 2025</div>
-            <div style="font-weight:700;font-size:0.9rem;margin:3px 0;">Objek Skripsi S1 PAI UNUSIA Jakarta ↗</div>
-            <div style="font-size:0.78rem;color:var(--mtm-muted);">Penelitian peran Majelis Ta'lim Al Muttaqin dalam pembinaan akhlak remaja Rawa Buaya.</div>
+      <div class="pillar-stage">
+        <div id="pilarList" style="border-top:1px solid var(--hl);">
+          <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="p-idx-row is-active" data-p="0">
+            <span class="l-num">01</span>
+            <div><span class="l-title">Al-Muttaqin Kids</span><span class="l-sub">TPA · Tahsin Anak · 4 Game Edukasi Bebas Iklan</span></div>
+            <span class="f-mono" style="font-size:11px;color:var(--accent);">BUKA ↗</span>
           </a>
-          <div style="background:var(--mtm-ivory);border:1px solid var(--mtm-border);border-radius:10px;padding:12px 14px;">
-            <div style="font-size:0.72rem;font-weight:700;color:var(--mtm-emerald);">AMANAH PROVINSI • 2025–2026</div>
-            <div style="font-weight:700;font-size:0.9rem;margin:3px 0;">Duta Imam Tarawih Pemprov DKI</div>
-            <div style="font-size:0.78rem;color:var(--mtm-muted);">Penetapan resmi LBIQ, DMI, KODI &amp; BAZNAS BAZIS DKI Jakarta (2 tahun berturut-turut).</div>
-          </div>
-          <div style="background:var(--mtm-ivory);border:1px solid var(--mtm-border);border-radius:10px;padding:12px 14px;">
-            <div style="font-size:0.72rem;font-weight:700;color:var(--mtm-emerald);">PRESTASI KECAMATAN • 2024</div>
-            <div style="font-weight:700;font-size:0.9rem;margin:3px 0;">Juara I Festival Bedug Cengkareng</div>
-            <div style="font-size:0.78rem;color:var(--mtm-muted);">Prestasi tim pemuda Musholla Al-Muttaqin tingkat Kecamatan Cengkareng, Jakarta Barat.</div>
-          </div>
-          <div style="background:var(--mtm-ivory);border:1px solid var(--mtm-border);border-radius:10px;padding:12px 14px;">
-            <div style="font-size:0.72rem;font-weight:700;color:var(--mtm-emerald);">KEMITRAAN NYATA • 2026</div>
-            <div style="font-weight:700;font-size:0.9rem;margin:3px 0;">Sinergi PT Inti Berkah Sejati &amp; Al-Jairy</div>
-            <div style="font-size:0.78rem;color:var(--mtm-muted);">Pembagian sarana ibadah jamaah &amp; penerbitan buku panduan tahsin lintas lembaga.</div>
-          </div>
+          <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html" class="p-idx-row" data-p="1">
+            <span class="l-num">02</span>
+            <div><span class="l-title">Al-Muttaqin Brothers</span><span class="l-sub">Remaja Putra · Hadroh · Musyawarah Pemuda</span></div>
+            <span class="f-mono" style="font-size:11px;color:var(--accent);">BUKA ↗</span>
+          </a>
+          <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html" class="p-idx-row" data-p="2">
+            <span class="l-num">03</span>
+            <div><span class="l-title">Al-Muttaqin Sisters</span><span class="l-sub">Ruang Teduh Muslimah · Privat &amp; Zero Face</span></div>
+            <span class="f-mono" style="font-size:11px;color:var(--accent);">BUKA ↗</span>
+          </a>
+          <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="p-idx-row" data-p="3">
+            <span class="l-num">04</span>
+            <div><span class="l-title">Ummahat (Mothers)</span><span class="l-sub">Kajian Ibu-Ibu · Seri Buku Ummahat · Zero Face</span></div>
+            <span class="f-mono" style="font-size:11px;color:var(--accent);">BUKA ↗</span>
+          </a>
+          <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="p-idx-row" data-p="4">
+            <span class="l-num">05</span>
+            <div><span class="l-title">Rijalul Muttaqin (Fathers)</span><span class="l-sub">Pengajian Bapak-Bapak · Kajian Qawwam &amp; Ratib</span></div>
+            <span class="f-mono" style="font-size:11px;color:var(--accent);">BUKA ↗</span>
+          </a>
         </div>
+
+        <aside class="p-preview-box">
+          <p id="pPrevCode" class="eyebrow">PILAR 01 · ANAK &amp; SANTRI</p>
+          <h3 id="pPrevTitle" class="f-serif" style="font-size:2.4rem;font-weight:300;margin-top:8px;">Al-Muttaqin Kids</h3>
+          <p id="pPrevDesc" style="margin-top:16px;font-size:0.94rem;line-height:1.8;color:rgba(245,241,232,0.76);">Taman belajar Al-Qur'an, adab harian, latihan marawis, seri buku cetak ISO A5, serta 4 game edukasi interaktif 100% bebas iklan yang aman bagi anak.</p>
+          <a id="pPrevLink" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="btn-solid" style="margin-top:26px;">Masuk Portal Pilar Ini ↗</a>
+        </aside>
       </div>
     </div>
   </section>
 
-<section id="lima-pilar" class="block ivory-bg">
-    <div class="container">
+  <!-- ARSIP DOKUMENTASI NYATA -->
+  <section id="dokumentasi" class="band-paper">
+    <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="mono-label" style="color:var(--mtm-emerald);">5 Pintu Keluarga • Sesuai Usia &amp; Adab</span>
-          <h2 class="sec-title">Direktori 5 Pilar Majelis Ta'lim Al Muttaqin</h2>
-          <p class="sec-sub">Pilih pintu sesuai jenjang keluarga Anda untuk langsung membuka jadwal kajian, buku pegangan, dan kegiatan rutin masing-masing.</p>
-        </div>
-        <div class="filter-bar" id="pilarFilter">
-          <button class="filter-btn active" data-f="ALL">Semua 5 Pintu</button>
-          <button class="filter-btn" data-f="LIVE">Siap Dibuka</button>
+          <p class="eyebrow">02 · DOKUMENTASI ASLI</p>
+          <h2 class="sec-title">Denyut Majelis <em class="f-serif" style="font-style:italic;color:var(--accent);">di Lapangan</em></h2>
         </div>
       </div>
-      <div class="pillars-grid" id="pillarsGrid"></div>
+      <div class="photo-grid">
+        <figure class="photo-item">
+          <img src="./foto-silaturahmi-majelis.jpg?v=20261210v9" alt="Silaturahmi jamaah Majelis Al Muttaqin" loading="lazy" />
+          <figcaption><span>01 · SILATURAHMI</span><span>JAMAAH</span></figcaption>
+        </figure>
+        <figure class="photo-item">
+          <img src="./foto-musyawarah-aula.jpg?v=20261210v9" alt="Musyawarah di aula Al Muttaqin" loading="lazy" />
+          <figcaption><span>02 · MUSYAWARAH</span><span>AULA UTAMA</span></figcaption>
+        </figure>
+        <figure class="photo-item">
+          <img src="./foto-fathers-jamaah.jpg?v=20261210v9" alt="Kajian rutin jamaah bapak-bapak" loading="lazy" />
+          <figcaption><span>03 · KAJIAN RUTIN</span><span>RAWA BUAYA</span></figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <!-- ZONA 2C: ETALASE RILISAN TERBARU & GALERI VISUAL LINTAS PILAR -->
-  <section id="rilisan" class="block white-bg">
-    <div class="container">
-      <div class="sec-head">
-        <div>
-          <span class="mono-label" style="color:var(--mtm-emerald);">Buku Pegangan &amp; Karya Cetak Resmi</span>
-          <h2 class="sec-title">Rilisan Terbaru Lintas Pilar</h2>
-          <p class="sec-sub">Buku saku pengajian, panduan tahsin, dan kumpulan wirid yang disusun rapi serta mudah dibaca di rumah maupun di musholla. Klik gambar untuk memperbesar.</p>
-        </div>
+  <!-- MAGIC MOMENT #2: LAYANAN IBADAH & KALKULATOR ZAKAT MAL PRESISI -->
+  <section id="layanan" class="band-paper" style="padding-top:0;">
+    <div class="wrap tracker-grid">
+      <div>
+        <p class="eyebrow">03 · LAYANAN IBADAH &amp; KALKULATOR ZAKAT</p>
+        <h2 class="sec-title">Hitung Zakat Mal <em class="f-serif" style="font-style:italic;color:var(--accent);">2,5% Seketika</em></h2>
+        <p style="margin-top:16px;color:var(--muted);max-width:480px;">Masukkan total harta tersimpan yang telah mencapai haul satu tahun untuk melihat estimasi zakat 2,5% secara langsung (patokan nisab setara 85 gram emas).</p>
       </div>
-      <div class="releases-grid" id="releasesGrid"></div>
-
-      <!-- Galeri Visual, Cover Buku, Poster & Contoh Produk Lintas 5 Pilar -->
-      <div style="margin-top:38px;padding-top:30px;">
-        <div class="sec-head" style="margin-bottom:14px;">
-          <div>
-            <span class="mono-label" style="color:var(--mtm-emerald);">Karya Cetak &amp; Poster Resmi 5 Pilar</span>
-            <h3 style="font-family:var(--font-display);font-size:1.55rem;color:var(--mtm-charcoal);margin-top:4px;">Galeri Sampul Buku &amp; Poster Resmi</h3>
-          </div>
-          <div class="filter-bar" id="galeriFilter">
-            <button class="filter-btn active" data-g="ALL">Semua</button>
-            <button class="filter-btn" data-g="KIDS">Kids</button>
-            <button class="filter-btn" data-g="BROTHERS">Brothers</button>
-            <button class="filter-btn" data-g="SISTERS">Sisters</button>
-            <button class="filter-btn" data-g="MOTHERS">Mothers</button>
-            <button class="filter-btn" data-g="FATHERS">Fathers</button>
-          </div>
-        </div>
-
-        <div class="galeri-grid" id="galeriGrid"></div>
-        <div id="galeriMoreWrap" style="text-align:center;margin-top:18px;"></div>
-      </div>
-
-      <!-- Sonic Branding & 4 Pagar Adab Syar'i -->
-      <div class="grid-2" style="margin-top:30px;">
-        <div class="info-panel">
-          <span class="mono-label" style="color:var(--mtm-emerald);">Audio Resmi Majelis</span>
-          <h3 style="font-size:1.12rem;color:var(--mtm-charcoal);margin:6px 0 8px;">Mars Majelis &amp; Jingle Al Muttaqin Kids</h3>
-          <p style="font-size:0.86rem;color:var(--mtm-muted);margin-bottom:14px;">
-            Seluruh kegiatan resmi, PHBI, wisuda santri, dan konten digital dipersatukan oleh dua identitas audio resmi yang telah diproduksi oleh Biro Publikasi &amp; Media:
-          </p>
-          <ul class="adab-list" id="sonicList">
-            <li><strong>Mars Resmi Majelis Ta'lim Al Muttaqin:</strong> Digunakan untuk pembukaan/penutupan acara induk, PHBI, wisuda, serta konten <em>Fathers</em> &amp; <em>Mothers</em>.</li>
-            <li><strong>Jingle Resmi Al Muttaqin Kids:</strong> <a href="https://drive.google.com/file/d/1R67Dj9_n8vM5FG3whD9T1DcOmaPyPKAd/view?usp=drivesdk" target="_blank" rel="noopener" style="color:var(--mtm-emerald);font-weight:700;">[Dengarkan MP3 ↗]</a> — Digunakan khusus untuk intro animasi Shorts, 4 serial game edukasi, dan video pembelajaran santri cilik.</li>
-          </ul>
-        </div>
-
-        <div class="info-panel">
-          <span class="mono-label" style="color:var(--mtm-emerald);">Komitmen Adab &amp; Kenyamanan Jamaah</span>
-          <h3 style="font-size:1.12rem;color:var(--mtm-charcoal);margin:6px 0 8px;">4 Pagar Adab Syar'i Lintas Pilar</h3>
-          <ul class="adab-list">
-            <li><strong>1. Zero Ikhtilat Policy:</strong> Pemisahan ruang kegiatan dan dokumentasi secara mutlak antara lini putra (<em>Brothers</em>) dan putri (<em>Sisters</em>).</li>
-            <li><strong>2. Zero Face &amp; Iffah Muslimah:</strong> Dokumentasi <em>Mothers</em> &amp; <em>Sisters</em> menjaga privasi tanpa foto wajah close-up jamaah.</li>
-            <li><strong>3. Child-Safe &amp; Zero Ads:</strong> Seluruh portal digital bebas iklan pihak ketiga dan menjaga kesucian adab ibadah anak.</li>
-            <li><strong>4. Co-Branding Terarah:</strong> Pada edisi kolaborasi resmi (<em>× Yayasan Pontren Modern Al-Jairy</em>, <em>× Tim Hadroh Firqotun Najiyyah</em>), logo induk tetap menjadi jangkar utama.</li>
-          </ul>
+      <div style="border:1px solid var(--hd);padding:28px;">
+        <label for="zakatAmt" class="eyebrow">TOTAL HARTA BERSIH (RP)</label>
+        <input id="zakatAmt" type="number" class="zakat-input" placeholder="Contoh: 150000000" min="0" />
+        <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--hd);display:flex;justify-content:space-between;align-items:baseline;">
+          <span class="f-mono" style="font-size:10px;letter-spacing:0.18em;color:var(--muted);">ESTIMASI ZAKAT (2,5%)</span>
+          <strong id="zakatRes" class="f-serif" style="font-size:2.1rem;color:var(--accent);">Rp 0</strong>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ZONA 3A: DARK AUTHORITY BAND -->
-  <section id="otoritas" class="authority-band">
-    <div class="container">
-      <div class="sec-head" style="margin-bottom:18px;">
-        <div>
-          <span class="mono-label" style="color:var(--mtm-gold-soft);">Pembimbing &amp; Pengawal Keilmuan</span>
-          <h2 class="sec-title" style="color:var(--mtm-white);">9 Dewan Asatidz &amp; Pengawal Sanad Keilmuan</h2>
-          <p class="sec-sub" style="color:#DCECE3;">
-            Seluruh buku pegangan dan materi kajian diperiksa secara bertahap oleh Dewan Asatidz (Mazhab Syafi'i–Aswaja) agar sanad keilmuannya terjaga, bahasanya mudah dicerna, dan nyaman dibaca semua usia.
-          </p>
-        </div>
-      </div>
-      <div class="asatidz-grid" id="asatidzGrid"></div>
+
+  <!-- SUPER-ADAPTIVE HUB LIVE CMS HOOKS (PRESERVED 100%) -->
+  <section class="band-paper" style="padding-top:48px;padding-bottom:48px;">
+    <div class="wrap">
+      <div id="eco-custom-blocks" data-eco-pillar="INDUK"></div>
+      <section id="eco-adaptive-hub" data-eco-pillar="INDUK"></section>
     </div>
   </section>
 
-  <!-- SEKRETARIAT & KEUANGAN -->
-  <section id="eco-adaptive-hub" data-eco-pillar="INDUK"></section>
-  
-  <section id="layanan-ibadah" class="ibadah-section" aria-label="Layanan Ibadah Harian Al Muttaqin">
-    <div class="ibadah-wrap">
-      <div class="ibadah-header">
-        <span class="ibadah-eyebrow">Layanan Ibadah Harian • Jakarta Barat</span>
-        <h2>Jadwal Sholat & Kalkulator Zakat Mazhab Syafi'i</h2>
-        <p>Fasilitas harian gratis dari Musholla Al-Muttaqin untuk menemani ibadah keluarga setiap hari, mengacu pada standar waktu Kemenag RI dan fiqih ZISWAF Mazhab Syafi'i.</p>
-      </div>
-      <div class="ibadah-grid">
-        <!-- Jadwal Sholat Otomatis -->
-        <div class="tool-card">
-          <div class="tool-card-head">
-            <div>
-              <h3>Jadwal Sholat Hari Ini</h3>
-              <p class="tool-card-sub" id="sholat-date-label">Jakarta Barat (WIB) • Standar Kemenag RI</p>
-            </div>
-            <span class="hijri-pill" id="sholat-hijri-pill">Kalender Hijriah</span>
-          </div>
-          <div class="sholat-list" id="sholat-grid">
-            <div class="sholat-item" data-prayer="Imsak"><span class="sholat-name">Imsak</span><span class="sholat-time" id="t-Imsak">04:08</span></div>
-            <div class="sholat-item" data-prayer="Fajr"><span class="sholat-name">Subuh</span><span class="sholat-time" id="t-Fajr">04:18</span></div>
-            <div class="sholat-item" data-prayer="Dhuhr"><span class="sholat-name">Dzuhur</span><span class="sholat-time" id="t-Dhuhr">11:51</span></div>
-            <div class="sholat-item" data-prayer="Asr"><span class="sholat-name">Ashar</span><span class="sholat-time" id="t-Asr">15:15</span></div>
-            <div class="sholat-item" data-prayer="Maghrib"><span class="sholat-name">Maghrib</span><span class="sholat-time" id="t-Maghrib">18:01</span></div>
-            <div class="sholat-item" data-prayer="Isha"><span class="sholat-name">Isya</span><span class="sholat-time" id="t-Isha">19:16</span></div>
-          </div>
-          <div class="sholat-status">
-            <span id="sholat-next-info">Menyelaraskan jadwal Kemenag RI...</span>
-            <span id="sholat-source-badge" style="font-weight:700;color:#125A3E">Rawa Buaya, WIB</span>
-          </div>
-        </div>
-
-        <!-- Kalkulator Zakat Mazhab Syafi'i -->
-        <div class="tool-card">
-          <div class="tool-card-head">
-            <div>
-              <h3>Kalkulator Zakat Syafi'i</h3>
-              <p class="tool-card-sub">Zakat Fitrah (2,5 kg beras) & Zakat Mal (nisab 85g emas)</p>
-            </div>
-            <span class="hijri-pill" style="background:#D4A037;color:#1A1A1A">ZISWAF</span>
-          </div>
-          <div class="zakat-tabs" role="tablist">
-            <button type="button" class="zakat-tab active" id="tab-fitrah" onclick="switchZakatTab('fitrah')">Zakat Fitrah</button>
-            <button type="button" class="zakat-tab" id="tab-mal" onclick="switchZakatTab('mal')">Zakat Mal (2,5%)</button>
-          </div>
-
-          <div id="panel-fitrah">
-            <div class="zakat-field">
-              <label for="zf-jiwa">Jumlah Jiwa (Anggota Keluarga)</label>
-              <input type="number" id="zf-jiwa" min="1" value="4" oninput="calcZakatFitrah()">
-            </div>
-            <div class="zakat-field">
-              <label for="zf-harga">Harga Beras yang Dikonsumsi (Rp / kg)</label>
-              <input type="number" id="zf-harga" min="5000" step="500" value="15000" oninput="calcZakatFitrah()">
-            </div>
-            <div class="zakat-result">
-              <div class="zakat-result-label">Kewajiban Zakat Fitrah (Mazhab Syafi'i)</div>
-              <div class="zakat-result-val" id="zf-out-beras">10,0 kg Beras (≈ Rp150.000)</div>
-              <p class="zakat-result-note" id="zf-out-note">Takaran 1 sha' = 2,5 kg beras per jiwa. Dalam Mazhab Syafi'i ditunaikan berupa beras makanan pokok (atau diwakilkan pembelian berasnya melalui panitia ZISWAF).</p>
-              <a id="zf-wa-link" class="zakat-wa-btn" target="_blank" rel="noopener" href="https://wa.me/6285171108518?text=Assalamu'alaikum%20Pengurus%20ZISWAF%20Al%20Muttaqin,%20saya%20ingin%20konsultasi%20penyaluran%20Zakat%20Fitrah.">Konsultasi & Penyaluran ZISWAF via WA</a>
-            </div>
-          </div>
-
-          <div id="panel-mal" style="display:none">
-            <div class="zakat-field">
-              <label for="zm-harta">Total Harta / Tabungan / Emas (Rp, sudah haul 1 thn)</label>
-              <input type="number" id="zm-harta" min="0" step="1000000" value="150000000" oninput="calcZakatMal()">
-            </div>
-            <div class="zakat-field">
-              <label for="zm-emas">Harga Emas Murni 24K Hari Ini (Rp / gram)</label>
-              <input type="number" id="zm-emas" min="500000" step="10000" value="1500000" oninput="calcZakatMal()">
-            </div>
-            <div class="zakat-result">
-              <div class="zakat-result-label">Status & Besaran Zakat Mal (2,5%)</div>
-              <div class="zakat-result-val" id="zm-out-val">Rp3.750.000</div>
-              <p class="zakat-result-note" id="zm-out-note">Nisab 85 gram emas = Rp127.500.000. Harta Anda telah mencapai nisab; wajib zakat 2,5% jika sudah genap 1 tahun Hijriah (haul).</p>
-              <a id="zm-wa-link" class="zakat-wa-btn" target="_blank" rel="noopener" href="https://wa.me/6285171108518?text=Assalamu'alaikum%20Pengurus%20ZISWAF%20Al%20Muttaqin,%20saya%20ingin%20konsultasi%20perhitungan%20Zakat%20Mal.">Konsultasi Dewan Syariah ZISWAF via WA</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="pustaka-artikel" class="pustaka-section" aria-label="Pustaka Artikel dan Panduan Ibadah">
-    <div class="ibadah-wrap">
-      <div class="ibadah-header">
-        <span class="ibadah-eyebrow">Pustaka Panduan • Ahlussunnah wal Jama'ah</span>
-        <h2>Pustaka Artikel & Panduan Ibadah Keluarga</h2>
-        <p>Bacaan ringkas, terpercaya, dan praktis merujuk Mazhab Syafi'i yang disusun khusus untuk mendampingi ibadah anak, remaja, ibu, hingga bapak di rumah.</p>
-      </div>
-      <div class="pustaka-grid">
-        <a class="artikel-card" href="panduan-wudhu-mazhab-syafii.html">
-          <div>
-            <span class="artikel-tag">Fiqih Thaharah</span>
-            <h3>Panduan Wudhu Lengkap Mazhab Syafi'i (6 Rukun & Niat Arab)</h3>
-            <p>Urutan 6 rukun wudhu sesuai Safinatun Najah, bacaan niat berharakat, doa setelah wudhu, dan koreksi kesalahan umum.</p>
-          </div>
-          <span class="artikel-more">Baca Panduan →</span>
-        </a>
-        <a class="artikel-card" href="bacaan-ratib-al-athas-al-haddad.html">
-          <div>
-            <span class="artikel-tag">Wirid Aswaja</span>
-            <h3>Keutamaan & Panduan Ratib Al-Athas dan Ratib Al-Haddad</h3>
-            <p>Mengenal penyusun, dzikir inti perlindungan keluarga, waktu utama, dan adab mengamalkan ratib di rumah.</p>
-          </div>
-          <span class="artikel-more">Baca Panduan →</span>
-        </a>
-        <a class="artikel-card" href="panduan-zakat-fitrah-mal-syafii.html">
-          <div>
-            <span class="artikel-tag">Fiqih ZISWAF</span>
-            <h3>Panduan Zakat Fitrah (2,5 kg) & Zakat Mal Mazhab Syafi'i</h3>
-            <p>Ketentuan 1 sha' beras, nisab 85 gram emas, syarat haul 1 tahun Hijriah, serta niat Arab berharakat.</p>
-          </div>
-          <span class="artikel-more">Baca Panduan →</span>
-        </a>
-        <a class="artikel-card" href="panduan-tahsin-alquran-pemula.html">
-          <div>
-            <span class="artikel-tag">Tahsin Al-Qur'an</span>
-            <h3>Panduan Belajar Tahsin Al-Qur'an Pemula & Kelas Cengkareng</h3>
-            <p>Empat fondasi makharijul huruf, tips konsisten 10 menit sehari bagi pekerja/orang tua, dan info kelas Rawa Buaya.</p>
-          </div>
-          <span class="artikel-more">Baca Panduan →</span>
-        </a>
-        <a class="artikel-card" href="panduan-adab-anak-muslim-sehari-hari.html">
-          <div>
-            <span class="artikel-tag">Adab Anak</span>
-            <h3>7 Adab Anak Muslim Sehari-hari di Rumah & Musholla</h3>
-            <p>Pembiasaan adab harian yang lembut tanpa memarahi, lengkap dengan doa masuk musholla dan akses game edukasi.</p>
-          </div>
-          <span class="artikel-more">Baca Panduan →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section id="sekretariat" class="block ivory-bg">
-    <div class="container sec-form-grid">
-      <div class="info-panel">
-        <span class="mono-label" style="color:var(--mtm-emerald);">Pusat Koordinasi &amp; Pendaftaran Lintas Pilar</span>
-        <h2 class="sec-title" style="font-size:1.7rem;margin:6px 0 8px;">Hubungi Sekretariat Majelis</h2>
-        <p style="font-size:0.88rem;color:var(--mtm-muted);margin-bottom:16px;">
-          <strong>Musholla Al-Muttaqin</strong> — Jl. H. Djairi, RT 05/RW 02, No. 171, Rawa Buaya, Cengkareng, Jakarta Barat 11740.
-        </p>
-        <div class="form-group">
-          <label for="waNama">Nama Lengkap (Bapak / Ibu / Wali)</label>
-          <input type="text" id="waNama" placeholder="Masukkan nama lengkap" />
-        </div>
-        <div class="form-group">
-          <label for="waPilar">Pilih Lini / Keperluan</label>
-          <select id="waPilar">
-            <option value="Pilar 1: Al Muttaqin Kids (Pendaftaran Santri / Buku A5)">Pilar 1: Al Muttaqin Kids (Santri / Buku A5)</option>
-            <option value="Pilar 2: Al Muttaqin Brothers (Remaja Putra &amp; Pemuda)">Pilar 2: Al Muttaqin Brothers (Remaja Putra &amp; Pemuda)</option>
-            <option value="Pilar 3: Al Muttaqin Sisters (Remaja Putri &amp; Muslimah Muda)">Pilar 3: Al Muttaqin Sisters (Remaja Putri &amp; Muslimah Muda)</option>
-            <option value="Pilar 4: Al Muttaqin Mothers (Kajian Ibu / Tahsin / Hadroh)">Pilar 4: Al Muttaqin Mothers (Ummahat)</option>
-            <option value="Pilar 5: Al Muttaqin Fathers (Kajian Bapak / Tahsin / Kitab)">Pilar 5: Al Muttaqin Fathers (Rijalul Muttaqin)</option>
-            <option value="Program Sahabat Jariyah / Infaq & Wakaf Buku A5">Program Sahabat Jariyah / Wakaf Buku A5</option>
-            <option value="Koordinasi & Kolaborasi Kelembagaan">Koordinasi &amp; Kolaborasi Kelembagaan</option>
-          </select>
-        </div>
-        <button type="button" id="btnKirimWA" class="btn btn-emerald" style="width:100%;">Kirim Pesan ke WhatsApp Pengurus (0851-7110-8518)</button>
-      </div>
-
-      <div class="double-frame-card">
-        <div class="double-frame-inner" style="background:transparent;">
-          <span class="mono-label" style="color:var(--mtm-emerald);">KANAL RESMI TERVERIFIKASI • PEMISAHAN DANA AKAD</span>
-          <h3 style="font-size:1.12rem;color:var(--mtm-charcoal);margin:6px 0 10px;">Penyaluran Infaq, Wakaf Buku &amp; Sahabat Jariyah</h3>
-          <p style="font-size:0.85rem;color:var(--mtm-muted);margin-bottom:12px;">
-            Seluruh dana dikelola satu pintu dengan pemisahan akad (Pendidikan vs Kemakmuran Musholla vs ZISWAF 8 Asnaf) serta otorisasi ganda (<em>Maker-Checker</em>) di atas Rp500.000.
-          </p>
-          <ul style="padding-left:18px;font-size:0.84rem;color:var(--mtm-charcoal);line-height:1.7;margin-bottom:14px;">
-            <li><strong>BYOND by BSI &amp; QRIS Resmi Musholla Al-Muttaqin</strong> — Nomor rekening &amp; QRIS terverifikasi dikirim langsung oleh Bendahara via WhatsApp untuk keamanan transaksi.</li>
-            <li><strong>Kas Tunai Sekretariat</strong> — Jl. H. Djairi No. 171 RT 05/RW 02 Rawa Buaya (menerbitkan Nomor Bukti BKT resmi).</li>
-          </ul>
-          <div style="background:transparent;border:1px solid #BBF7D0;border-radius:4px;padding:10px 12px;font-size:0.8rem;color:var(--mtm-emerald);margin-bottom:14px;">
-            <strong>Verifikator Keuangan &amp; Syariah:</strong><br/>
-            Bendahara: <em>Yoga Indrawan, S.M.</em> • Ketua: <em>Ahmad Izzuddin Al Qosam, S.H.</em> • Dewan Syariah: <em>Muhammad Rizki Aditia, Lc.</em>
-          </div>
-          <a href="https://wa.me/6285171108518?text=Assalamu'alaikum%20Bendahara%20Majelis%20Ta'lim%20Al%20Muttaqin,%20mohon%20kirimkan%20QRIS%20%2F%20No.%20Rekening%20BSI%20resmi%20untuk%20Infaq%20%2F%20Sahabat%20Jariyah." target="_blank" rel="noopener" class="btn btn-gold btn-sm" style="width:100%;">Minta QRIS / Rekening BSI Resmi via WA</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ZONA 3B: FOOTER KOHL CHARCOAL -->
-  
-
-
-
-  <!-- Peta Fisik Resmi Musholla Al-Muttaqin -->
-  <section aria-label="Peta Lokasi Musholla Al-Muttaqin" style="padding:0 0 38px;">
-    <div class="container">
-      <div style="background:#FFFFFF;border:1.5px solid var(--mtm-border);border-radius:var(--radius-card);overflow:hidden;box-shadow:var(--shadow-soft);">
-        <div style="padding:16px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--mtm-border);">
-          <div>
-            <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--mtm-emerald);">LOKASI FISIK TERVERIFIKASI</div>
-            <div style="font-family:var(--font-display);font-size:1.15rem;font-weight:700;color:var(--mtm-charcoal);">Musholla Al-Muttaqin — Jl. H. Djairi RT 05/RW 02 No. 171, Rawa Buaya, Cengkareng</div>
-          </div>
-          <a href="https://maps.google.com/?q=Musholla+Al+Muttaqin+Jl+H+Djairi+Rawa+Buaya+Cengkareng+Jakarta+Barat" target="_blank" rel="noopener" class="btn btn-emerald" style="min-height:40px;padding:8px 16px;font-size:0.82rem;">Buka di Google Maps ↗</a>
-        </div>
-        <iframe title="Peta Lokasi Musholla Al-Muttaqin Rawa Buaya Jakarta Barat" src="https://maps.google.com/maps?q=Musholla%20Al%20Muttaqin%20Jl.%20H.%20Djairi%20Rawa%20Buaya%20Cengkareng%20Jakarta%20Barat&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="260" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-    </div>
-  </section>
-
-<footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-brand">
-            <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_PUTIH.png" alt="Logo Putih Resmi Majelis Ta'lim Al Muttaqin" />
-            <div>
-              <h3 style="font-size:1.12rem;color:var(--mtm-white);">Majelis Ta'lim Al Muttaqin</h3>
-              <div style="font-size:0.82rem;color:var(--mtm-gold-soft);font-weight:700;">“Membangun Generasi Cinta Al-Qur'an”</div>
-              <div style="font-size:0.75rem;color:#B5C2BB;">Biro Publikasi &amp; Kurikulum Media Pembelajaran — Majelis Al-Muttaqin Press</div>
-            </div>
-          </div>
-          <p style="font-size:0.82rem;color:#C6D0CA;">
-            Portal Induk <strong>Al Muttaqin Family Ecosystem</strong> — Satu rumah pembinaan keluarga lintas generasi di bawah naungan Majelis Ta'lim Al Muttaqin (Mazhab Syafi'i – Ahlussunnah wal Jama'ah).
-          </p>
-        </div>
-
-        <div>
-          <h4 style="color:var(--mtm-gold-soft);margin-bottom:8px;font-size:0.95rem;">Navigasi 5 Pilar</h4>
-          <ul class="footer-links" id="footerPilarLinks">
-            <li><a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">1. Al Muttaqin Kids ↗</a></li>
-            <li><a href="al-muttaqin-brothers.html">2. Al Muttaqin Brothers</a></li>
-            <li><a href="al-muttaqin-sisters.html">3. Al Muttaqin Sisters</a></li>
-            <li><a href="al-muttaqin-mothers.html">4. Al Muttaqin Mothers</a></li>
-            <li><a href="al-muttaqin-fathers.html">5. Al Muttaqin Fathers</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 style="color:var(--mtm-gold-soft);margin-bottom:8px;font-size:0.95rem;">Sekretariat Resmi</h4>
-          <p style="font-size:0.84rem;color:#DCE4DF;line-height:1.7;">
-            Jl. H. Djairi, RT 05/RW 02, No. 171,<br/>
-            Rawa Buaya, Cengkareng, Jakarta Barat 11740<br/>
-            Email: <strong>mushollahalmuttaqin05@gmail.com</strong><br/>
-            WhatsApp: <strong>0851-7110-8518</strong><br/>
-            <span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;"><a href="https://www.youtube.com/@MajelisAlMuttaqin05" target="_blank" rel="noopener" style="color:#FFF3C4;text-decoration:none;font-weight:600;">▶ YouTube @MajelisAlMuttaqin05 ↗</a><a href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:#FFF3C4;text-decoration:none;font-weight:600;">◎ Instagram @majelisalmuttaqin05 ↗</a><a href="https://maps.google.com/?q=Musholla+Al+Muttaqin+Jl+H+Djairi+Rawa+Buaya+Cengkareng+Jakarta+Barat" target="_blank" rel="noopener" style="color:#FFF3C4;text-decoration:none;font-weight:600;">📍 Peta Lokasi Musholla ↗</a></span>
-          </p>
-        </div>
-      </div>
-      <div style="text-align:center;font-size:0.78rem;color:#A9B5AE;padding-top:18px;">
-        <div class="cms-footer-bar">&copy; 2026/2027 Majelis Ta'lim Al Muttaqin • Musholla Al-Muttaqin, Rawa Buaya, Jakarta Barat <span id="cmsSyncBadge" class="cms-sync-hidden"></span><button type="button" id="btnForceCmsRefresh" class="cms-sync-hidden"></button></div>
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>© 2026 MAJELIS TA'LIM AL MUTTAQIN · RAWA BUAYA, JAKARTA BARAT</span>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <a href="https://www.instagram.com/majelisalmuttaqin05/" target="_blank" rel="noopener">@majelisalmuttaqin05 ↗</a>
+        <a href="https://wa.me/6285171108518" target="_blank" rel="noopener">WhatsApp Pengurus ↗</a>
+        <a href="https://ahmadizzuddinalqosam.github.io/" target="_blank" rel="noopener">Arah Pulang ↗</a>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL PRATINJAU VISUAL -->
-  <div class="modal-backdrop" id="visualModal">
-    <div class="modal-box">
-      <button class="modal-close" id="closeVisualModal" aria-label="Tutup">×</button>
-      <div id="visualModalContent"></div>
-    </div>
-  </div>
-
+  <nav class="pillar-bar" aria-label="Navigasi 6 Pilar Al-Muttaqin"><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" class="p-tab is-now">Induk</a><a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="p-tab">Kids</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html" class="p-tab">Brothers</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html" class="p-tab">Sisters</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="p-tab">Mothers</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="p-tab">Fathers</a></nav>
+  <script src="cms-config.js"></script><script src="ecosystem-nav.js"></script><script src="ecosystem-adaptive-hub.js"></script>
   <script>
-    let WA_PHONE = "6285171108518";
-
-    document.getElementById("mobileToggle").addEventListener("click", () => {
-      document.getElementById("navLinks").classList.toggle("open");
-    });
-
-    function extractGoogleDriveId(url) {
-      const s = String(url || "").trim();
-      if (!s || !/drive\.google\.com|googleusercontent\.com/i.test(s)) return "";
-      let m = s.match(/\/file\/d\/([a-zA-Z0-9_-]{15,})/);
-      if (m) return m[1];
-      m = s.match(/\/d\/([a-zA-Z0-9_-]{15,})/);
-      if (m) return m[1];
-      m = s.match(/[?&]id=([a-zA-Z0-9_-]{15,})/);
-      return m ? m[1] : "";
-    }
-
-    function normalizeDriveImg(rawUrl) {
-      const p = String(rawUrl || "").trim();
-      if (!p) return "";
-      const gId = extractGoogleDriveId(p);
-      if (gId) return `https://drive.google.com/thumbnail?id=${gId}&sz=w1000`;
-      return p;
-    }
-
-    window.handleSmartImgError = function(imgEl) {
-      if (!imgEl) return;
-      const step = Number(imgEl.dataset.errStep || "0");
-      const gId = extractGoogleDriveId(imgEl.src);
-      if (step === 0 && gId) {
-        imgEl.dataset.errStep = "1";
-        imgEl.src = `https://lh3.googleusercontent.com/d/${gId}=w1000`;
-        return;
-      }
-      imgEl.onerror = null;
-      const wrap = imgEl.parentElement;
-      if (wrap) {
-        wrap.innerHTML = `<div style="height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px;text-align:center;background:var(--mtm-ivory-deep);color:var(--mtm-emerald);">
-          <span class="mono-label" style="font-size:0.65rem;">ARSIP RESMI DRIVE</span>
-          <strong style="font-size:0.82rem;margin-top:4px;">${imgEl.alt || "Visual Pilar"}</strong>
-        </div>`;
-      }
-    };
-
-    function isFinalVisual(vis, kategori) {
-      const v = String(vis || "").trim().toUpperCase();
-      if (v === "FINAL") return true;
-      if (v === "ILUSTRASI") return false;
-      return String(kategori || "").toUpperCase() !== "PRODUK";
-    }
-
-    function openVisualModal(item) {
-      const modal = document.getElementById("visualModal");
-      const box = document.getElementById("visualModalContent");
-      if (!modal || !box || !item) return;
-      const fin = isFinalVisual(item.vis, item.kategori);
-      const ribbonCls = fin ? "is-final" : "is-ilus";
-      const ribbonTxt = fin ? "Visual / Cover Final Resmi" : "Ilustrasi • Belum Final";
-      const ilusNote = fin ? "" : `<div class="ilus-notice-bar" style="margin:12px 0;"><strong>Catatan Visual (Ilustrasi):</strong> Gambar ini masih berupa <strong>ilustrasi / simulasi konsep (belum final)</strong> dan akan otomatis diperbarui setelah foto atau desain produksi resmi tersedia di Google Drive.</div>`;
-      const imgUrl = normalizeDriveImg(item.img);
-      box.innerHTML = `
-        <div style="position:relative;margin-bottom:14px;">
-          <span class="vis-ribbon ${ribbonCls}">${ribbonTxt}</span>
-          <img src="${imgUrl}" alt="${item.judul || ""}" onerror="handleSmartImgError(this)" style="width:100%;max-height:420px;object-fit:contain;background:var(--mtm-ivory-deep);border-radius:12px;border:1.5px solid var(--mtm-border);display:block;" />
-        </div>
-        <span class="mono-label" style="color:var(--mtm-emerald);">${item.tag || ""}</span>
-        <h3 style="font-family:var(--font-display);font-size:1.4rem;color:var(--mtm-charcoal);margin:6px 0 8px;">${item.judul || ""}</h3>
-        <p style="font-size:0.9rem;color:var(--mtm-muted);margin-bottom:12px;">${item.ket || ""}</p>
-        ${ilusNote}
-        ${item.link && item.link !== "#" ? `<a href="${item.link}" class="btn btn-emerald btn-sm" style="width:100%;">${item.cta || "Buka Portal Pilar →"}</a>` : ""}
-      `;
-      modal.classList.add("open");
-    }
-
-    document.getElementById("closeVisualModal").addEventListener("click", () => {
-      document.getElementById("visualModal").classList.remove("open");
-    });
-    document.getElementById("visualModal").addEventListener("click", e => {
-      if (e.target.id === "visualModal") e.target.classList.remove("open");
-    });
-
-    let PILAR_ITEMS = [
-      {
-        num: "01",
-        cat: "LIVE",
-        statusText: "Aktif • PAUD–SD",
-        statusCls: "st-live",
-        barColor: "var(--pilar-kids-pri)",
-        dotColor: "var(--pilar-kids-sec)",
-        title: "Al Muttaqin Kids",
-        sub: "Kisah Al-Muttaqin • Anak Usia 4–12 Tahun",
-        tagline: "“Belajar Islam Ceria, Tumbuh Berakhlak Mulia”",
-        desc: "18 Buku Pintar ISO A5, 3 Buku Eksklusif (Iqro, Imla, Juz 'Amma), 4 Serial Game Edukasi (termasuk Heartopia 3D), LKS interaktif, & Jingle resmi.",
-        ctaText: "Buka Portal Kids ↗",
-        ctaHref: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/",
-        ctaCls: "btn-emerald"
-      },
-      {
-        num: "02",
-        cat: "LIVE",
-        statusText: "Aktif • Remaja",
-        statusCls: "st-live",
-        barColor: "var(--pilar-bro-pri)",
-        dotColor: "var(--pilar-bro-sec)",
-        title: "Al Muttaqin Brothers",
-        sub: "Remaja Putra & Pemuda (13–28 Tahun)",
-        tagline: "“Energi Muda, Jembatan Generasi”",
-        desc: "7 Program Utama (Brotherhood Forum, Mabit, Sport, Baksos, Media, 14 Program Ramadhan & Tahsin), 3 Tier Pemuda, Pustaka Kitab & Tracker 100 Poin (Zero Ikhtilat).",
-        ctaText: "Buka Portal Brothers ↗",
-        ctaHref: "al-muttaqin-brothers.html",
-        ctaCls: "btn-emerald"
-      },
-      {
-        num: "03",
-        cat: "LIVE",
-        statusText: "Aktif • Remaja",
-        statusCls: "st-live",
-        barColor: "var(--pilar-sis-pri)",
-        dotColor: "var(--pilar-sis-sec)",
-        title: "Al Muttaqin Sisters",
-        sub: "Remaja Putri & Muslimah Muda (13–28 Tahun)",
-        tagline: "“Anggun Berilmu, Teguh Berprinsip”",
-        desc: "5 Program Utama (Sisters Halqah, Karya & Literasi, Heart-to-Heart Circle, Peduli, Kakak Mentor), 3 Tier Muslimah & Tracker 100 Poin (Zero Face & Iffah).",
-        ctaText: "Buka Portal Sisters ↗",
-        ctaHref: "al-muttaqin-sisters.html",
-        ctaCls: "btn-emerald"
-      },
-      {
-        num: "04",
-        cat: "LIVE",
-        statusText: "Aktif • Kaum Ibu",
-        statusCls: "st-live",
-        barColor: "var(--pilar-mom-pri)",
-        dotColor: "var(--pilar-mom-sec)",
-        title: "Al Muttaqin Mothers",
-        sub: "Ummahat Al-Muttaqin • Pengajian Ibu-Ibu",
-        tagline: "“Madrasah Pertama Keluarga, Penyejuk Rumah Tangga”",
-        desc: "5 Program Utama, 11 Katalog Buku ISO A5 (7 selesai + PDF incl. MAM-UMM-10, Kolaborasi Al-Jairy & Hadroh Firqotun Najiyyah), Ummahat Series & Tracker Mutaba'ah 100 Poin.",
-        ctaText: "Buka Portal Mothers ↗",
-        ctaHref: "al-muttaqin-mothers.html",
-        ctaCls: "btn-emerald"
-      },
-      {
-        num: "05",
-        cat: "LIVE",
-        statusText: "Aktif • Kaum Bapak",
-        statusCls: "st-live",
-        barColor: "var(--pilar-fth-pri)",
-        dotColor: "var(--pilar-fth-sec)",
-        title: "Al Muttaqin Fathers",
-        sub: "Rijalul Muttaqin • Pengajian Bapak-Bapak",
-        tagline: "“Ayah Berilmu, Keluarga Bertakwa, Mengokohkan Aqidah & Sunnah”",
-        desc: "5 Program Utama, Jadwal Siklus & Jadwal Imam Senin–Ahad, 13 Buku ISO A5 (5 selesai + PDF incl. MAM-RM-07), Qawwam Series & Tracker Qawwam 100 Poin.",
-        ctaText: "Buka Portal Fathers ↗",
-        ctaHref: "al-muttaqin-fathers.html",
-        ctaCls: "btn-gold"
-      }
+  (function(){
+    const data = [
+      { code:'PILAR 01 · ANAK & SANTRI', title:'Al-Muttaqin Kids', desc:'Taman belajar Al-Qur\'an, adab harian, latihan marawis, seri buku cetak ISO A5, serta 4 game edukasi interaktif 100% bebas iklan yang aman bagi anak.', href:'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/' },
+      { code:'PILAR 02 · PEMUDA & REMAJA', title:'Al-Muttaqin Brothers', desc:'Ruang tumbuh remaja putra: kelas tahsin, latihan hadroh, musyawarah kepemudaan, dan aksi sosial lapangan tanpa panggung sombong.', href:'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html' },
+      { code:'PILAR 03 · RUANG TEDUH MUSLIMAH', title:'Al-Muttaqin Sisters', desc:'Ruang belajar muslimah yang privat, hangat, dan bermartabat—kajian fiqih wanita, tahsin, serta dokumentasi ketat Zero Face.', href:'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html' },
+      { code:'PILAR 04 · UMMAHAT AL-MUTTAQIN', title:'Mothers (Ummahat)', desc:'Madrasah pertama keluarga: kajian rutin ibu-ibu, program tahsin, seri buku cetak Ummahat, dan silaturahmi penuh keteduhan.', href:'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html' },
+      { code:'PILAR 05 · RIJALUL MUTTAQIN', title:'Fathers (Qawwam)', desc:'Pengajian bapak-bapak dan kepala keluarga: kajian kepemimpinan rumah tangga, tahsin, ratib, dan musyawarah kemaslahatan warga.', href:'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html' }
     ];
-
-    function renderPillars(filter) {
-      const grid = document.getElementById("pillarsGrid");
-      const list = filter === "ALL" ? PILAR_ITEMS : PILAR_ITEMS.filter(p => p.cat === filter);
-      grid.innerHTML = list.map(p => `
-        <article class="pillar-card">
-          <div>
-            <div class="pillar-top-bar" style="background:${p.barColor};"></div>
-            <div class="pillar-body">
-              <div class="pillar-meta-row">
-                <span class="pillar-dot-wrap mono-label" style="color:var(--mtm-muted);">
-                  <span class="pillar-dot" style="background:${p.dotColor};"></span>PILAR ${p.num}
-                </span>
-                <span class="st-badge ${p.statusCls}">${p.statusText}</span>
-              </div>
-              <h3 style="font-size:1.14rem;color:var(--mtm-charcoal);">${p.title}</h3>
-              <div style="font-size:0.79rem;font-weight:700;color:var(--mtm-emerald);margin:2px 0 6px;">${p.sub}</div>
-              <div style="font-size:0.8rem;font-style:italic;color:var(--mtm-muted);margin-bottom:8px;">${p.tagline}</div>
-              <p style="font-size:0.85rem;color:#3A4540;">${p.desc}</p>
-            </div>
-          </div>
-          <div class="pillar-foot">
-            <a href="${p.ctaHref}" class="btn ${p.ctaCls} btn-sm" style="width:100%;">${p.ctaText}</a>
-          </div>
-        </article>
-      `).join("");
-      const footUl = document.getElementById("footerPilarLinks");
-      if (footUl && Array.isArray(PILAR_ITEMS) && PILAR_ITEMS.length) {
-        footUl.innerHTML = PILAR_ITEMS.map((p, idx) => {
-          const n = parseInt(p.num, 10) || (idx + 1);
-          const arrow = p.cat === "LIVE" ? " ↗" : "";
-          return `<li><a href="${p.ctaHref}">${n}. ${p.title} (${p.statusText})${arrow}</a></li>`;
-        }).join("");
-      }
-    }
-    renderPillars("ALL");
-
-    document.querySelectorAll("#pilarFilter .filter-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("#pilarFilter .filter-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderPillars(btn.dataset.f);
-      });
+    const rows = document.querySelectorAll('.p-idx-row');
+    const c = document.getElementById('pPrevCode'), t = document.getElementById('pPrevTitle'), d = document.getElementById('pPrevDesc'), l = document.getElementById('pPrevLink');
+    rows.forEach(r => {
+      const show = () => {
+        const it = data[Number(r.dataset.p) || 0];
+        rows.forEach(x => x.classList.toggle('is-active', x === r));
+        c.textContent = it.code; t.textContent = it.title; d.textContent = it.desc; l.href = it.href;
+      };
+      r.addEventListener('mouseenter', show);
+      r.addEventListener('focus', show);
     });
-
-    let RELEASES = [
-      {
-        pilar: "PILAR 04 • MOTHERS",
-        badge: "TERBARU • ISO A5 (60 HAL)",
-        title: "MAM-UMM-10: Doa Belajar, Burdah, Ratib Al-Athas & Al-Haddad",
-        desc: "Al-'Aqidah Al-Ijmaliyyah, potongan Shalawat Burdah, 20 urutan Ratib Al-Athas & 22 urutan Ratib Al-Haddad berkhat LPMQ siap cetak.",
-        img: "https://drive.google.com/file/d/16ogLtFXM1BBbfT0byHLRIAz5VYyNfivD/view",
-        vis: "FINAL",
-        href: "al-muttaqin-mothers.html",
-        cta: "Lihat di Portal Mothers →"
-      },
-      {
-        pilar: "PILAR 05 • FATHERS",
-        badge: "TERBARU • ISO A5 (44 HAL)",
-        title: "MAM-RM-07: Doa Sebelum Belajar, Burdah & Ratib Al-Athas",
-        desc: "Panduan Al-'Aqidah Al-Ijmaliyyah, potongan Shalawat Burdah & Ratib Al-Athas lengkap berkhat besar 21 pt siap cetak.",
-        img: "https://drive.google.com/file/d/1YyDAnpyu3Ti15fI83zhVHyl0fAiQc_o8/view",
-        vis: "FINAL",
-        href: "al-muttaqin-fathers.html",
-        cta: "Lihat di Portal Fathers →"
-      },
-      {
-        pilar: "PILAR 04 • MOTHERS × HADROH",
-        badge: "TERBARU • EDISI KOLABORASI",
-        title: "MAM-UMM-09: Buku Sholawat Al Banjari × Firqotun Najiyyah",
-        desc: "11 Qasidah inti Maulid Simtudduror, kode pembagian vokal & 6 lagu pilihan lintas acara (44 hal ISO A5).",
-        img: "https://drive.google.com/file/d/1c_BlrHlDqWTvPdRj7jSWUeJl7IXJkJom/view",
-        vis: "FINAL",
-        href: "al-muttaqin-mothers.html",
-        cta: "Lihat di Portal Mothers →"
-      },
-      {
-        pilar: "PILAR 04 • MOTHERS × AL-JAIRY",
-        badge: "TERBARU • KOLABORASI",
-        title: "MAM-UMM-05: Tahsin & Tartil Muslimat × Yayasan Al-Jairy",
-        desc: "Buku panduan kolaborasi resmi Majelis Ta'lim Al Muttaqin bersama Yayasan Pontren Modern Al-Jairy (khat LPMQ).",
-        img: "https://drive.google.com/file/d/14XBIe_v1BrFI5wiSxSsvY9GP0gDGkJIc/view",
-        vis: "FINAL",
-        href: "al-muttaqin-mothers.html",
-        cta: "Lihat di Portal Mothers →"
-      },
-      {
-        pilar: "PILAR 01 • KIDS",
-        badge: "LIVE • 4 SERIAL GAME & CMS v8.5",
-        title: "Al-Muttaqin Heartopia 3D & 21 Katalog Buku A5",
-        desc: "Portal santri cilik terpadu dengan 18 buku A5 + 3 seri eksklusif, & game 3D terbaru.",
-        img: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/hero/MAM_HERO_KELUARGA_ALMUTTAQIN_V4.webp",
-        vis: "FINAL",
-        href: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/",
-        cta: "Buka Portal Kids →"
-      }
-    ];
-
-    window.openReleasePreview = function(idx) {
-      const r = RELEASES[idx];
-      if (!r) return;
-      openVisualModal({ tag: `${r.pilar} • ${r.badge}`, judul: r.title, ket: r.desc, img: r.img, vis: r.vis, link: r.href, cta: r.cta });
-    };
-
-    function renderReleases() {
-      const el = document.getElementById("releasesGrid");
-      if (!el) return;
-      el.innerHTML = RELEASES.map((r, idx) => Object.assign({ _origIdx: idx }, r)).filter(r => isFinalVisual(r.vis, "BUKU")).map((r) => {
-        const idx = r._origIdx;
-        const fin = isFinalVisual(r.vis, "BUKU");
-        const visBadge = fin
-          ? `<span class="vis-ribbon is-final">Final Resmi</span>`
-          : `<span class="vis-ribbon is-ilus">Ilustrasi • Belum Final</span>`;
-        const thumbHtml = r.img ? `
-          <div class="release-thumb-wrap" onclick="openReleasePreview(${idx})">
-            ${visBadge}
-            <img src="${normalizeDriveImg(r.img)}" alt="${r.title}" loading="lazy" onerror="handleSmartImgError(this)" />
-            <span class="zoom-hint">Lihat ${fin ? "Visual" : "Ilustrasi"} ↗</span>
-          </div>` : "";
-        return `
-        <article class="release-card">
-          <div>
-            ${thumbHtml}
-            <div class="release-body">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-                <span class="mono-label" style="color:var(--mtm-emerald);font-size:0.66rem;">${r.pilar}</span>
-                <span class="st-badge ${fin ? "st-live" : "st-prog"}">${r.badge}</span>
-              </div>
-              <h3>${r.title}</h3>
-              <p>${r.desc}</p>
-            </div>
-          </div>
-          <div class="release-foot">
-            <a href="${r.href}" class="btn btn-outline btn-sm" style="width:100%;">${r.cta}</a>
-          </div>
-        </article>`;
-      }).join("");
-    }
-    renderReleases();
-
-    let GALERI_ITEMS = [
-      // === PILAR 01: KIDS ===
-      { pilar: "KIDS", kategori: "BUKU", judul: "Buku 01: Fiqih Ibadah Praktis", ket: "Fiqih & Ibadah • 74 Hal • SELESAI 100% Cover Final ISO A5.", img: "https://drive.google.com/file/d/1V4XARyoPPDfjojt6lKbwbfxQEMYqHa0x/view", vis: "FINAL", link: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/#katalog" },
-      { pilar: "KIDS", kategori: "BUKU", judul: "Buku 02: Tajwid Ceria", ket: "Al-Qur'an & Tajwid • 64 Hal • Cover Final & Naskah ISO A5.", img: "https://drive.google.com/file/d/1z0EE1RkDDSQXT1Jd9IgvWi4w7fq7XYJ_/view", vis: "FINAL", link: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/#katalog" },
-      { pilar: "KIDS", kategori: "GAME", judul: "Jejak Kisah Kampung Al-Muttaqin (Seri 1)", ket: "15 Misi Kebaikan bersama Al Qosam & Kak Zahra menjelajahi 6 lokasi Kampung Al-Muttaqin.", img: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/locations/MAM_WORLD_GERBANG_KAMPUNG_V4.webp", vis: "FINAL", link: "https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" },
-      { pilar: "KIDS", kategori: "POSTER", judul: "Poster Lirik: Generasi Cinta Al-Qur'an (Jingle Kids)", ket: "Jingle Resmi Al Muttaqin Kids • 115 BPM • Indonesian Children's Pop.", img: "https://drive.google.com/file/d/1WVQ3Ajia29KZow3ehJh0CNuCCV7v1g5c/view", vis: "FINAL", link: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" },
-      { pilar: "KIDS", kategori: "PRODUK", judul: "Tas Ransel Santri 3D", ket: "Cordura Waterproof 38×28×14 cm, muat Buku A5, cetak 3D Al Qosam berlatar Musholla Al-Muttaqin.", img: "https://drive.google.com/file/d/12kWuZbHtL6eKvw6L8u7-KgCw4e_J2eBQ/view", vis: "ILUSTRASI", link: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/#merchandise" },
-      { pilar: "KIDS", kategori: "PRODUK", judul: "Tote Bag Kanvas Mengaji", ket: "Kanvas Krem tali Hijau cetak penuh Keluarga Al-Muttaqin.", img: "https://drive.google.com/file/d/1sYFslZz3ftu2U5i2ejlCktJusb8Xykxj/view", vis: "ILUSTRASI", link: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/#merchandise" },
-      { pilar: "KIDS", kategori: "PRODUK", judul: "Starter Kit Merchandise Santri 3D", ket: "Konsep paket tas ransel, tumbler, sajadah anak & perlengkapan ngaji santri cilik.", img: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/merch/MAM_MERCH_STARTERKIT_3D_V4.webp", vis: "ILUSTRASI", link: "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/#merchandise" },
-
-      // === PILAR 02: BROTHERS ===
-      { pilar: "BROTHERS", kategori: "IDENTITAS VISUAL", judul: "Visual Identity & Logo Lockup Board Brothers", ket: "Primary Horizontal Lockup, Secondary Shield Crest & Palet 60-30-10 Al Muttaqin Brothers.", img: "https://drive.google.com/file/d/1asZgWDC7na7ERGAD67iFqrOcB3MbvzZl/view", vis: "FINAL", link: "al-muttaqin-brothers.html#galeri" },
-      { pilar: "BROTHERS", kategori: "BLUEPRINT ISO A5", judul: "Blueprint Arsitektur Desain Brothers", ket: "Grid Sampul Modul MAM-BRO ISO A5, Template Halaman Isi, Pola Feed IG 3×3 & Palet Warna.", img: "https://drive.google.com/file/d/1xeuIjlxKmX6UvOxe-yT6s6v_GlMykRMt/view", vis: "FINAL", link: "al-muttaqin-brothers.html#galeri" },
-      { pilar: "BROTHERS", kategori: "POSTER", judul: "Template Poster Kajian Resmi Brothers", ket: "Grid 3-Zona, Header Krem Logo Monokrom, Bingkai Geometris Kufi Slate-Emerald-Gold.", img: "https://drive.google.com/file/d/1g9f5XBfah_nhdYHtYl1IHVSb449gmqv3/view", vis: "FINAL", link: "al-muttaqin-brothers.html#galeri" },
-      { pilar: "BROTHERS", kategori: "PRODUK", judul: "Simulasi Katalog Merchandise & Buku A5 Brothers", ket: "Rompi lapangan, kaus polo, miki hat, tumbler matte black, tote bag emerald & buku MAM-BRO.", img: "https://drive.google.com/file/d/1u3yyGAkxN8IAn_8WfGB2odXLj4GiFlxR/view", vis: "FINAL", link: "al-muttaqin-brothers.html#merch" },
-      { pilar: "BROTHERS", kategori: "PRESTASI", judul: "Juara I Festival Bedug Kecamatan Cengkareng 2024", ket: "Momen penganugerahan Juara I Festival Bedug Tingkat Kecamatan Cengkareng 2024 (Rp2.500.000).", img: "https://drive.google.com/file/d/1G_WOCuhef7NTgM9sbH1nKhWZP-sLkEt0/view", vis: "FINAL", link: "al-muttaqin-brothers.html#galeri" },
-      { pilar: "BROTHERS", kategori: "DOKUMENTASI", judul: "Tim Pemuda Musholla Al-Muttaqin — Festival Bedug 2024", ket: "Kebersamaan tim bedug pemuda Musholla Al-Muttaqin saat meraih juara pertama tingkat kecamatan.", img: "https://drive.google.com/file/d/1GYddmnJBNQhZ4CxedH1huNUZni85PIx9/view", vis: "FINAL", link: "al-muttaqin-brothers.html#galeri" },
-
-      // === PILAR 03: SISTERS ===
-      { pilar: "SISTERS", kategori: "IDENTITAS VISUAL", judul: "Visual Identity & Logo Lockup Board Sisters", ket: "Primary Lockup, Stacked Arch Lockup & Palet Alabaster–Sage–Dusty Rose–Gold (Zero Face).", img: "https://drive.google.com/file/d/133oo408FupmMq5WNcRRM9ols9Av05NMf/view", vis: "FINAL", link: "al-muttaqin-sisters.html#galeri" },
-      { pilar: "SISTERS", kategori: "BLUEPRINT ISO A5", judul: "Blueprint Arsitektur Visual Sisters", ket: "Grid Sampul Buku MAM-SIS ISO A5, Template Halaman Isi, Grid Feed IG 3×3 & Protokol Privasi Iffah.", img: "https://drive.google.com/file/d/1yJHR0O30-S416wwIgtR9aF1MQf5P8XgL/view", vis: "FINAL", link: "al-muttaqin-sisters.html#galeri" },
-      { pilar: "SISTERS", kategori: "PRODUK", judul: "Simulasi Katalog Merchandise & Buku A5 Sisters", ket: "Buku MAM-SIS-01, tote bag linen, tumbler archway, pin bros magnetik, jurnal & stiker faceless.", img: "https://drive.google.com/file/d/1kDEi_fPUt05htVzPYJHT8b_cbW0VRzCm/view", vis: "FINAL", link: "al-muttaqin-sisters.html#merch" },
-
-      // === PILAR 04: MOTHERS ===
-      { pilar: "MOTHERS", kategori: "POSTER", judul: "Poster Perilisan Resmi Web Al Muttaqin Mothers", ket: "Tampilan asli Portal Ummahat Al-Muttaqin (Laptop & HP) + QR Code terverifikasi.", img: "https://drive.google.com/file/d/1LfKIJ7-LhGWdH-u69y5BGOUk1vFupoRj/view", vis: "FINAL", link: "al-muttaqin-mothers.html" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-10: Burdah, Ratib Al-Athas & Al-Haddad", ket: "Buku amaliyah terbaru Muslimat Al-Muttaqin (60 hal ISO A5, khat LPMQ Kemenag RI).", img: "https://drive.google.com/file/d/16ogLtFXM1BBbfT0byHLRIAz5VYyNfivD/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-09: Sholawat Al Banjari × Firqotun Najiyyah", ket: "11 Qasidah inti Maulid Simtudduror, kode pembagian vokal & 6 lagu pilihan lintas acara.", img: "https://drive.google.com/file/d/1c_BlrHlDqWTvPdRj7jSWUeJl7IXJkJom/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-05: Tahsin Muslimat × Yayasan Al-Jairy", ket: "Edisi kolaborasi resmi bersama Yayasan Pontren Modern Al-Jairy (56 hal ISO A5).", img: "https://drive.google.com/file/d/14XBIe_v1BrFI5wiSxSsvY9GP0gDGkJIc/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-08: Maulid Nabi Simtudduror Muslimat", ket: "Rawi lengkap, Mahalul Qiyam, doa maulid & qasidah pilihan kaum ibu (48 hal ISO A5).", img: "https://drive.google.com/file/d/1vE3lzZXaehITCuR9bGy6v2iAA3EerJlh/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-07: Tadarus Ba'da Sholat & Wirid Harian", ket: "Wirid 5 waktu, QS. Al-Mulk, Al-Waqi'ah, Ar-Rahman & 22 surat pendek (92 hal ISO A5).", img: "https://drive.google.com/file/d/1lO_Sdcio09yg0ak-5c5jXujcO-dlQRVc/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-06: Kirim Doa, Yasin 83 Ayat & Tahlil", ket: "Hadhoroh lengkap, Surat Yasin 83 ayat, tahlil, doa arwah & lembar Shohibul Hajat (64 hal).", img: "https://drive.google.com/file/d/11zdbUECnlT6J_38OE345odIK7p8ZKifG/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BUKU", judul: "MAM-UMM-05: Tahsin & Tartil Al-Qur'an Muslimat", ket: "Buku induk perbaikan makhraj, koreksi lahn & tashih Al-Fatihah (56 hal ISO A5).", img: "https://drive.google.com/file/d/11dreaEhxMXLux-Bs95SvsUHqwxcaivxR/view", vis: "FINAL", link: "al-muttaqin-mothers.html#katalog" },
-      { pilar: "MOTHERS", kategori: "BLUEPRINT A5", judul: "Blueprint Arsitektur Desain Ummahat V1.0", ket: "Standar palet 45-25-12-12-6, sudut lengkung halus, Botanical Mihrab & Zero Face Muslimah.", img: "https://drive.google.com/file/d/1ErUA6KrtDbbNHklDA9bi3_RLYBkWRG4e/view", vis: "FINAL", link: "al-muttaqin-mothers.html#galeri" },
-
-      { pilar: "MOTHERS", kategori: "PRODUK", judul: "Tote Bag Linen-Kanvas Ummahat", ket: "Kanvas tebal krem gading & sage olive bordir mihrab botanical, muat mushaf & 3 buku ISO A5.", img: "assets/merch/ummahat-01-totebag.jpg", vis: "ILUSTRASI", link: "al-muttaqin-mothers.html#merch" },
-      { pilar: "MOTHERS", kategori: "PRODUK", judul: "Mukena & Kerudung Seragam Muslimat", ket: "Bahan adem jatuh Warm Ivory & Sage Olive, rapi, syar'i & bebas bordir punggung.", img: "assets/merch/ummahat-02-mukena.jpg", vis: "ILUSTRASI", link: "al-muttaqin-mothers.html#merch" },
-      { pilar: "MOTHERS", kategori: "PRODUK", judul: "Pin Bross Hijab Magnetik Emas-Mauve", ket: "Diameter 20 mm magnet kuat anti-merusak kerudung, paduan Waqar Gold & Soft Mauve Rose.", img: "assets/merch/ummahat-03-bross.jpg", vis: "ILUSTRASI", link: "al-muttaqin-mothers.html#merch" },
-      { pilar: "MOTHERS", kategori: "PRODUK", judul: "Jurnal Wirid & Catatan Kajian A5 Ummahat", ket: "Hardbound kain sage olive & mauve berlis emas, kertas krem Bookpaper 80 gsm.", img: "assets/merch/ummahat-04-jurnal.jpg", vis: "ILUSTRASI", link: "al-muttaqin-mothers.html#merch" },
-      { pilar: "MOTHERS", kategori: "PRODUK", judul: "Tumbler & Mug Teh Hangat Muslimat", ket: "Matte Soft Mauve Rose & mug keramik krem bergaris sage-emas untuk halaqah tahsin.", img: "assets/merch/ummahat-05-tumbler.jpg", vis: "ILUSTRASI", link: "al-muttaqin-mothers.html#merch" },
-      { pilar: "MOTHERS", kategori: "PRODUK", judul: "Lanyard Soft Mauve & Kartu Muslimat", ket: "Lanyard satin Soft Mauve Rose + kartu anggota resmi Ummahat Al-Muttaqin ber-QR.", img: "assets/merch/ummahat-06-lanyard.jpg", vis: "ILUSTRASI", link: "al-muttaqin-mothers.html#merch" },
-
-      // === PILAR 05: FATHERS ===
-      { pilar: "FATHERS", kategori: "POSTER", judul: "Poster Perilisan Resmi Web Al Muttaqin Fathers", ket: "Poster rilis Portal Rijalul Muttaqin (5 Program, Jadwal Imam, 13 Buku & Tracker 100 Poin).", img: "https://drive.google.com/file/d/1kqd0-zCTxQB2zC5YOCFKn-ELFkC0wb7h/view", vis: "FINAL", link: "al-muttaqin-fathers.html" },
-      { pilar: "FATHERS", kategori: "BUKU", judul: "MAM-RM-07: Doa Belajar, Burdah & Ratib Al-Athas", ket: "Poster perilisan resmi buku wirid kaum bapak (44 hal ISO A5, khat 21 pt).", img: "https://drive.google.com/file/d/1YyDAnpyu3Ti15fI83zhVHyl0fAiQc_o8/view", vis: "FINAL", link: "al-muttaqin-fathers.html#katalog" },
-      { pilar: "FATHERS", kategori: "BUKU", judul: "MAM-RM-03: Kirim Doa, Yasin 83 Ayat & Tahlil", ket: "Panduan amalan malam Jumat: Hadhoroh, Surat Yasin 83 ayat, tahlil & doa arwah (60 hal).", img: "https://drive.google.com/file/d/1M05aq26QDMVACrTK9sCsjJ_hvAGhKcPV/view", vis: "FINAL", link: "al-muttaqin-fathers.html#katalog" },
-      { pilar: "FATHERS", kategori: "BUKU", judul: "MAM-RM-04: Modul Tahsin Qur'an Dasar & Lanjutan", ket: "28 Huruf Hijaiyah, Makhraj, Sifatul Huruf & 5 Rukun Qauli Sholat (48 hal ISO A5).", img: "https://drive.google.com/file/d/1Gv_KX4C9kBXS8T6TXd3zQm4TzsrJVyaU/view", vis: "FINAL", link: "al-muttaqin-fathers.html#katalog" },
-      { pilar: "FATHERS", kategori: "BUKU", judul: "MAM-RM-02: Cover Resmi Wirid Tadarus Ba'da Sholat", ket: "Sampul bentang buku saku Wirid Tadarus Maghrib & Subuh (97 hal ISO A5).", img: "https://drive.google.com/file/d/13MRwAHjwqBjsDda7mwCzhQLCtyKIfM5B/view", vis: "FINAL", link: "al-muttaqin-fathers.html#katalog" },
-      { pilar: "FATHERS", kategori: "JADWAL IMAM", judul: "Poster Jadwal Imam Sholat Musholla Al-Muttaqin", ket: "Jadwal Imam Sholat Subuh, Maghrib & Isya (Senin–Ahad) RT 05/RW 02 Rawa Buaya.", img: "https://drive.google.com/file/d/10UeGQGjUy1g537vRxfSrOEfh-92QpNNd/view", vis: "FINAL", link: "al-muttaqin-fathers.html#jadwal-imam" },
-      { pilar: "FATHERS", kategori: "KALIGRAFI", judul: "Teks Arab Al-'Aqidah Al-Ijmaliyyah", ket: "Naskah rujukan Doa Sebelum Belajar susunan Imam Abdullah Al-Haddad RA.", img: "https://drive.google.com/file/d/1lwB-W-Mo-xtcRSN1cgra-DhtUYYq79kP/view", vis: "FINAL", link: "al-muttaqin-fathers.html#galeri" },
-      { pilar: "FATHERS", kategori: "POSTER", judul: "Template Poster Kajian Al Muttaqin Fathers", ket: "Acuan standar poster pengajian rutin Rijalul Muttaqin — Krem Kitab & Deep Emerald.", img: "https://drive.google.com/file/d/1HA30QF_VPlsNSNtuV30JvdxV3nBYF1fN/view", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#galeri" },
-      { pilar: "FATHERS", kategori: "BLUEPRINT A5", judul: "Blueprint Arsitektur Desain Fathers V1.0", ket: "Standar margin 20-15-15-18 mm, sudut tegas 90° / chamfer 45°, Double-Line Frame & khat LPMQ.", img: "https://drive.google.com/file/d/18Yy8lW3Sfpdr97wZvPOiA6bUygfWRKSV/view", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#galeri" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Baju Koko / Kurta Qawwam Series", ket: "Katun toyobo/linen hijau zamrud & krem gading, bordir monogram dada kiri, punggung polos.", img: "assets/merch/qawwam-01-koko.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Peci Beludru + Pin Monogram 20 mm", ket: "Peci hitam Kohl Charcoal dengan pin kuningan emas Rub el Hizb diameter 20 mm.", img: "assets/merch/qawwam-02-peci.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Messenger Bag Kitab ISO A5 Qawwam", ket: "Tas selempang kanvas tebal water-repellent muat 3–4 kitab ISO A5 + mushaf saku.", img: "assets/merch/qawwam-03-messenger.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Jurnal Kajian Linen / Kulit A5 Fathers", ket: "Sampul hardbound linen zamrud & arang emboss emas + kertas krem Bookpaper 80 gsm.", img: "assets/merch/qawwam-04-jurnal.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Tumbler Stainless Vacuum 500 ml Fathers", ket: "Matte Deep Emerald & Kohl Charcoal tahan panas-dingin 12 jam untuk kajian malam.", img: "assets/merch/qawwam-05-tumbler.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Mug Keramik Kajian Malam Fathers", ket: "Keramik krem gading bergaris ganda zamrud-emas untuk kopi/teh ukhuwah ba'da Isya.", img: "assets/merch/qawwam-06-mug.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" },
-      { pilar: "FATHERS", kategori: "PRODUK", judul: "Lanyard & Kartu Anggota Jamaah Fathers", ket: "Lanyard woven hijau zamrud + kartu jamaah resmi Rijalul Muttaqin & QR profil majelis.", img: "assets/merch/qawwam-07-lanyard.jpg", vis: "ILUSTRASI", link: "al-muttaqin-fathers.html#merch" }
-    ];
-
-    window.openGaleriPreview = function(idx) {
-      const g = GALERI_ITEMS[idx];
-      if (!g) return;
-      openVisualModal({ tag: `${g.pilar} • ${g.kategori}`, judul: g.judul, ket: g.ket, img: g.img, vis: g.vis, kategori: g.kategori, link: g.link, cta: "Buka Portal Pilar →" });
-    };
-
-    let curGalFilter = "ALL";
-    let showAllGaleri = false;
-
-    function updateGaleriFilterCounts() {
-      const finalItems = GALERI_ITEMS.filter(g => isFinalVisual(g.vis, g.kategori));
-      const counts = { ALL: finalItems.length, KIDS: 0, BROTHERS: 0, SISTERS: 0, MOTHERS: 0, FATHERS: 0 };
-      finalItems.forEach(g => {
-        const p = String(g.pilar || "").toUpperCase();
-        if (counts[p] !== undefined) counts[p]++;
-      });
-      const labels = { ALL: "Semua", KIDS: "Kids", BROTHERS: "Brothers", SISTERS: "Sisters", MOTHERS: "Mothers", FATHERS: "Fathers" };
-      document.querySelectorAll("#galeriFilter .filter-btn").forEach(btn => {
-        const k = btn.dataset.g;
-        if (labels[k]) btn.textContent = `${labels[k]} (${counts[k] || 0})`;
-      });
-    }
-
-    function renderGaleri(filter) {
-      if (filter && filter !== curGalFilter) showAllGaleri = false;
-      curGalFilter = filter || curGalFilter;
-      updateGaleriFilterCounts();
-      const el = document.getElementById("galeriGrid");
-      const moreWrap = document.getElementById("galeriMoreWrap");
-      if (!el) return;
-      const indexed = GALERI_ITEMS.map((g, i) => Object.assign({ _idx: i }, g)).filter(g => isFinalVisual(g.vis, g.kategori));
-      const fullList = curGalFilter === "ALL" ? indexed : indexed.filter(g => String(g.pilar || "").toUpperCase() === curGalFilter);
-      if (!fullList.length) {
-        el.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:24px;background:var(--mtm-ivory);border:1px dashed var(--mtm-border);border-radius:12px;color:var(--mtm-muted);font-size:0.86rem;">Karya cetak resmi untuk pilar ini sedang disiapkan dan akan segera hadir di sini.</div>`;
-        if (moreWrap) moreWrap.innerHTML = "";
-        return;
-      }
-      const limit = (curGalFilter === "ALL" && !showAllGaleri) ? 16 : fullList.length;
-      const list = fullList.slice(0, limit);
-      el.innerHTML = list.map(g => {
-        const fin = isFinalVisual(g.vis, g.kategori);
-        const visBadge = fin
-          ? `<span class="vis-ribbon is-final">Final Resmi</span>`
-          : `<span class="vis-ribbon is-ilus">Ilustrasi • Belum Final</span>`;
-        return `
-        <article class="galeri-card">
-          <div class="galeri-thumb-wrap" onclick="openGaleriPreview(${g._idx})">
-            <span class="galeri-tag">${g.pilar} • ${g.kategori}</span>
-            ${visBadge}
-            <img src="${normalizeDriveImg(g.img)}" alt="${g.judul}" loading="lazy" onerror="handleSmartImgError(this)" />
-            <span class="zoom-hint">Perbesar ↗</span>
-          </div>
-          <div class="galeri-body">
-            <h4>${g.judul}</h4>
-            <p>${g.ket}</p>
-          </div>
-        </article>`;
-      }).join("");
-      if (moreWrap) {
-        if (curGalFilter === "ALL" && fullList.length > 16) {
-          moreWrap.innerHTML = showAllGaleri
-            ? `<button type="button" class="btn btn-outline btn-sm" onclick="window._toggleGaleriAll(false)">Ringkas Galeri ↑</button>`
-            : `<button type="button" class="btn btn-emerald btn-sm" onclick="window._toggleGaleriAll(true)">Tampilkan Semua (${fullList.length} Item Lintas 5 Pilar) ↓</button>`;
-        } else {
-          moreWrap.innerHTML = "";
-        }
-      }
-    }
-    window._toggleGaleriAll = function(val) { showAllGaleri = !!val; renderGaleri(curGalFilter); };
-    renderGaleri("ALL");
-
-    document.querySelectorAll("#galeriFilter .filter-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("#galeriFilter .filter-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderGaleri(btn.dataset.g);
-      });
+    const zi = document.getElementById('zakatAmt'), zr = document.getElementById('zakatRes');
+    if (zi && zr) zi.addEventListener('input', () => {
+      const v = Math.max(0, Number(zi.value) || 0);
+      zr.textContent = 'Rp ' + Math.round(v * 0.025).toLocaleString('id-ID');
     });
-
-    let ASATIDZ = [
-      ["1. Ahmad Izzuddin Al Qosam, S.H.", "Ketua Majelis, Kepala Bidang Pendidikan, Koordinator Kurikulum."],
-      ["2. Nadia Khaula Azzahra, S.M.", "Manajemen Pembelajaran & Supervisi Kelas Jenjang Ula."],
-      ["3. Nurul Qisthina, Amd.Ak.", "Evaluasi Pembiasaan, Skor 100 Poin & Administrasi Rapor."],
-      ["4. Ahmad Ishommuddin Al Qosam, S.T.", "Teknologi Media, Desain Grafis & Pracetak Buku A5."],
-      ["5. Dimas Purnomo Aji, S.Pd.", "Metodologi Pedagogi Anak Usia Dini & Gate 3 Uji Keterbacaan."],
-      ["6. Yoga Indrawan, S.M.", "Bendahara, Tata Kelola Operasional, Mutaba'ah & Transparansi Kas."],
-      ["7. Muhammad Rizki Aditia, Lc.", "Dewan Syariah ZISWAF, Pentashih Teks Arab, Hadits & Fiqih Syafi'i."],
-      ["8. Agus Julianto, S.Pd.", "Pengembangan LKS, Saksi Tromol & Aktivitas Digital Anak."],
-      ["9. Syadiah Azzahra, S.Kom.", "Sistem Informasi, Digitalisasi Web, QR Code."]
-    ];
-
-    function renderAsatidz() {
-      const el = document.getElementById("asatidzGrid");
-      if (!el) return;
-      el.innerHTML = ASATIDZ.map(([n, r]) => `
-        <div class="asatidz-item">
-          <strong>${n}</strong>
-          <span>${r}</span>
-        </div>
-      `).join("");
-    }
-    renderAsatidz();
-
-    document.getElementById("btnKirimWA").addEventListener("click", () => {
-      const nama = document.getElementById("waNama").value.trim() || "(Belum diisi)";
-      const pilar = document.getElementById("waPilar").value;
-      const msg = encodeURIComponent(
-        `Assalamu'alaikum Pengurus Majelis Ta'lim Al Muttaqin (Al Muttaqin Family Ecosystem).\nNama: ${nama}\nKeperluan: ${pilar}\nMohon informasi dan arahannya. Jazakumullahu khairan.`
-      );
-      window.open(`https://wa.me/${WA_PHONE}?text=${msg}`, "_blank");
-    });
-
-    // =========================================================================
-    // ENGINE AUTO-SYNC CMS V2.3 (GOOGLE SHEETS + MASTER PETA DRIVE)
-    // =========================================================================
-    const ECO_CFG = Object.assign({
-      CMS_WEBAPP_URL: "",
-      CMS_CACHE_MINUTES: 15
-    }, window.AL_MUTTAQIN_ECOSYSTEM_CONFIG || {});
-
-    function setTxt(id, val) {
-      if (!val) return;
-      const el = document.getElementById(id);
-      if (el) el.textContent = val;
-    }
-
-    async function syncEcosystemCMS(forceRefresh = false) {
-      const url = (ECO_CFG.CMS_WEBAPP_URL || "").trim();
-      const badge = document.getElementById("cmsSyncBadge");
-      if (!url) return;
-
-      const cacheKey = "amk_eco_v25_cms_cache";
-      const bypass = forceRefresh || /[?&]refresh=1/i.test(window.location.search || "");
-      if (forceRefresh && badge) badge.textContent = "Menyegarkan data 5 Pilar...";
-
-      try {
-        let data = null;
-        if (!bypass) {
-          const cached = localStorage.getItem(cacheKey);
-          if (cached) {
-            const parsed = JSON.parse(cached.replace(/ahmadizzuddinalqosam/g, "ahmadizzuddinalqosam"));
-            if (Date.now() - parsed.ts < ECO_CFG.CMS_CACHE_MINUTES * 60 * 1000) data = parsed.data;
-          }
-        }
-        if (!data) {
-          const fetchUrl = bypass ? url + (url.includes("?") ? "&" : "?") + "_t=" + Date.now() : url;
-          const resp = await fetch(fetchUrl);
-          if (!resp.ok) throw new Error("HTTP " + resp.status);
-          data = JSON.parse((await resp.text()).replace(/ahmadizzuddinalqosam/g, "ahmadizzuddinalqosam"));
-          if (data && data.ok) {
-            try { localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), data })); } catch (_) {}
-          }
-        }
-        if (!data || !data.ok) return;
-
-        // 1. Hydrate PROFIL_INDUK
-        if (Array.isArray(data.profil) && data.profil.length > 0) {
-          const cfg = {};
-          data.profil.forEach(r => { if (r.KODE) cfg[String(r.KODE).trim().toUpperCase()] = String(r.ISI || "").trim(); });
-          const annEl = document.getElementById("topAnnouncementBar");
-          if (annEl) {
-            if (cfg.PENGUMUMAN_ATAS) { annEl.textContent = cfg.PENGUMUMAN_ATAS; annEl.classList.add("show"); }
-            else { annEl.classList.remove("show"); }
-          }
-          setTxt("brandParent", cfg.BRAND_INDUK);
-          setTxt("brandSub", cfg.BRAND_SUB);
-          setTxt("heroKicker", cfg.HERO_KICKER);
-          setTxt("heroTitle1", cfg.HERO_JUDUL_1);
-          setTxt("heroTitle2", cfg.HERO_JUDUL_2);
-          setTxt("heroDesc", cfg.HERO_DESKRIPSI);
-          setTxt("pembinaNama", cfg.PEMBINA_NAMA);
-          if (cfg.WA_PHONE) WA_PHONE = cfg.WA_PHONE.replace(/[^0-9]/g, "") || WA_PHONE;
-        }
-
-        // 2. Hydrate PILAR_5
-        if (Array.isArray(data.pilar) && data.pilar.length > 0) {
-          PILAR_ITEMS = data.pilar.map(p => {
-            const st = String(p.STATUS_KODE || "SOON").toUpperCase();
-            return {
-              num: p.NO || "00",
-              cat: st,
-              statusText: p.STATUS_LABEL || "LIVE",
-              statusCls: st === "LIVE" ? "st-live" : (st === "PROGRESS" ? "st-prog" : "st-soon"),
-              barColor: p.WARNA_UTAMA || "#125A3E",
-              dotColor: p.WARNA_AKSEN || "#D4A037",
-              title: p.NAMA_PILAR || "",
-              sub: p.SUBJUDUL || "",
-              tagline: p.TAGLINE || "",
-              desc: p.DESKRIPSI || "",
-              ctaText: p.CTA_LABEL || "Lihat Pilar",
-              ctaHref: p.CTA_URL || "#sekretariat",
-              ctaCls: p.CTA_GAYA || "btn-emerald"
-            };
-          });
-          renderPillars("ALL");
-        }
-
-        // 3. Hydrate RILISAN_TERBARU (termasuk GAMBAR_URL & STATUS_VISUAL)
-        if (Array.isArray(data.rilisan) && data.rilisan.length > 0) {
-          RELEASES = data.rilisan.map(r => ({
-            pilar: r.PILAR_LABEL || "",
-            badge: r.BADGE || "TERBARU",
-            title: r.JUDUL || "",
-            desc: r.DESKRIPSI || "",
-            img: r.GAMBAR_URL || "",
-            vis: (r.STATUS_VISUAL || "FINAL").toUpperCase(),
-            href: r.LINK_URL || "#sekretariat",
-            cta: r.CTA_LABEL || "Lihat Detail →"
-          }));
-          renderReleases();
-        }
-
-        // 4. Hydrate GALERI_VISUAL (termasuk STATUS_VISUAL FINAL vs ILUSTRASI)
-        if (Array.isArray(data.galeri) && data.galeri.length > 0) {
-          GALERI_ITEMS = data.galeri.map(g => ({
-            pilar: String(g.PILAR || "INDUK").toUpperCase(),
-            kategori: String(g.KATEGORI || "VISUAL").toUpperCase(),
-            judul: g.JUDUL || "",
-            ket: g.KETERANGAN || "",
-            img: g.GAMBAR_URL || "",
-            vis: (g.STATUS_VISUAL || (String(g.KATEGORI || "").toUpperCase() === "PRODUK" ? "ILUSTRASI" : "FINAL")).toUpperCase(),
-            link: g.LINK_TUJUAN || "#"
-          }));
-          renderGaleri(curGalFilter);
-        }
-
-        // 5. Hydrate SONIC_AUDIO
-        if (Array.isArray(data.sonic) && data.sonic.length > 0) {
-          const sl = document.getElementById("sonicList");
-          if (sl) {
-            sl.innerHTML = data.sonic.map(s => `<li><strong>${s.JUDUL || ""}:</strong> ${s.KETERANGAN || ""}${s.LINK_AUDIO ? ` <a href="${s.LINK_AUDIO}" target="_blank" rel="noopener" style="color:var(--mtm-emerald);font-weight:700;">[Dengar ↗]</a>` : ""}</li>`).join("");
-          }
-        }
-
-        // 6. Hydrate DEWAN_ASATIDZ
-        if (Array.isArray(data.asatidz) && data.asatidz.length > 0) {
-          ASATIDZ = data.asatidz.map((a, i) => [a.NAMA_GELAR || `${i+1}. Asatidz`, a.PERAN || ""]);
-          renderAsatidz();
-        }
-
-        if (badge) {
-          const hasPeta = data.syncMeta && data.syncMeta.masterPetaConnected;
-          badge.textContent = hasPeta
-            ? "Auto-Sync 5 Pilar + Master Peta Drive Aktif Resmi"
-            : "Auto-Sync Google Sheets CMS 5 Pilar Aktif Resmi";
-        }
-      } catch (err) {
-        console.info("CMS Ecosystem fallback ke data bawaan v2.8:", err.message);
-      }
-    }
-
-    const btnForce = document.getElementById("btnForceCmsRefresh");
-    if (btnForce) btnForce.addEventListener("click", () => syncEcosystemCMS(true));
-    syncEcosystemCMS(false);
-  </script>
-
-<script id="almuttaqin-levelup-script">
-(function() {
-  function fmtRp(n) {
-    return 'Rp' + Math.round(n).toLocaleString('id-ID');
-  }
-  window.switchZakatTab = function(tab) {
-    var pf = document.getElementById('panel-fitrah');
-    var pm = document.getElementById('panel-mal');
-    var tf = document.getElementById('tab-fitrah');
-    var tm = document.getElementById('tab-mal');
-    if (!pf || !pm) return;
-    if (tab === 'fitrah') {
-      pf.style.display = 'block'; pm.style.display = 'none';
-      tf.classList.add('active'); tm.classList.remove('active');
-    } else {
-      pf.style.display = 'none'; pm.style.display = 'block';
-      tm.classList.add('active'); tf.classList.remove('active');
-    }
-  };
-  window.calcZakatFitrah = function() {
-    var jiwa = Math.max(1, parseInt(document.getElementById('zf-jiwa').value || '1', 10));
-    var harga = Math.max(0, parseFloat(document.getElementById('zf-harga').value || '15000'));
-    var kg = jiwa * 2.5;
-    var rp = kg * harga;
-    var kgStr = kg.toLocaleString('id-ID', {minimumFractionDigits: 1, maximumFractionDigits: 1});
-    document.getElementById('zf-out-beras').textContent = kgStr + ' kg Beras (≈ ' + fmtRp(rp) + ')';
-    var msg = encodeURIComponent("Assalamu'alaikum Pengurus ZISWAF Al Muttaqin, saya ingin konsultasi Zakat Fitrah untuk " + jiwa + " jiwa (" + kgStr + " kg beras / sekitar " + fmtRp(rp) + ").");
-    document.getElementById('zf-wa-link').href = "https://wa.me/6285171108518?text=" + msg;
-  };
-  window.calcZakatMal = function() {
-    var harta = Math.max(0, parseFloat(document.getElementById('zm-harta').value || '0'));
-    var emas = Math.max(1, parseFloat(document.getElementById('zm-emas').value || '1500000'));
-    var nisab = 85 * emas;
-    var outEl = document.getElementById('zm-out-val');
-    var noteEl = document.getElementById('zm-out-note');
-    var waEl = document.getElementById('zm-wa-link');
-    if (harta >= nisab) {
-      var zakat = harta * 0.025;
-      outEl.textContent = fmtRp(zakat);
-      outEl.style.color = '#125A3E';
-      noteEl.textContent = 'Nisab 85g emas = ' + fmtRp(nisab) + '. Harta Anda telah mencapai nisab; wajib zakat 2,5% apabila sudah genap 1 tahun Hijriah (haul).';
-      waEl.href = "https://wa.me/6285171108518?text=" + encodeURIComponent("Assalamu'alaikum Pengurus ZISWAF Al Muttaqin, saya menghitung Zakat Mal sebesar " + fmtRp(zakat) + " dan ingin konsultasi penyalurannya.");
-    } else {
-      outEl.textContent = 'Belum Wajib Zakat Mal';
-      outEl.style.color = '#8C6414';
-      noteEl.textContent = 'Nisab 85g emas saat ini = ' + fmtRp(nisab) + '. Harta Anda belum mencapai nisab, namun tetap sangat dianjurkan bersedekah atau berinfaq seikhlasnya.';
-      waEl.href = "https://wa.me/6285171108518?text=" + encodeURIComponent("Assalamu'alaikum Pengurus ZISWAF Al Muttaqin, saya ingin bertanya tentang program Infaq/Sedekah Musholla Al-Muttaqin.");
-    }
-  };
-
-  function highlightNextPrayer(timings) {
-    var order = [
-      {k:'Fajr', n:'Subuh'}, {k:'Dhuhr', n:'Dzuhur'},
-      {k:'Asr', n:'Ashar'}, {k:'Maghrib', n:'Maghrib'}, {k:'Isha', n:'Isya'}
-    ];
-    var now = new Date();
-    var curMin = now.getHours() * 60 + now.getMinutes();
-    var next = null;
-    for (var i = 0; i < order.length; i++) {
-      var raw = (timings[order[i].k] || '').slice(0, 5);
-      var parts = raw.split(':');
-      if (parts.length === 2) {
-        var m = parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
-        if (m > curMin) { next = {k: order[i].k, n: order[i].n, t: raw}; break; }
-      }
-    }
-    if (!next) next = {k: 'Fajr', n: 'Subuh (Besok)', t: (timings.Fajr || '04:18').slice(0, 5)};
-    document.querySelectorAll('.sholat-item').forEach(function(el) {
-      el.classList.toggle('next-prayer', el.getAttribute('data-prayer') === next.k);
-    });
-    var info = document.getElementById('sholat-next-info');
-    if (info) info.textContent = 'Waktu berikutnya: ' + next.n + ' (' + next.t + ' WIB)';
-  }
-
-  function loadPrayerTimes() {
-    var fallback = {Imsak:'04:08', Fajr:'04:18', Dhuhr:'11:51', Asr:'15:15', Maghrib:'18:01', Isha:'19:16'};
-    var todayStr = new Date().toLocaleDateString('id-ID', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
-    var dateEl = document.getElementById('sholat-date-label');
-    if (dateEl) dateEl.textContent = todayStr + ' • Jakarta Barat (Kemenag RI)';
-    var api = 'https://api.aladhan.com/v1/timingsByCity?city=Jakarta&country=Indonesia&method=20';
-    fetch(api).then(function(r){ return r.json(); }).then(function(j) {
-      if (j && j.data && j.data.timings) {
-        var t = j.data.timings;
-        ['Imsak','Fajr','Dhuhr','Asr','Maghrib','Isha'].forEach(function(k) {
-          var el = document.getElementById('t-' + k);
-          if (el && t[k]) el.textContent = t[k].slice(0, 5);
-        });
-        if (j.data.date && j.data.date.hijri) {
-          var h = j.data.date.hijri;
-          var hp = document.getElementById('sholat-hijri-pill');
-          if (hp) hp.textContent = h.day + ' ' + h.month.en + ' ' + h.year + ' H';
-        }
-        highlightNextPrayer(t);
-      } else {
-        highlightNextPrayer(fallback);
-      }
-    }).catch(function() {
-      highlightNextPrayer(fallback);
-    });
-  }
-
-  calcZakatFitrah();
-  calcZakatMal();
-  loadPrayerTimes();
-})();
+  })();
 </script>
-
-
-  <nav id="pillarBar" aria-label="Pindah Pilar Al-Muttaqin"><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" class="p-tab is-now">Induk</a><a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="p-tab">Kids</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-brothers.html" class="p-tab">Brothers</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-sisters.html" class="p-tab">Sisters</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-mothers.html" class="p-tab">Mothers</a><a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/al-muttaqin-fathers.html" class="p-tab">Fathers</a></nav>
 </body>
 </html>

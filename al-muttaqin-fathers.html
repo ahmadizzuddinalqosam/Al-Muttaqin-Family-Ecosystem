@@ -164,6 +164,40 @@ button, a { touch-action: manipulation; }
 }
 #spv3-needle { display: inline-block; transition: transform .35s cubic-bezier(.22,1,.36,1); font-size: 16px; }
 </style>
+
+<style id="bl-v9-fat">
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* V9 BEYOND-LIMITS: 5-WAKTU SAF BERJAMAAH BAR (MIDNIGHT TEAK & BRASS) */
+#fat-saf-bar {
+  position: fixed; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%);
+  z-index: 9500; display: flex; align-items: center; gap: 5px;
+  background: rgba(13, 21, 18, 0.95); border: 1.5px solid #D4A146;
+  border-radius: 12px; padding: 5px 8px; box-shadow: 0 10px 26px rgba(0,0,0,0.45);
+  max-width: calc(100vw - 16px); overflow-x: auto;
+}
+.fat-s-lbl { font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #D4A146; padding: 0 4px; white-space: nowrap; }
+.fat-s-btn {
+  background: rgba(244,239,230,0.08); color: #F4EFE6; border: 1px solid rgba(212,161,70,0.35);
+  border-radius: 8px; padding: 5px 9px; font-size: 11px; font-weight: 700; cursor: pointer;
+  white-space: nowrap; touch-action: manipulation; transition: background 0.15s ease, color 0.15s ease;
+}
+.fat-s-btn.done { background: #D4A146; color: #0D1512; border-color: #F4EFE6; font-weight: 900; }
+@media (max-width: 480px) { .fat-s-lbl { display: none; } }
+
+</style>
 </head>
 <body>
 
@@ -276,6 +310,36 @@ qChks.forEach(c => c.addEventListener('change', () => {
   document.querySelectorAll('.q-chk').forEach(c => c.addEventListener('change', () => setTimeout(upd, 10)));
   upd();
 })();
+</script>
+
+
+<div id="fat-saf-bar" role="group" aria-label="Cek Saf Berjamaah 5 Waktu">
+  <span class="fat-s-lbl">SAF HARI INI:</span>
+  <button class="fat-s-btn" type="button" data-w="subuh">Subuh</button>
+  <button class="fat-s-btn" type="button" data-w="dzuhur">Dzuhur</button>
+  <button class="fat-s-btn" type="button" data-w="ashar">Ashar</button>
+  <button class="fat-s-btn" type="button" data-w="maghrib">Maghrib</button>
+  <button class="fat-s-btn" type="button" data-w="isya">Isya</button>
+</div>
+
+
+<script id="bl-v9-fat-js">
+
+(function(){
+  var key = 'am_fat_saf_' + new Date().toISOString().slice(0,10);
+  var st = {};
+  try { st = JSON.parse(localStorage.getItem(key)||'{}'); } catch(e){}
+  document.querySelectorAll('.fat-s-btn').forEach(function(b){
+    var w = b.getAttribute('data-w');
+    if (st[w]) b.classList.add('done');
+    b.addEventListener('click', function(){
+      st[w] = !st[w];
+      b.classList.toggle('done', !!st[w]);
+      try { localStorage.setItem(key, JSON.stringify(st)); } catch(e){}
+    });
+  });
+})();
+
 </script>
 </body>
 </html>

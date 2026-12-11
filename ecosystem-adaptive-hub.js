@@ -79,8 +79,10 @@
 
   function matchPilar(pilarField, currentPilar) {
     const target = String(currentPilar || 'INDUK').toUpperCase();
-    const list = String(pilarField || 'ALL').toUpperCase().split(/[,;|/]+/).map(s => s.trim());
+    const list = String(pilarField || 'ALL').toUpperCase().split(/[,;|/]+/).map(s => s.trim()).filter(Boolean);
     if (target === 'INDUK') return list.includes('ALL') || list.includes('INDUK');
+    const specificPilars = list.filter(p => p !== 'ALL' && p !== 'INDUK');
+    if (specificPilars.length > 0) return specificPilars.includes(target);
     return list.includes('ALL') || list.includes(target);
   }
 

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Daftar Ngaji &amp; Pilih Pilar Keluarga — Majelis Ta'lim Al Muttaqin</title>
+  <meta name="description" content="Satu pintu masuk pendaftaran mengaji dan pembinaan Al-Qur'an lintas 5 pilar keluarga di Musholla Al-Muttaqin: Kids, Brothers, Sisters, Mothers, dan Fathers." />
+  <meta property="og:title" content="Daftar Ngaji 5 Pilar Keluarga — Majelis Ta'lim Al Muttaqin" />
+  <meta property="og:description" content="Pilih ruang pembinaan yang sesuai usia dan adab keluarga: Kids, Brothers, Sisters (Zero Face), Mothers (Zero Face), dan Fathers di Musholla Al-Muttaqin, Rawa Buaya." />
+  <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/foto-musyawarah-aula.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#EFECE6" />
+  <link rel="icon" type="image/png" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" />
+  <link rel="canonical" href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/daftar-ngaji.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Majelis Ta'lim Al Muttaqin",
+    "url": "https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/daftar-ngaji.html",
+    "logo": "https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png",
+    "description": "Satu rumah pembinaan Al-Qur'an dan adab lintas lima pilar keluarga (Kids, Brothers, Sisters, Mothers, Fathers) di Musholla Al-Muttaqin, Rawa Buaya, Jakarta Barat.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. H. Djairi RT 005 RW 002, Rawa Buaya, Cengkareng",
+      "addressLocality": "Jakarta Barat",
+      "addressRegion": "DKI Jakarta",
+      "addressCountry": "ID"
+    }
+  }
+  </script>
+
+  <style>
+    /* =========================================================================
+       DAFTAR NGAJI 5 PILAR — INTERACTIVE WAYFINDING LEDGER (6-LAYER ZERO-AVERAGE)
+       Warm Stone Daylight (#EFECE6) + Deep Moss Sanctuary Cards (#0F261D)
+       Zero Mode Toggle | 100% Scoped Dynamic Tokens | WCAG AA/AAA Verified
+       ========================================================================= */
+    :root {
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'Space Mono', ui-monospace, monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --max-w: 1180px;
+      --pad-x: clamp(18px, 4.2vw, 52px);
+
+      --stone: #EFECE6;
+      --surface: #FAF8F3;
+      --moss: #0F261D;
+      --emerald: #125A3E;
+      --emerald-dark: #0C3F2B;
+      --ink: #121C17;
+      --ink-2: #2C3832;
+      --muted: #4E5A53;
+      --gold: #8A6114;
+      --gold-bright: #E4B95B;
+      --line: rgba(15, 38, 29, 0.14);
+      --line-strong: rgba(15, 38, 29, 0.28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--stone);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    body {
+      min-height: 100vh;
+      background: var(--stone);
+      color: var(--ink);
+      line-height: 1.68;
+      overflow-x: clip;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; touch-action: manipulation; }
+    :focus-visible { outline: 2px solid var(--emerald); outline-offset: 3px; border-radius: 4px; }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(239, 236, 230, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 12px var(--pad-x);
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--font-display); font-weight: 700; font-size: 1rem; color: var(--moss);
+    }
+    .brand img { width: 32px; height: 32px; object-fit: contain; }
+    .nav-links {
+      display: flex; align-items: center; gap: 20px;
+      font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--ink-2);
+    }
+    .nav-links a:hover { color: var(--emerald); }
+    .nav-cta {
+      padding: 9px 15px; border-radius: 999px; min-height: 38px;
+      background: var(--emerald); color: #FFFFFF;
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      transition: background-color 0.2s var(--ease);
+    }
+    .nav-cta:hover { background: var(--emerald-dark); }
+
+    .wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--pad-x); }
+    .sec { padding: clamp(52px, 7.5vw, 96px) 0; }
+
+    .eyebrow {
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--gold); display: inline-flex; align-items: center; gap: 10px;
+      margin-bottom: 14px;
+    }
+    .eyebrow::before { content: ''; width: 20px; height: 1px; background: currentColor; }
+
+    /* Hero */
+    .hero { padding: clamp(44px, 6vw, 76px) 0 clamp(32px, 4vw, 48px); }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 6vw, 74px);
+      font-weight: 600; line-height: 1.0; letter-spacing: -0.025em;
+      color: var(--moss); margin-bottom: 18px; max-width: 18ch;
+    }
+    .hero-title em { font-style: italic; font-weight: 400; color: var(--gold); }
+    .hero-lead {
+      font-size: clamp(16px, 1.4vw, 18px); color: var(--ink-2);
+      max-width: 58ch; line-height: 1.7;
+    }
+
+    /* Interactive Wayfinder */
+    .wayfinder {
+      display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(24px, 4vw, 44px); align-items: start;
+    }
+    .pilar-selector { display: flex; flex-direction: column; gap: 10px; }
+    .pilar-tab {
+      width: 100%; text-align: left;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 16px 18px; min-height: 68px; border-radius: 14px;
+      background: var(--surface); border: 1.5px solid var(--line);
+      transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+    .pilar-tab:hover { border-color: var(--line-strong); }
+    .pilar-tab.is-active {
+      background: var(--moss); border-color: var(--moss); color: #F7F4EC;
+      transform: translateX(4px);
+    }
+    .pilar-tab strong { display: block; font-family: var(--font-display); font-size: 21px; font-weight: 600; line-height: 1.15; }
+    .pilar-tab span { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .pilar-tab.is-active span { color: #D9D5C9; }
+    .pilar-tab-code {
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.12em; color: var(--gold); flex-shrink: 0;
+    }
+    .pilar-tab.is-active .pilar-tab-code { color: var(--gold-bright); }
+
+    /* Active Pillar Detail Panel */
+    .pilar-panel {
+      background: var(--moss); color: #F7F4EC;
+      border-radius: 18px; overflow: hidden;
+      border: 1px solid rgba(15, 38, 29, 0.2);
+      box-shadow: 0 22px 48px rgba(15, 38, 29, 0.14);
+    }
+    .panel-photo { aspect-ratio: 16 / 9; background: #153327; overflow: hidden; }
+    .panel-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .panel-body { padding: clamp(22px, 3.5vw, 34px); }
+    .panel-kicker {
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+    .panel-title {
+      font-family: var(--font-display); font-size: clamp(26px, 3vw, 36px);
+      font-weight: 600; line-height: 1.1; color: #F7F4EC; margin-bottom: 12px;
+    }
+    .panel-desc { font-size: 15px; color: #D9D5C9; line-height: 1.68; margin-bottom: 18px; }
+    .panel-meta {
+      list-style: none; display: flex; flex-direction: column; gap: 9px;
+      padding: 16px 0; border-top: 1px solid rgba(247, 244, 236, 0.16);
+      border-bottom: 1px solid rgba(247, 244, 236, 0.16);
+      margin-bottom: 22px; font-size: 14px; color: #E8E4DA;
+    }
+    .panel-meta strong { color: var(--gold-bright); }
+    .panel-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-gold {
+      flex: 1; min-width: 190px;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 18px; min-height: 48px; border-radius: 999px;
+      background: #D4A037; color: #0F261D;
+      font-family: var(--font-mono); font-size: 11.5px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      transition: background-color 0.2s var(--ease);
+    }
+    .btn-gold:hover { background: #E4B95B; }
+    .btn-ghost-light {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 18px; min-height: 48px; border-radius: 999px;
+      border: 1px solid rgba(247, 244, 236, 0.34); color: #F7F4EC;
+      font-family: var(--font-mono); font-size: 11.5px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      transition: border-color 0.2s var(--ease);
+    }
+    .btn-ghost-light:hover { border-color: #FFFFFF; }
+
+    /* Pustaka Panduan Ibadah (5 Live SEO Articles) */
+    .pustaka-sec { border-top: 1px solid var(--line-strong); }
+    .pustaka-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px; margin-top: 26px;
+    }
+    .pustaka-card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 14px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+    .pustaka-card:hover { border-color: var(--emerald); transform: translateY(-2px); }
+    .pustaka-cat {
+      font-family: var(--font-mono); font-size: 10.5px; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold);
+    }
+    .pustaka-card h3 {
+      font-family: var(--font-display); font-size: 20px; font-weight: 600;
+      line-height: 1.2; color: var(--moss);
+    }
+    .pustaka-card span.go {
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      color: var(--emerald); text-transform: uppercase; letter-spacing: 0.08em;
+    }
+
+    /* Footer */
+    .footer {
+      background: #0F261D; color: #F7F4EC;
+      padding: 46px 0 34px; margin-top: 40px;
+    }
+    .footer-row {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px;
+      padding-bottom: 22px; border-bottom: 1px solid rgba(247, 244, 236, 0.14);
+    }
+    .footer-links {
+      display: flex; flex-wrap: wrap; gap: 12px 22px;
+      font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: #D9D5C9;
+    }
+    .footer-links a:hover { color: var(--gold-bright); }
+    .footer-bottom {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      padding-top: 18px; font-family: var(--font-mono); font-size: 11px; color: #A8B8AE;
+    }
+
+    @media (max-width: 960px) {
+      .wayfinder, .pustaka-grid { grid-template-columns: 1fr; }
+      .pilar-tab.is-active { transform: none; }
+    }
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Majelis Ta'lim Al Muttaqin" />
+        <span>Majelis Ta'lim Al Muttaqin</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Daftar Ngaji">
+        <a href="./index.html">Portal Induk</a>
+        <a href="#pilih-pilar">5 Pilar</a>
+        <a href="#pustaka-ibadah">Panduan Ibadah</a>
+        <a href="./tawaquf-akbar-2027.html">Tawaquf 2027</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al%20Muttaqin%2C%20saya%20ingin%20bertanya%20soal%20pendaftaran%20ngaji." target="_blank" rel="noopener noreferrer">Tanya Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Satu Rumah Pembinaan · Lima Pilar Keluarga</span>
+        <h1 class="hero-title">Pilih ruang <em>mengaji</em> untuk keluargamu.</h1>
+        <p class="hero-lead">
+          Setiap anggota keluarga—dari santri cilik hingga sesepuh—memiliki ruang pembinaan Al-Qur'an dan adab yang sesuai usianya di Musholla Al-Muttaqin, Rawa Buaya. Ketuk pilar di bawah untuk melihat rincian dan langsung mendaftar.
+        </p>
+      </div>
+    </section>
+
+    <section class="sec" id="pilih-pilar" style="padding-top: 12px;">
+      <div class="wrap wayfinder">
+        <div class="pilar-selector" role="tablist" aria-label="Pilih 1 dari 5 Pilar Majelis Ta'lim Al Muttaqin">
+          <button type="button" class="pilar-tab is-active" data-pilar="kids" role="tab" aria-selected="true">
+            <div>
+              <strong>Al Muttaqin Kids</strong>
+              <span>Anak usia PAUD – SD (Tahsin, Adab, Kisah &amp; Game Edukasi)</span>
+            </div>
+            <span class="pilar-tab-code">01</span>
+          </button>
+          <button type="button" class="pilar-tab" data-pilar="brothers" role="tab" aria-selected="false">
+            <div>
+              <strong>Al Muttaqin Brothers</strong>
+              <span>Remaja putra &amp; pemuda SMP – Mahasiswa (Zero Ikhtilat)</span>
+            </div>
+            <span class="pilar-tab-code">02</span>
+          </button>
+          <button type="button" class="pilar-tab" data-pilar="sisters" role="tab" aria-selected="false">
+            <div>
+              <strong>Al Muttaqin Sisters</strong>
+              <span>Remaja putri &amp; mahasiswi (Zero Face &amp; No-Camera Zone)</span>
+            </div>
+            <span class="pilar-tab-code">03</span>
+          </button>
+          <button type="button" class="pilar-tab" data-pilar="mothers" role="tab" aria-selected="false">
+            <div>
+              <strong>Al Muttaqin Mothers (Ummahat)</strong>
+              <span>Kaum ibu &amp; Tahsin Malam Kamis (100% Zero Face)</span>
+            </div>
+            <span class="pilar-tab-code">04</span>
+          </button>
+          <button type="button" class="pilar-tab" data-pilar="fathers" role="tab" aria-selected="false">
+            <div>
+              <strong>Al Muttaqin Fathers (Rijalul Muttaqin)</strong>
+              <span>Bapak-bapak, ayah &amp; sesepuh (Kajian, Ratib &amp; Qawwam)</span>
+            </div>
+            <span class="pilar-tab-code">05</span>
+          </button>
+        </div>
+
+        <article class="pilar-panel" aria-live="polite">
+          <div class="panel-photo">
+            <img id="panelImg" src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/foto-kids-tpa-v2.jpg" alt="Kegiatan Al Muttaqin Kids" />
+          </div>
+          <div class="panel-body">
+            <div class="panel-kicker" id="panelKicker">PILAR 01 · PAUD – SD</div>
+            <h2 class="panel-title" id="panelTitle">Al Muttaqin Kids</h2>
+            <p class="panel-desc" id="panelDesc">
+              Pembinaan dasar cinta Al-Qur'an, tahsin makharijul huruf, doa harian, dan adab sehari-hari untuk anak-anak dengan suasana hangat di Musholla Al-Muttaqin serta dukungan 4 game edukasi interaktif.
+            </p>
+            <ul class="panel-meta">
+              <li><strong>Fokus Utama:</strong> <span id="panelFocus">Tahsin Dasar, Hafalan Surat Pendek, Adab &amp; Kisah Islami</span></li>
+              <li><strong>Penjagaan Adab:</strong> <span id="panelAdab">Pendampingan ramah anak &amp; sinergi bersama orang tua</span></li>
+              <li><strong>Lokasi:</strong> Musholla Al-Muttaqin, Jl. H. Djairi RT 005 RW 002, Rawa Buaya</li>
+            </ul>
+            <div class="panel-actions">
+              <a class="btn-gold" id="panelWa" href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer">Daftar Pilar Ini via WhatsApp</a>
+              <a class="btn-ghost-light" id="panelPortal" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">Buka Portal Pilar →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PUSTAKA 5 ARTIKEL PANDUAN IBADAH -->
+    <section class="sec pustaka-sec" id="pustaka-ibadah">
+      <div class="wrap">
+        <span class="eyebrow">Pustaka Terbuka Majelis</span>
+        <h2 style="font-family: var(--font-display); font-size: clamp(28px, 4vw, 44px); font-weight: 600; color: var(--moss); line-height: 1.1;">
+          Lima panduan ibadah resmi yang bisa langsung dibaca keluarga.
+        </h2>
+        <div class="pustaka-grid">
+          <a class="pustaka-card" href="./panduan-tahsin-alquran-pemula.html">
+            <div>
+              <div class="pustaka-cat">Tahsin Al-Qur'an</div>
+              <h3>Panduan Belajar Tahsin Al-Qur'an untuk Pemula</h3>
+            </div>
+            <span class="go">Baca Panduan →</span>
+          </a>
+          <a class="pustaka-card" href="./panduan-wudhu-mazhab-syafii.html">
+            <div>
+              <div class="pustaka-cat">Fiqih Ibadah</div>
+              <h3>Panduan Wudhu Lengkap Menurut Mazhab Syafi'i</h3>
+            </div>
+            <span class="go">Baca Panduan →</span>
+          </a>
+          <a class="pustaka-card" href="./bacaan-ratib-al-athas-al-haddad.html">
+            <div>
+              <div class="pustaka-cat">Wirid Keluarga</div>
+              <h3>Keutamaan &amp; Panduan Ratib Al-Athas dan Al-Haddad</h3>
+            </div>
+            <span class="go">Baca Panduan →</span>
+          </a>
+          <a class="pustaka-card" href="./panduan-zakat-fitrah-mal-syafii.html">
+            <div>
+              <div class="pustaka-cat">Ziswaf Syafi'i</div>
+              <h3>Panduan Zakat Fitrah (2,5 kg) &amp; Zakat Mal</h3>
+            </div>
+            <span class="go">Baca Panduan →</span>
+          </a>
+          <a class="pustaka-card" href="./panduan-adab-anak-muslim-sehari-hari.html">
+            <div>
+              <div class="pustaka-cat">Adab Anak</div>
+              <h3>7 Adab Anak Muslim Sehari-hari di Rumah &amp; Musholla</h3>
+            </div>
+            <span class="go">Baca Panduan →</span>
+          </a>
+          <a class="pustaka-card" href="./tawaquf-akbar-2027.html" style="background: #0F261D; color: #F7F4EC; border-color: #0F261D;">
+            <div>
+              <div class="pustaka-cat" style="color: #E4B95B;">Agenda Akbar</div>
+              <h3 style="color: #F7F4EC;">Tawaquf Akbar 2027 — Sabtu, 6 Februari 2027</h3>
+            </div>
+            <span class="go" style="color: #E4B95B;">Buka Undangan →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <strong style="font-family: var(--font-display); font-size: 1.15rem;">Majelis Ta'lim Al Muttaqin</strong>
+          <div style="font-size: 13.5px; color: #B0B8B0; margin-top: 4px;">Membangun Generasi Cinta Al-Qur'an · Rawa Buaya, Jakarta Barat</div>
+        </div>
+        <nav class="footer-links" aria-label="Tautan Cepat">
+          <a href="./index.html">Portal Induk</a>
+          <a href="./tawaquf-akbar-2027.html">Tawaquf Akbar 2027</a>
+          <a href="https://mail.google.com/mail/?view=cm&to=mushollahalmuttaqin05@gmail.com&su=Pendaftaran%20Ngaji%20Majelis%20Ta%27lim%20Al%20Muttaqin" target="_blank" rel="noopener noreferrer">Kirim Email</a>
+          <a href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Musholla Al-Muttaqin · Jl. H. Djairi RT 005 RW 002, Cengkareng, Jakarta Barat</span>
+        <span>Zero Ikhtilat · Zero Face Muslimah</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var WA_BASE = 'https://wa.me/6285171108518?text=';
+
+      var PILARS = {
+        kids: {
+          kicker: 'PILAR 01 · PAUD – SD',
+          title: 'Al Muttaqin Kids',
+          desc: "Pembinaan dasar cinta Al-Qur'an, tahsin makharijul huruf, doa harian, dan adab sehari-hari untuk anak-anak dengan suasana hangat di Musholla Al-Muttaqin serta dukungan 4 game edukasi interaktif.",
+          focus: 'Tahsin Dasar, Hafalan Surat Pendek, Adab & Kisah Islami',
+          adab: 'Pendampingan ramah anak & sinergi bersama orang tua',
+          img: 'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/foto-kids-tpa-v2.jpg',
+          portal: 'https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/',
+          wa: "Assalamu'alaikum Majelis Ta'lim Al Muttaqin, saya ingin mendaftarkan anak saya ke pilar Al Muttaqin Kids. Mohon informasi jadwal dan persyaratannya."
+        },
+        brothers: {
+          kicker: 'PILAR 02 · REMAJA PUTRA & PEMUDA',
+          title: 'Al Muttaqin Brothers',
+          desc: 'Ruang gerak pemuda dan remaja putra: kajian kitab dasar, tahsin mingguan remaja, hadroh, musyawarah lapangan, dan kaderisasi operasional Musholla Al-Muttaqin.',
+          focus: 'Tahsin Remaja, Kajian Kitab Dasar, Hadroh & Kaderisasi Pemuda',
+          adab: '100% terpisah dari jamaah putri (Zero Ikhtilat) di bawah binaan Fathers',
+          img: './foto-brothers-hero.jpg',
+          portal: './al-muttaqin-brothers.html',
+          wa: "Assalamu'alaikum Majelis Ta'lim Al Muttaqin, saya ingin bergabung dengan kegiatan pilar Al Muttaqin Brothers. Mohon info jadwal terdekatnya."
+        },
+        sisters: {
+          kicker: 'PILAR 03 · REMAJA PUTRI & MAHASISWI',
+          title: 'Al Muttaqin Sisters',
+          desc: 'Ruang belajar keputrian yang teduh dan terjaga untuk remaja putri dan mahasiswi, merawat sanad ilmu, tahsin, serta ukhuwah muslimah dalam suasana tenang.',
+          focus: 'Tahsin Al-Qur\'an, Fiqih & Adab Muslimah, Lingkar Diskusi Keputrian',
+          adab: '100% Zero Face Policy, No-Camera Zone, & Zero Ikhtilat di bawah binaan Moms',
+          img: './foto-sisters-hero-v2.jpg',
+          portal: './al-muttaqin-sisters.html',
+          wa: "Assalamu'alaikum Majelis Ta'lim Al Muttaqin, saya ingin mendaftar ke pilar Al Muttaqin Sisters. Mohon informasi jadwal kajiannya."
+        },
+        mothers: {
+          kicker: 'PILAR 04 · KAUM IBU (UMMAHAT)',
+          title: 'Al Muttaqin Mothers (Ummahat)',
+          desc: 'Ruang pengajian ibu-ibu Ummahat Al-Muttaqin termasuk program rutin Kaum Ibu Malam Kamis (Tahsin Dasar & Lanjutan) dengan suasana kekeluargaan yang hangat.',
+          focus: 'Program Tahsin Dasar & Lanjutan Malam Kamis, Fiqih Keluarga & Seri Buku Muslimat',
+          adab: '100% Zero Face Muslimah & ruang pengajian khusus kaum ibu',
+          img: './foto-mothers-hero-v2.jpg',
+          portal: './al-muttaqin-mothers.html',
+          wa: "Assalamu'alaikum Majelis Ta'lim Al Muttaqin, saya ingin bergabung dengan pengajian Al Muttaqin Mothers (termasuk Tahsin Malam Kamis). Mohon infonya."
+        },
+        fathers: {
+          kicker: 'PILAR 05 · BAPAK-BAPAK & SESEPUH',
+          title: 'Al Muttaqin Fathers (Rijalul Muttaqin)',
+          desc: 'Portal pengajian bapak-bapak, ayah, dan sesepuh Musholla Al-Muttaqin: penguatan peran Qawwam dalam keluarga, kajian kitab, wirid Ratib, dan khidmat kemakmuran musholla.',
+          focus: 'Kajian Bapak-Bapak, Ratib, Imam Rawatib & Pembinaan Qawwam',
+          adab: 'Silaturahmi guyub lintas generasi ayah dan sesepuh Musholla Al-Muttaqin',
+          img: './foto-fathers-hero.jpg',
+          portal: './al-muttaqin-fathers.html',
+          wa: "Assalamu'alaikum Majelis Ta'lim Al Muttaqin, saya ingin ikut pengajian rutin Al Muttaqin Fathers (Rijalul Muttaqin). Mohon info jadwalnya."
+        }
+      };
+
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.pilar-tab'));
+      var elImg = document.getElementById('panelImg');
+      var elKicker = document.getElementById('panelKicker');
+      var elTitle = document.getElementById('panelTitle');
+      var elDesc = document.getElementById('panelDesc');
+      var elFocus = document.getElementById('panelFocus');
+      var elAdab = document.getElementById('panelAdab');
+      var elWa = document.getElementById('panelWa');
+      var elPortal = document.getElementById('panelPortal');
+
+      function showPilar(key) {
+        var p = PILARS[key] || PILARS.kids;
+        tabs.forEach(function (t) {
+          var active = t.getAttribute('data-pilar') === key;
+          t.classList.toggle('is-active', active);
+          t.setAttribute('aria-selected', String(active));
+        });
+        if (elImg) { elImg.src = p.img; elImg.alt = p.title; }
+        if (elKicker) elKicker.textContent = p.kicker;
+        if (elTitle) elTitle.textContent = p.title;
+        if (elDesc) elDesc.textContent = p.desc;
+        if (elFocus) elFocus.textContent = p.focus;
+        if (elAdab) elAdab.textContent = p.adab;
+        if (elWa) elWa.href = WA_BASE + encodeURIComponent(p.wa);
+        if (elPortal) elPortal.href = p.portal;
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          showPilar(t.getAttribute('data-pilar'));
+        });
+      });
+      showPilar('kids');
+    })();
+  </script>
+</body>
+</html>

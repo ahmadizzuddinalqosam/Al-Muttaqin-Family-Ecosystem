@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>Lentera Dialog Malam — Pendamping Suara Buku 500+ Tanya Jawab Orang Tua &amp; Anak</title>
+  <meta name="description" content="Portal lintas-indra pendamping buku 500+ Tanya Jawab Orang Tua &amp; Anak (510 Topik) — Suara Pengantar Malam, Jeda 3 Menit, dan Jurnal 7 Malam Keluarga." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light only;
+      --alabaster: #FBF9F4;
+      --ivory: #F4EDE0;
+      --paper: #FFFFFF;
+      --mint-mist: #EEF4F0;
+      --ink-main: #0A3622;
+      --ink-accent: #1A593B;
+      --gold: #9E7220;
+      --gold-soft: #DCCAA4;
+      --body-ink: #1C211E;
+      --muted: #56605A;
+      --rule: #E4DDD0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background-color: var(--alabaster);
+      color: var(--body-ink);
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .shell {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 18px 16px 48px;
+    }
+
+    /* Top Archival Masthead */
+    .masthead {
+      background: linear-gradient(155deg, var(--paper) 0%, var(--ivory) 100%);
+      border: 1px solid var(--gold-soft);
+      border-top: 4px solid var(--ink-main);
+      border-radius: 14px;
+      padding: 20px 18px 18px;
+      margin-bottom: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .masthead-kicker {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .masthead h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(27px, 7vw, 35px);
+      font-weight: 700;
+      line-height: 1.08;
+      color: var(--ink-main);
+      margin-bottom: 8px;
+    }
+
+    .masthead p {
+      font-size: 14px;
+      color: var(--body-ink);
+      margin-bottom: 12px;
+    }
+
+    .offline-pill {
+      display: inline-block;
+      background: var(--mint-mist);
+      border: 1px solid #C8DDD0;
+      color: var(--ink-main);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+    }
+
+    /* 4-Movement Selector */
+    .tabs-label {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 8px 2px;
+    }
+
+    .movement-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .m-tab {
+      appearance: none;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 10px 6px;
+      min-height: 54px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.12s ease;
+    }
+
+    .m-tab:hover { border-color: var(--gold); }
+    .m-tab:active { transform: scale(0.98); }
+
+    .m-tab .roman {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--gold);
+    }
+
+    .m-tab .sub {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    .m-tab.active {
+      background: var(--mint-mist);
+      border-color: var(--ink-main);
+      box-shadow: inset 0 0 0 1px var(--ink-main);
+    }
+
+    .m-tab.active .roman,
+    .m-tab.active .sub {
+      color: var(--ink-main);
+    }
+
+    /* Main Movement Card */
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-bottom: 16px;
+    }
+
+    .card-kicker {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(24px, 6.2vw, 30px);
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--ink-main);
+      margin-bottom: 10px;
+    }
+
+    .card-epi {
+      font-style: italic;
+      font-size: 14.5px;
+      color: var(--body-ink);
+      border-left: 3px solid var(--gold);
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+
+    /* Audio & Chime Control Bar */
+    .audio-panel {
+      background: var(--alabaster);
+      border: 1px solid var(--gold-soft);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .audio-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-title {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-main);
+      letter-spacing: 0.04em;
+    }
+
+    .audio-status {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      border-radius: 10px;
+      min-height: 44px;
+      padding: 10px 14px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--ink-main);
+      color: #FFFFFF;
+      border: 1px solid var(--ink-main);
+      flex: 1 1 180px;
+    }
+
+    .btn-primary:hover { background: var(--ink-accent); }
+
+    .btn-secondary {
+      background: var(--paper);
+      color: var(--ink-main);
+      border: 1px solid var(--gold-soft);
+      flex: 1 1 130px;
+    }
+
+    .btn-secondary:hover { background: var(--ivory); }
+
+    .btn-secondary.on {
+      background: var(--mint-mist);
+      border-color: var(--ink-main);
+    }
+
+    .script-box {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--gold-soft);
+      font-size: 14px;
+      color: var(--body-ink);
+    }
+
+    /* 3-Minute Pause Timer */
+    .timer-panel {
+      background: var(--ivory);
+      border: 1px solid var(--gold-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .timer-meta { flex: 1 1 180px; }
+    .timer-meta strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 12.5px;
+      color: var(--ink-main);
+    }
+    .timer-meta span {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .timer-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .timer-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink-main);
+      font-variant-numeric: tabular-nums;
+      min-width: 58px;
+      text-align: center;
+    }
+
+    /* Whispers List */
+    .section-h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink-main);
+      margin: 6px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .whisper-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .whisper-item {
+      background: var(--alabaster);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--ink-main);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .whisper-bab {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 3px;
+    }
+
+    .whisper-text {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--body-ink);
+    }
+
+    /* Prayer Box */
+    .doa-box {
+      background: var(--mint-mist);
+      border: 1px solid #C8DDD0;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .doa-label {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-accent);
+      margin-bottom: 4px;
+    }
+
+    .doa-latin {
+      font-style: italic;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--ink-main);
+      margin-bottom: 4px;
+    }
+
+    .doa-arti {
+      font-size: 13.5px;
+      color: var(--body-ink);
+    }
+
+    /* 7-Night Family Journal */
+    .night-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .night-btn {
+      appearance: none;
+      flex: 0 0 auto;
+      min-height: 40px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: var(--alabaster);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .night-btn.active {
+      background: var(--ink-main);
+      color: #FFFFFF;
+      border-color: var(--ink-main);
+    }
+
+    .night-btn.filled:not(.active) {
+      border-color: var(--gold);
+      color: var(--ink-main);
+      background: var(--ivory);
+    }
+
+    .journal-input {
+      width: 100%;
+      min-height: 88px;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-soft);
+      background: var(--alabaster);
+      font-family: 'Lora', Georgia, serif;
+      font-size: 14px;
+      color: var(--body-ink);
+      resize: vertical;
+      margin-bottom: 10px;
+    }
+
+    .journal-input:focus {
+      outline: 2px solid var(--ink-main);
+      outline-offset: 1px;
+    }
+
+    .save-note {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11.5px;
+      color: var(--ink-accent);
+      margin-top: 8px;
+      min-height: 18px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .footer strong { color: var(--ink-main); }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="masthead-kicker">Portal Lintas-Indra &bull; Pustaka Keluarga Al-Muttaqin</div>
+      <h1>Lentera Dialog Malam</h1>
+      <p>Pendamping suara pengantar, jeda hening 3 menit, dan catatan pertanyaan ananda untuk buku <strong>500+ Tanya Jawab Orang Tua &amp; Anak</strong>.</p>
+      <span class="offline-pill">100% Buku Utuh Tanpa HP &bull; Bebas Iklan &bull; Privat di Perangkat Anda</span>
+    </header>
+
+    <div class="tabs-label">Pilih Gerakan Simfoni Buku</div>
+    <nav class="movement-tabs" aria-label="Pilih Gerakan">
+      <button class="m-tab" data-g="1" type="button"><span class="roman">I</span><span class="sub">Bab 01&ndash;03</span></button>
+      <button class="m-tab" data-g="2" type="button"><span class="roman">II</span><span class="sub">Bab 04&ndash;07</span></button>
+      <button class="m-tab" data-g="3" type="button"><span class="roman">III</span><span class="sub">Bab 08&ndash;09</span></button>
+      <button class="m-tab" data-g="4" type="button"><span class="roman">IV</span><span class="sub">Bab 10&ndash;12</span></button>
+    </nav>
+
+    <section class="card" aria-live="polite">
+      <div class="card-kicker" id="mKicker"></div>
+      <h2 class="card-title" id="mTitle"></h2>
+      <p class="card-epi" id="mEpi"></p>
+
+      <div class="audio-panel">
+        <div class="audio-head">
+          <div class="audio-title">Suara Pengantar Malam (Bahasa Indonesia)</div>
+          <div class="audio-status" id="audioStatus">Siap dibacakan</div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="btnSpeak" type="button">Putar Pengantar Suara</button>
+          <button class="btn btn-secondary" id="btnChime" type="button">Lonceng Hening: Mati</button>
+        </div>
+        <div class="script-box" id="mScript"></div>
+      </div>
+
+      <div class="timer-panel">
+        <div class="timer-meta">
+          <strong>Jeda Hening 3 Menit</strong>
+          <span>Letakkan ponsel telungkup, tatap mata ananda, dan dengarkan ceritanya.</span>
+        </div>
+        <div class="timer-controls">
+          <div class="timer-display" id="timerDisplay">03:00</div>
+          <button class="btn btn-secondary" id="btnTimer" type="button" style="flex:0 0 auto; min-width:84px;">Mulai</button>
+        </div>
+      </div>
+
+      <h3 class="section-h3">Bisikan Orang Tua di Gerakan Ini</h3>
+      <ul class="whisper-list" id="mWhispers"></ul>
+
+      <div class="doa-box">
+        <div class="doa-label" id="mDoaLabel"></div>
+        <div class="doa-latin" id="mDoaLatin"></div>
+        <div class="doa-arti" id="mDoaArti"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-kicker">Catatan Privat Keluarga (Tersimpan Lokal di HP)</div>
+      <h2 class="card-title" style="font-size:24px; margin-bottom:6px;">Jurnal 7 Malam Dialog</h2>
+      <p style="font-size:13.5px; color:var(--muted); margin-bottom:12px;">Catat satu pertanyaan paling jujur atau menggemaskan dari ananda malam ini agar tidak terlupa.</p>
+
+      <div class="night-pills" id="nightPills"></div>
+      <textarea class="journal-input" id="journalText" placeholder="Contoh: Malam ini Kakak bertanya, 'Abi, kalau malaikat mencatat kebaikan, apakah senyum ke adik juga dicatat?'"></textarea>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="btnSaveJournal" type="button">Simpan Catatan Malam</button>
+        <button class="btn btn-secondary" id="btnCopyJournal" type="button">Salin untuk Pasangan</button>
+      </div>
+      <div class="save-note" id="saveNote"></div>
+    </section>
+
+    <footer class="footer">
+      <div><strong>500+ Tanya Jawab Orang Tua &amp; Anak: Wawasan Islami Bergambar</strong></div>
+      <div>Karya Ahmad Izzuddin Al Qosam, S.H. &bull; Majelis Ta'lim Al-Muttaqin Press</div>
+      <div>Seluruh 510 dialog &amp; 28 lukisan cat air tersedia utuh di dalam buku cetak.</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const MOVEMENTS = {
+        1: {
+          kicker: "BAGIAN I  •  GERAKAN PERTAMA (BAB 01–03)",
+          title: "Akar Iman & Cahaya Wahyu",
+          epi: "Mengajak ananda merasakan kehadiran Allah, mengenal para malaikat yang menjaga, dan mencintai Al-Qur'an sebagai surat cinta dari langit.",
+          script: "Assalamu'alaikum warahmatullahi wabarakatuh. Malam ini, sebelum lampu kamar dipadamkan, mari kita tarik napas pelan bersama ananda. Di Gerakan Pertama ini, kita tidak sedang menguji hafalan. Kita sedang menanamkan satu rasa hangat: bahwa Allah itu Maha Dekat, malaikat-Nya menemani setiap langkah baik, dan Al-Qur'an adalah surat cinta terindah untuk keluarga kita. Silakan buka buku cetak pada Bab satu hingga tiga, pilih tiga topik saja malam ini, lalu dengarkan dengan penuh kasih.",
+          whispers: [
+            { bab: "Bab 01 • Mengenal Allah", text: "Tanyakan balik sebelum tidur: \"Menurut Kakak, ciptaan Allah mana yang paling indah hari ini?\"" },
+            { bab: "Bab 02 • Malaikat & Kitab Suci", text: "Ajak ananda menyentuh mushaf dengan lembut: \"Ini surat cinta Allah untuk keluarga kita.\"" },
+            { bab: "Bab 03 • Cinta Al-Qur'an", text: "Putar atau bacakan satu ayat pendek malam ini, lalu dengarkan kesan pertama ananda dengan tenang." }
+          ],
+          doaLabel: "Doa Penutup Gerakan I — Memohon Hati yang Cinta Iman",
+          doaLatin: "Radhitu billahi rabba, wa bil-Islami dina, wa bi Muhammadin nabiyya wa rasula.",
+          doaArti: "Aku ridha Allah sebagai Tuhanku, Islam sebagai agamaku, dan Nabi Muhammad sebagai nabi serta rasulku."
+        },
+        2: {
+          kicker: "BAGIAN II  •  GERAKAN KEDUA (BAB 04–07)",
+          title: "Jejak Para Nabi & Hari Akhir",
+          epi: "Menyusuri keteladanan Rasulullah SAW, kisah 25 Nabi, para sahabat mulia, hingga memahami tujuan perjalanan abadi di akhirat.",
+          script: "Assalamu'alaikum warahmatullahi wabarakatuh. Selamat datang di Gerakan Kedua. Anak-anak selalu mencari sosok pahlawan untuk ditiru. Malam ini, mari kita kenalkan pahlawan sejati: kelembutan Rasulullah shallallahu 'alaihi wa sallam, keberanian para nabi, dan kedermawanan para sahabat. Saat membahas hari akhir di Bab tujuh, tekankanlah keindahan surga dan kasih sayang Allah, bukan rasa takut. Mari buka buku kita dan mulai bercerita.",
+          whispers: [
+            { bab: "Bab 04 • Sirah Rasulullah SAW", text: "Ceritakan satu akhlak lembut Nabi Muhammad SAW yang bisa langsung ditiru besok pagi." },
+            { bab: "Bab 05 • Kisah 25 Nabi", text: "Tanyakan: \"Kalau bertemu Nabi yang diceritakan tadi, apa pertanyaan pertamamu?\"" },
+            { bab: "Bab 06 & 07 • Sahabat & Hari Akhir", text: "Pilih satu sifat sahabat (jujur, dermawan, atau berani) sebagai misi kecil pekan ini, dan gambarkan surga sebagai rumah terindah." }
+          ],
+          doaLabel: "Doa Penutup Gerakan II — Shalawat & Harapan Surga",
+          doaLatin: "Allahumma shalli 'ala sayyidina Muhammad wa 'ala ali sayyidina Muhammad.",
+          doaArti: "Ya Allah, limpahkanlah rahmat dan keselamatan kepada junjungan kami Nabi Muhammad beserta keluarga beliau."
+        },
+        3: {
+          kicker: "BAGIAN III  •  GERAKAN KETIGA (BAB 08–09)",
+          title: "Tiang Ibadah & Pengabdian",
+          epi: "Menjadikan bersuci, shalat, puasa, zakat, dan haji bukan sekadar kewajiban kaku, melainkan perjumpaan hangat dengan Sang Pencipta.",
+          script: "Assalamu'alaikum warahmatullahi wabarakatuh. Di Gerakan Ketiga ini, kita berbicara tentang wudhu, shalat, puasa, sedekah, dan haji. Ingatlah satu rahasia pendidikan keluarga: anak belajar mencintai ibadah bukan dari suara yang keras, melainkan dari ketenangan wajah orang tuanya saat bersujud. Jadikan wudhu dan shalat momen pulang yang damai di rumah kita.",
+          whispers: [
+            { bab: "Bab 08 • Bersuci & Shalat", text: "Ubah wudhu dan shalat menjadi momen tenang tanpa tergesa—anak meniru ketenangan kita." },
+            { bab: "Bab 09 • Puasa, Zakat & Haji", text: "Libatkan ananda menyiapkan satu sedekah kecil dari celengannya sendiri pekan ini." }
+          ],
+          doaLabel: "Doa Penutup Gerakan III — Doa Nabi Ibrahim untuk Keluarga Pendiri Shalat",
+          doaLatin: "Rabbij'alni muqimash-shalati wa min dzurriyyati, rabbana wa taqabbal du'a.",
+          doaArti: "Ya Tuhanku, jadikanlah aku dan anak cucuku orang-orang yang tetap mendirikan shalat. Ya Tuhan kami, perkenankanlah doaku."
+        },
+        4: {
+          kicker: "BAGIAN IV  •  GERAKAN KEEMPAT (BAB 10–12)",
+          title: "Akhlak, Munajat & Cakrawala",
+          epi: "Menumbuhkan adab indah di rumah, doa harian yang menenangkan hati, serta kekaguman pada sains dan peradaban Islam.",
+          script: "Assalamu'alaikum warahmatullahi wabarakatuh. Kita tiba di Gerakan Keempat, puncak dari 510 dialog keluarga. Di sini iman berubah menjadi senyum, adab makan bersama, kasih sayang kepada hewan, doa sebelum tidur, serta rasa ingin tahu ilmiah yang luas seperti para ilmuwan Muslim terdahulu. Pujilah satu kebaikan kecil ananda hari ini, lalu tutup malam dengan doa yang hangat.",
+          whispers: [
+            { bab: "Bab 10 • Akhlak & Adab Harian", text: "Pujilah proses adab kecilnya hari ini—ucapan terima kasih, senyum, atau merapikan sandal." },
+            { bab: "Bab 11 • Doa & Dzikir Harian", text: "Biasakan berdoa dengan suara pelan bersama-sama sebelum lampu kamar dipadamkan." },
+            { bab: "Bab 12 • Sains & Peradaban Islam", text: "Tunjukkan bahwa ilmuwan Muslim dulu belajar sains karena ingin makin kagum pada Allah." }
+          ],
+          doaLabel: "Doa Penutup Gerakan IV — Doa Penyejuk Hati Keluarga",
+          doaLatin: "Rabbana hab lana min azwajina wa dzurriyyatina qurrata a'yun waj'alna lil-muttaqina imama.",
+          doaArti: "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan kami sebagai penyenang hati, dan jadikanlah kami teladan bagi orang-orang bertakwa."
+        }
+      };
+
+      const elKicker = document.getElementById("mKicker");
+      const elTitle = document.getElementById("mTitle");
+      const elEpi = document.getElementById("mEpi");
+      const elScript = document.getElementById("mScript");
+      const elWhispers = document.getElementById("mWhispers");
+      const elDoaLabel = document.getElementById("mDoaLabel");
+      const elDoaLatin = document.getElementById("mDoaLatin");
+      const elDoaArti = document.getElementById("mDoaArti");
+      const elAudioStatus = document.getElementById("audioStatus");
+      const btnSpeak = document.getElementById("btnSpeak");
+      const btnChime = document.getElementById("btnChime");
+      const tabs = Array.from(document.querySelectorAll(".m-tab"));
+
+      let currentG = 1;
+      let isSpeaking = false;
+
+      // Ambient Web Audio API Soft Pentatonic Chime (zero external files)
+      let audioCtx = null;
+      let chimeInterval = null;
+      let chimeOn = false;
+
+      function playSoftNote(freq) {
+        if (!audioCtx) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.035, now + 0.18);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.2);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 3.3);
+      }
+
+      function toggleChime() {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!chimeOn) {
+          if (!audioCtx) audioCtx = new AudioContextClass();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const notes = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25];
+          let idx = 0;
+          playSoftNote(notes[0]);
+          chimeInterval = setInterval(() => {
+            idx = (idx + 1 + Math.floor(Math.random() * 2)) % notes.length;
+            playSoftNote(notes[idx]);
+          }, 3400);
+          chimeOn = true;
+          btnChime.classList.add("on");
+          btnChime.textContent = "Lonceng Hening: Aktif";
+        } else {
+          clearInterval(chimeInterval);
+          chimeInterval = null;
+          chimeOn = false;
+          btnChime.classList.remove("on");
+          btnChime.textContent = "Lonceng Hening: Mati";
+        }
+      }
+
+      btnChime.addEventListener("click", toggleChime);
+
+      function stopSpeech() {
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+        isSpeaking = false;
+        btnSpeak.textContent = "Putar Pengantar Suara";
+        elAudioStatus.textContent = "Siap dibacakan";
+      }
+
+      function toggleSpeech() {
+        if (!("speechSynthesis" in window)) {
+          elAudioStatus.textContent = "Browser ini belum mendukung suara otomatis; silakan baca teks di bawah.";
+          return;
+        }
+        if (isSpeaking) {
+          stopSpeech();
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(MOVEMENTS[currentG].script);
+        utter.lang = "id-ID";
+        utter.rate = 0.92;
+        utter.pitch = 1.0;
+        const voices = window.speechSynthesis.getVoices();
+        const idVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("id"));
+        if (idVoice) utter.voice = idVoice;
+        utter.onstart = () => {
+          isSpeaking = true;
+          btnSpeak.textContent = "Hentikan Suara";
+          elAudioStatus.textContent = "Sedang membacakan pengantar...";
+        };
+        utter.onend = () => stopSpeech();
+        utter.onerror = () => stopSpeech();
+        window.speechSynthesis.speak(utter);
+      }
+
+      btnSpeak.addEventListener("click", toggleSpeech);
+
+      function selectMovement(g, updateUrl) {
+        const num = Number(g);
+        currentG = MOVEMENTS[num] ? num : 1;
+        stopSpeech();
+        const data = MOVEMENTS[currentG];
+        elKicker.textContent = data.kicker;
+        elTitle.textContent = data.title;
+        elEpi.textContent = data.epi;
+        elScript.textContent = data.script;
+        elDoaLabel.textContent = data.doaLabel;
+        elDoaLatin.textContent = data.doaLatin;
+        elDoaArti.textContent = data.doaArti;
+
+        elWhispers.innerHTML = "";
+        data.whispers.forEach(w => {
+          const li = document.createElement("li");
+          li.className = "whisper-item";
+          li.innerHTML = `<div class="whisper-bab"></div><div class="whisper-text"></div>`;
+          li.querySelector(".whisper-bab").textContent = w.bab;
+          li.querySelector(".whisper-text").textContent = w.text;
+          elWhispers.appendChild(li);
+        });
+
+        tabs.forEach(btn => {
+          btn.classList.toggle("active", Number(btn.dataset.g) === currentG);
+        });
+
+        if (updateUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          url.searchParams.set("g", String(currentG));
+          window.history.replaceState({}, "", url.toString());
+        }
+      }
+
+      tabs.forEach(btn => {
+        btn.addEventListener("click", () => selectMovement(btn.dataset.g, true));
+      });
+
+      // 3-Minute Pause Timer
+      const timerDisplay = document.getElementById("timerDisplay");
+      const btnTimer = document.getElementById("btnTimer");
+      let secondsLeft = 180;
+      let timerId = null;
+
+      function renderTimer() {
+        const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+        const s = String(secondsLeft % 60).padStart(2, "0");
+        timerDisplay.textContent = `${m}:${s}`;
+      }
+
+      btnTimer.addEventListener("click", () => {
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+          btnTimer.textContent = "Lanjut";
+          return;
+        }
+        if (secondsLeft <= 0) secondsLeft = 180;
+        btnTimer.textContent = "Jeda";
+        timerId = setInterval(() => {
+          secondsLeft -= 1;
+          renderTimer();
+          if (secondsLeft <= 0) {
+            clearInterval(timerId);
+            timerId = null;
+            btnTimer.textContent = "Ulang";
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (AudioContextClass) {
+              if (!audioCtx) audioCtx = new AudioContextClass();
+              playSoftNote(523.25);
+            }
+          }
+        }, 1000);
+      });
+
+      // 7-Night Family Journal (localStorage)
+      const STORAGE_KEY = "al_muttaqin_lentera_jurnal_v1";
+      const nightPills = document.getElementById("nightPills");
+      const journalText = document.getElementById("journalText");
+      const saveNote = document.getElementById("saveNote");
+      let activeNight = 1;
+
+      function loadStore() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function saveStore(obj) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
+        } catch (e) {}
+      }
+
+      function renderNights() {
+        const store = loadStore();
+        nightPills.innerHTML = "";
+        for (let n = 1; n <= 7; n++) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "night-btn" + (n === activeNight ? " active" : "") + (store[n] ? " filled" : "");
+          b.textContent = `Malam ${n}`;
+          b.addEventListener("click", () => {
+            activeNight = n;
+            journalText.value = store[n] || "";
+            saveNote.textContent = "";
+            renderNights();
+          });
+          nightPills.appendChild(b);
+        }
+      }
+
+      document.getElementById("btnSaveJournal").addEventListener("click", () => {
+        const store = loadStore();
+        store[activeNight] = journalText.value.trim();
+        saveStore(store);
+        renderNights();
+        saveNote.textContent = `Catatan Malam ${activeNight} tersimpan aman di perangkat Anda.`;
+      });
+
+      document.getElementById("btnCopyJournal").addEventListener("click", () => {
+        const txt = journalText.value.trim();
+        if (!txt) {
+          saveNote.textContent = "Tuliskan catatan singkat terlebih dahulu sebelum menyalin.";
+          return;
+        }
+        const shareMsg = `Lentera Dialog Malam (Malam ${activeNight} • Gerakan ${currentG}):\n"${txt}"\n— Buku 500+ Tanya Jawab Orang Tua & Anak`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareMsg).then(() => {
+            saveNote.textContent = "Catatan berhasil disalin — siap ditempel ke WhatsApp pasangan.";
+          });
+        } else {
+          saveNote.textContent = shareMsg;
+        }
+      });
+
+      // Initialize from ?g=1..4
+      const params = new URLSearchParams(window.location.search);
+      selectMovement(params.get("g") || 1, false);
+      const initStore = loadStore();
+      journalText.value = initStore[1] || "";
+      renderNights();
+    })();
+  </script>
+</body>
+</html>

@@ -69,6 +69,8 @@
     margin-top: 12px;
   }
   audio { width: 100%; margin-top: 8px; height: 42px; }
+  .temporal-bar { font-size: 13px; color: var(--emerald); background: var(--emerald-soft); border-left: 3.5px solid var(--gold); padding: 8px 12px; border-radius: 8px; margin-top: 12px; font-weight: 600; }
+  @media (max-width: 480px) { .wrap { padding: 16px 12px 48px; } .hero, .card { padding: 16px 14px; } .zbtn, .btn { padding: 10px 12px; min-height: 44px; } }
   .nav-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
   .nav-pills a {
     text-decoration: none; font-size: 13px; font-weight: 600;
@@ -121,6 +123,7 @@
     <span class="badge">Portal Lintas-Indra 2 • Buku Kolaborasi Al-Muttaqin × Al-Jairy</span>
     <h1>Metronom Harokat & Disiplin Tempo Tilawah</h1>
     <p class="sub">Latih kestabilan 2, 4, 5, hingga 6 harakat dengan ketukan visual & suara presisi dalam tempo Tahqiq, Tadwir, maupun Hadr.</p>
+    <div class="temporal-bar" id="temporalGreet"></div>
     <div class="nav-pills">
       <a href="tahsin-makhraj.html">1. Suara & Makhraj</a>
       <a class="active" href="tahsin-ritme-mad.html">2. Metronom Harokat</a>
@@ -235,6 +238,18 @@ function setBpm(v, el) {
   el.classList.add('active');
   if (timer) { togglePlay(); togglePlay(); }
 }
+
+
+(function setTemporalGreeting() {
+  const h = new Date().getHours();
+  let msg = "Waktu tenang untuk merawat lisan bersama Al-Qur'an.";
+  if (h >= 4 && h < 11) msg = "Selamat Pagi — waktu paling jernih untuk melatih makhraj & talaqqi.";
+  else if (h >= 11 && h < 15) msg = "Selamat Siang — jeda sejenak menenangkan napas dan menyapa Kalamullah.";
+  else if (h >= 15 && h < 18) msg = "Selamat Sore — saat hangat mengulang bacaan sebelum Maghrib.";
+  else msg = "Selamat Malam — hening malam adalah sahabat terbaik bagi tartil Al-Qur'an.";
+  const el = document.getElementById('temporalGreet');
+  if (el) el.textContent = msg;
+})();
 
 renderBeads();
 </script>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kartu Mutaba'ah Talaqqi & Sertifikat PNG — Tahsin Al-Muttaqin × Al-Jairy</title>
+<style>
+
+  :root {
+    --bg: #FAF6EE;
+    --paper: #FFFFFF;
+    --emerald: #0D4A2E;
+    --emerald-soft: #E9F3EE;
+    --sapphire: #143A6B;
+    --sapphire-soft: #EAF0F8;
+    --gold: #B8862D;
+    --gold-soft: #FBF4E4;
+    --ink: #1C2420;
+    --muted: #52615A;
+    --border: #DDD4C1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 28px 18px 64px; }
+  .hero {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F5EFE2 100%);
+    border: 1.5px solid var(--border);
+    border-top: 5px solid var(--emerald);
+    border-radius: 16px;
+    padding: 28px 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 10px 28px rgba(13,74,46,0.06);
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--emerald); background: var(--emerald-soft);
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 12px;
+  }
+  h1 {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(24px, 4vw, 34px); line-height: 1.2;
+    color: var(--emerald); margin: 0 0 8px;
+  }
+  .sub { color: var(--muted); font-size: 15px; margin: 0; }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 16px rgba(20,58,107,0.04);
+  }
+  .card h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px; color: var(--sapphire); margin: 0 0 10px;
+  }
+  .audio-box {
+    background: var(--gold-soft);
+    border: 1.5px solid #E2C992;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-top: 12px;
+  }
+  audio { width: 100%; margin-top: 8px; height: 42px; }
+  .nav-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .nav-pills a {
+    text-decoration: none; font-size: 13px; font-weight: 600;
+    color: var(--sapphire); background: var(--sapphire-soft);
+    padding: 7px 14px; border-radius: 999px; border: 1px solid #C9D8EC;
+  }
+  .nav-pills a.active { background: var(--emerald); color: #FFF; border-color: var(--emerald); }
+  .arab {
+    font-family: 'Noto Naskh Arabic', 'Amiri', 'Traditional Arabic', serif;
+    direction: rtl; unicode-bidi: isolate;
+  }
+  footer {
+    text-align: center; font-size: 12.5px; color: var(--muted);
+    margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border);
+  }
+
+  .field-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  label { display: block; font-size: 12.5px; font-weight: 700; color: var(--sapphire); margin-bottom: 4px; }
+  input[type=text], textarea {
+    width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: 10px;
+    font-family: inherit; font-size: 14px; background: var(--bg); color: var(--ink);
+  }
+  .chk-list { display: grid; gap: 8px; margin: 12px 0; }
+  .chk-item {
+    display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+  }
+  .chk-item input { width: 18px; height: 18px; accent-color: var(--emerald); }
+  .prog-bar { height: 12px; background: #EAE2D2; border-radius: 999px; overflow: hidden; margin: 10px 0 16px; }
+  .prog-fill { height: 100%; background: linear-gradient(90deg, var(--emerald), var(--gold)); width: 0%; transition: width 0.25s; }
+  .action-btn {
+    background: var(--emerald); color: #FFF; border: none; padding: 12px 22px;
+    border-radius: 10px; font-weight: 700; font-size: 14.5px; cursor: pointer;
+  }
+  canvas { max-width: 100%; border-radius: 12px; border: 1.5px solid var(--border); margin-top: 16px; display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="badge">Portal Lintas-Indra 3 • Buku Kolaborasi Al-Muttaqin × Al-Jairy</span>
+    <h1>Kartu Mutaba'ah Talaqqi & Apresiasi Kemandirian</h1>
+    <p class="sub">Rekam capaian belajar 4 Gerakan Tahsin langsung di perangkat Anda (tersimpan otomatis) dan unduh Kartu Capaian PNG siap simpan atau kirim ke guru talaqqi.</p>
+    <div class="nav-pills">
+      <a href="tahsin-makhraj.html">1. Suara & Makhraj</a>
+      <a href="tahsin-ritme-mad.html">2. Metronom Harokat</a>
+      <a class="active" href="tahsin-mutabaah.html">3. Mutaba'ah & Sertifikat</a>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>Identitas Pembelajar & Guru Talaqqi</h2>
+    <div class="field-grid">
+      <div><label>Nama Pembelajar / Santri</label><input id="nama" type="text" placeholder="Contoh: Ahmad / Ummu Zaid" oninput="saveState()"></div>
+      <div><label>Nama Guru / Musyrif Talaqqi</label><input id="guru" type="text" placeholder="Contoh: Ustadz / Ustadzah ..." oninput="saveState()"></div>
+    </div>
+    <div><label>Catatan Koreksi Terpenting dari Guru (Makhraj / Mad / Ghunnah)</label><textarea id="catatan" rows="2" placeholder="Contoh: Jaga ketebalan huruf Dhad & konsisten 4 harakat pada Mad Wajib..." oninput="saveState()"></textarea></div>
+  </section>
+
+  <section class="card">
+    <h2>Checklist Penguasaan 4 Gerakan Tahsin (<span id="pct">0%</span>)</h2>
+    <div class="prog-bar"><div class="prog-fill" id="progFill"></div></div>
+    <div class="chk-list" id="chkList"></div>
+    <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+      <button class="action-btn" onclick="renderCard(true)">Buat & Unduh Kartu Capaian PNG</button>
+    </div>
+    <canvas id="certCanvas" width="1200" height="800"></canvas>
+  </section>
+
+  <footer>
+    <strong>Buku Kolaborasi Tahsin Al-Qur'an Dasar & Lanjutan</strong><br>
+    Majelis Ta'lim Al-Muttaqin × Yayasan Pontren Modern Al-Jairy • WA Resmi: 0851-7110-8518
+  </footer>
+</div>
+
+<script>
+const ITEMS = [
+  "Gerakan I — Napas diafragma, adab tilawah & 5 Zona Makharijul Huruf",
+  "Gerakan I — Ketepatan 6 huruf Al-Halq (tenggorokan) tanpa tertukar",
+  "Gerakan I — Ketepatan huruf lidah sulit (Dhad, 'Ain, Qaf, Tha', Ra')",
+  "Gerakan II — Shifatul Huruf utama (Hams-Jahr, Syiddah-Rakhawah, Qalqalah)",
+  "Gerakan II — Hukum Nun Sukun/Tanwin & Mim Sukun tanpa salah ghunnah",
+  "Gerakan III — Konsistensi Mad Thabi'i (2), Mad Wajib/Jaiz (4-5), Mad Lazim (6)",
+  "Gerakan III — Tafkhim & Tarqiq (Lam Jalalah & hukum Ra') serta Waqaf-Ibtida'",
+  "Gerakan IV — Talaqqi Lulus Surah Al-Fatihah, Al-Ikhlas, Al-Falaq, An-Nas"
+];
+const KEY = "tahsin_mutabaah_v1";
+
+function loadState() {
+  try { return JSON.parse(localStorage.getItem(KEY)) || { nama:"", guru:"", catatan:"", checks:[] }; }
+  catch { return { nama:"", guru:"", catatan:"", checks:[] }; }
+}
+
+function saveState() {
+  const checks = Array.from(document.querySelectorAll('.chk-item input')).map(c => c.checked);
+  const st = {
+    nama: document.getElementById('nama').value,
+    guru: document.getElementById('guru').value,
+    catatan: document.getElementById('catatan').value,
+    checks
+  };
+  localStorage.setItem(KEY, JSON.stringify(st));
+  updateProg(checks);
+}
+
+function updateProg(checks) {
+  const done = checks.filter(Boolean).length;
+  const pct = Math.round((done / ITEMS.length) * 100);
+  document.getElementById('pct').textContent = pct + "%";
+  document.getElementById('progFill').style.width = pct + "%";
+}
+
+function init() {
+  const st = loadState();
+  document.getElementById('nama').value = st.nama || "";
+  document.getElementById('guru').value = st.guru || "";
+  document.getElementById('catatan').value = st.catatan || "";
+  const list = document.getElementById('chkList');
+  list.innerHTML = ITEMS.map((t, i) => `
+    <label class="chk-item">
+      <input type="checkbox" ${st.checks[i] ? 'checked' : ''} onchange="saveState()">
+      <span style="font-size:14px;">${t}</span>
+    </label>
+  `).join('');
+  updateProg(st.checks || []);
+}
+
+function renderCard(download) {
+  const st = loadState();
+  const done = (st.checks || []).filter(Boolean).length;
+  const pct = Math.round((done / ITEMS.length) * 100);
+  const c = document.getElementById('certCanvas');
+  c.style.display = 'block';
+  const g = c.getContext('2d');
+  g.fillStyle = '#FAF6EE'; g.fillRect(0, 0, 1200, 800);
+  g.strokeStyle = '#0D4A2E'; g.lineWidth = 10; g.strokeRect(28, 28, 1144, 744);
+  g.strokeStyle = '#B8862D'; g.lineWidth = 3; g.strokeRect(46, 46, 1108, 708);
+
+  g.fillStyle = '#0D4A2E'; g.font = '700 22px sans-serif'; g.textAlign = 'center';
+  g.fillText("MAJELIS TA'LIM AL-MUTTAQIN  ×  YAYASAN PONTREN MODERN AL-JAIRY", 600, 115);
+
+  g.fillStyle = '#143A6B'; g.font = '700 44px Georgia, serif';
+  g.fillText("KARTU MUTABA'AH TAHSIN AL-QUR'AN", 600, 185);
+
+  g.fillStyle = '#B8862D'; g.fillRect(420, 210, 360, 4);
+
+  g.fillStyle = '#52615A'; g.font = '600 22px sans-serif';
+  g.fillText("Diberikan kepada pembelajar Al-Qur'an:", 600, 275);
+
+  g.fillStyle = '#0D4A2E'; g.font = '700 48px Georgia, serif';
+  g.fillText(st.nama || "Pembelajar Al-Qur'an", 600, 345);
+
+  g.fillStyle = '#1C2420'; g.font = '600 26px sans-serif';
+  g.fillText(`Capaian Penguasaan 4 Gerakan Tahsin: ${done} dari ${ITEMS.length} Modul (${pct}%)`, 600, 425);
+
+  g.fillStyle = '#E9F3EE'; g.fillRect(140, 468, 920, 110);
+  g.strokeStyle = '#0D4A2E'; g.lineWidth = 2; g.strokeRect(140, 468, 920, 110);
+  g.fillStyle = '#0D4A2E'; g.font = '700 20px sans-serif';
+  g.fillText("Catatan Guru Talaqqi:", 600, 505);
+  g.fillStyle = '#1C2420'; g.font = '400 21px sans-serif';
+  g.fillText((st.catatan || "Terus istiqamah menjaga makhraj, tempo mad, dan kehadiran hati.").slice(0, 82), 600, 545);
+
+  g.fillStyle = '#52615A'; g.font = '600 20px sans-serif';
+  g.fillText(`Guru Talaqqi: ${st.guru || "______________________"}   •   Tanggal: ${new Date().toLocaleDateString('id-ID')}`, 600, 650);
+
+  g.fillStyle = '#B8862D'; g.font = 'italic 20px Georgia, serif';
+  g.fillText('"Mengembalikan Suara Wahyu kepada Rumah Aslinya — Lisan Tertib, Hati Hadir"', 600, 712);
+
+  if (download) {
+    const a = document.createElement('a');
+    a.download = 'Kartu_Mutabaah_Tahsin_AlMuttaqin_AlJairy.png';
+    a.href = c.toDataURL('image/png');
+    a.click();
+  }
+}
+
+init();
+</script>
+</body>
+</html>

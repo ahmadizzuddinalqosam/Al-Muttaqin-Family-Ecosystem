@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only" />
-  <title>Lentera Dialog Malam — Pendamping Suara Buku 500+ Tanya Jawab Orang Tua &amp; Anak</title>
-  <meta name="description" content="Portal lintas-indra pendamping buku 500+ Tanya Jawab Orang Tua &amp; Anak (510 Topik) — Suara Pengantar Malam, Jeda 3 Menit, dan Jurnal 7 Malam Keluarga." />
+  <title>Lentera Dialog Malam — Pendamping Lintas-Indra Buku 500+ Tanya Jawab Orang Tua &amp; Anak</title>
+  <meta name="description" content="Portal lintas-indra pendamping buku 500+ Tanya Jawab Orang Tua &amp; Anak (510 Topik) — Suara Pengantar Malam, Jeda 3 Menit, Jurnal 7 Malam, dan Kartu Kenangan Keluarga." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -25,6 +25,12 @@
       --rule: #E4DDD0;
     }
 
+    /* Jiwa 1: Arsitektur Waktu & Napas (4 Palet Terang Alami — 100% Zero Dark Mode) */
+    body[data-time="pagi"]  { --alabaster: #FDFCF8; --ivory: #F6F1E6; --mint-mist: #EDF5F0; }
+    body[data-time="siang"] { --alabaster: #FBF9F4; --ivory: #F4EDE0; --mint-mist: #EEF4F0; }
+    body[data-time="senja"] { --alabaster: #FAF5EB; --ivory: #F2E8D5; --mint-mist: #EFEFE6; }
+    body[data-time="malam"] { --alabaster: #F7F1E3; --ivory: #EFE5D0; --mint-mist: #EDF1E8; }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     html, body {
@@ -34,6 +40,7 @@
       line-height: 1.62;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
+      transition: background-color 0.4s ease;
     }
 
     .shell {
@@ -52,6 +59,23 @@
       margin-bottom: 18px;
       position: relative;
       overflow: hidden;
+    }
+
+    .time-greeting {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-accent);
+      background: var(--mint-mist);
+      border: 1px solid #C8DDD0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
     }
 
     .masthead-kicker {
@@ -81,8 +105,8 @@
 
     .offline-pill {
       display: inline-block;
-      background: var(--mint-mist);
-      border: 1px solid #C8DDD0;
+      background: var(--paper);
+      border: 1px solid var(--gold-soft);
       color: var(--ink-main);
       font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
       font-size: 11.5px;
@@ -155,7 +179,7 @@
       color: var(--ink-main);
     }
 
-    /* Main Movement Card */
+    /* Main Cards */
     .card {
       background: var(--paper);
       border: 1px solid var(--rule);
@@ -393,7 +417,7 @@
       color: var(--body-ink);
     }
 
-    /* 7-Night Family Journal */
+    /* 7-Night Family Journal & Co-Authorship Card */
     .night-pills {
       display: flex;
       gap: 6px;
@@ -429,6 +453,18 @@
       background: var(--ivory);
     }
 
+    .field-input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-soft);
+      background: var(--alabaster);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 13.5px;
+      color: var(--body-ink);
+      margin-bottom: 8px;
+    }
+
     .journal-input {
       width: 100%;
       min-height: 88px;
@@ -443,6 +479,7 @@
       margin-bottom: 10px;
     }
 
+    .field-input:focus,
     .journal-input:focus {
       outline: 2px solid var(--ink-main);
       outline-offset: 1px;
@@ -456,10 +493,59 @@
       min-height: 18px;
     }
 
+    /* Jiwa 3: Hidden Craft — Piagam Rahasia Penuntas */
+    .secret-seal {
+      display: none;
+      margin-top: 14px;
+      background: linear-gradient(150deg, var(--paper) 0%, var(--ivory) 100%);
+      border: 1px solid var(--gold);
+      border-left: 4px solid var(--ink-main);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .secret-seal.unlocked { display: block; }
+
+    .secret-seal-kicker {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .secret-seal h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink-main);
+      margin-bottom: 6px;
+    }
+
+    .secret-seal p {
+      font-size: 13.5px;
+      font-style: italic;
+      color: var(--body-ink);
+    }
+
+    .moon-track {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+    }
+
     /* Footer */
     .footer {
       text-align: center;
-      padding-top: 12px;
+      padding-top: 14px;
       border-top: 1px solid var(--rule);
       font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
       font-size: 11.5px;
@@ -470,12 +556,13 @@
     .footer strong { color: var(--ink-main); }
   </style>
 </head>
-<body>
+<body data-time="malam">
   <main class="shell">
     <header class="masthead">
+      <div class="time-greeting" id="timeGreeting">Lentera Malam &bull; Cahaya Tenang</div>
       <div class="masthead-kicker">Portal Lintas-Indra &bull; Pustaka Keluarga Al-Muttaqin</div>
       <h1>Lentera Dialog Malam</h1>
-      <p>Pendamping suara pengantar, jeda hening 3 menit, dan catatan pertanyaan ananda untuk buku <strong>500+ Tanya Jawab Orang Tua &amp; Anak</strong>.</p>
+      <p>Pendamping suara pengantar, jeda hening 3 menit, jurnal 7 malam, dan kartu kenangan untuk buku <strong>500+ Tanya Jawab Orang Tua &amp; Anak</strong>.</p>
       <span class="offline-pill">100% Buku Utuh Tanpa HP &bull; Bebas Iklan &bull; Privat di Perangkat Anda</span>
     </header>
 
@@ -526,20 +613,30 @@
     </section>
 
     <section class="card">
-      <div class="card-kicker">Catatan Privat Keluarga (Tersimpan Lokal di HP)</div>
-      <h2 class="card-title" style="font-size:24px; margin-bottom:6px;">Jurnal 7 Malam Dialog</h2>
-      <p style="font-size:13.5px; color:var(--muted); margin-bottom:12px;">Catat satu pertanyaan paling jujur atau menggemaskan dari ananda malam ini agar tidak terlupa.</p>
+      <div class="card-kicker">Selesai Bersama Pembaca &bull; Privat di Perangkat Anda</div>
+      <h2 class="card-title" style="font-size:24px; margin-bottom:6px;">Jurnal 7 Malam &amp; Kartu Kenangan</h2>
+      <p style="font-size:13.5px; color:var(--muted); margin-bottom:12px;">Catat pertanyaan paling jujur dari ananda malam ini, lalu simpan atau unduh sebagai kartu kenangan PNG siap kirim.</p>
 
       <div class="night-pills" id="nightPills"></div>
+      <input class="field-input" id="childName" type="text" maxlength="48" placeholder="Nama Ananda / Keluarga (opsional, mis. Kakak Aisyah)" />
       <textarea class="journal-input" id="journalText" placeholder="Contoh: Malam ini Kakak bertanya, 'Abi, kalau malaikat mencatat kebaikan, apakah senyum ke adik juga dicatat?'"></textarea>
       <div class="btn-row">
-        <button class="btn btn-primary" id="btnSaveJournal" type="button">Simpan Catatan Malam</button>
-        <button class="btn btn-secondary" id="btnCopyJournal" type="button">Salin untuk Pasangan</button>
+        <button class="btn btn-primary" id="btnSaveJournal" type="button">Simpan Catatan</button>
+        <button class="btn btn-secondary" id="btnDownloadCard" type="button">Unduh Kartu PNG</button>
+        <button class="btn btn-secondary" id="btnCopyJournal" type="button">Salin Teks</button>
       </div>
       <div class="save-note" id="saveNote"></div>
+
+      <!-- Jiwa 3: Hidden Craft — Terbuka otomatis saat 4 Gerakan dikunjungi atau 7 Malam terisi -->
+      <div class="secret-seal" id="secretSeal" aria-live="polite">
+        <div class="secret-seal-kicker">Catatan Rahasia Penuntas &bull; Purnama 12/12</div>
+        <h4>Piagam Lentera Keluarga</h4>
+        <p>&ldquo;Terima kasih telah meluangkan waktu tanpa tergesa untuk menemani rasa ingin tahu ananda. Kelak saat mereka dewasa, bukan banyaknya mainan yang paling mereka ingat, melainkan hangatnya suara Abi dan Umi yang menjawab pertanyaan kecil mereka sebelum lampu kamar dipadamkan.&rdquo; &mdash; Ahmad Izzuddin Al Qosam, S.H.</p>
+      </div>
     </section>
 
     <footer class="footer">
+      <div class="moon-track" id="moonTrack" title="Jejak Gerakan Lentera"></div>
       <div><strong>500+ Tanya Jawab Orang Tua &amp; Anak: Wawasan Islami Bergambar</strong></div>
       <div>Karya Ahmad Izzuddin Al Qosam, S.H. &bull; Majelis Ta'lim Al-Muttaqin Press</div>
       <div>Seluruh 510 dialog &amp; 28 lukisan cat air tersedia utuh di dalam buku cetak.</div>
@@ -548,6 +645,23 @@
 
   <script>
     (function () {
+      // Jiwa 1: Arsitektur Waktu & Napas — adaptasi halus mengikuti jam nyata (100% Zero Dark Mode)
+      const hr = new Date().getHours();
+      const elGreet = document.getElementById("timeGreeting");
+      if (hr >= 4 && hr < 11) {
+        document.body.dataset.time = "pagi";
+        elGreet.textContent = "Cahaya Pagi • Selamat Pagi, Abi & Umi";
+      } else if (hr >= 11 && hr < 15) {
+        document.body.dataset.time = "siang";
+        elGreet.textContent = "Teduh Siang • Ruang Rehat Keluarga";
+      } else if (hr >= 15 && hr < 18) {
+        document.body.dataset.time = "senja";
+        elGreet.textContent = "Hangat Senja • Menyambut Cerita Pulang";
+      } else {
+        document.body.dataset.time = "malam";
+        elGreet.textContent = "Lentera Malam • Ruang Hening Sebelum Tidur";
+      }
+
       const MOVEMENTS = {
         1: {
           kicker: "BAGIAN I  •  GERAKAN PERTAMA (BAB 01–03)",
@@ -617,12 +731,37 @@
       const elAudioStatus = document.getElementById("audioStatus");
       const btnSpeak = document.getElementById("btnSpeak");
       const btnChime = document.getElementById("btnChime");
+      const secretSeal = document.getElementById("secretSeal");
+      const moonTrack = document.getElementById("moonTrack");
       const tabs = Array.from(document.querySelectorAll(".m-tab"));
 
       let currentG = 1;
       let isSpeaking = false;
+      const VISIT_KEY = "al_muttaqin_lentera_visited_v1";
 
-      // Ambient Web Audio API Soft Pentatonic Chime (zero external files)
+      function loadVisited() {
+        try { return JSON.parse(localStorage.getItem(VISIT_KEY) || "[]"); } catch (e) { return []; }
+      }
+      function markVisited(g) {
+        const set = new Set(loadVisited());
+        set.add(g);
+        const arr = Array.from(set);
+        try { localStorage.setItem(VISIT_KEY, JSON.stringify(arr)); } catch (e) {}
+        return arr;
+      }
+
+      function updateHiddenCraft() {
+        const visited = loadVisited();
+        const store = loadStore();
+        const filledNights = [1, 2, 3, 4, 5, 6, 7].filter(n => (store[n] || "").trim().length > 0).length;
+        const symbols = [1, 2, 3, 4].map(i => visited.includes(i) ? "◆" : "◇").join("  ");
+        moonTrack.textContent = `FASE LENTERA  ${symbols}  (${visited.length}/4 GERAKAN • ${filledNights}/7 MALAM)`;
+        if (visited.length >= 4 || filledNights >= 7) {
+          secretSeal.classList.add("unlocked");
+        }
+      }
+
+      // Ambient Web Audio API Soft Pentatonic Chime
       let audioCtx = null;
       let chimeInterval = null;
       let chimeOn = false;
@@ -712,6 +851,7 @@
         const num = Number(g);
         currentG = MOVEMENTS[num] ? num : 1;
         stopSpeech();
+        markVisited(currentG);
         const data = MOVEMENTS[currentG];
         elKicker.textContent = data.kicker;
         elTitle.textContent = data.title;
@@ -740,6 +880,7 @@
           url.searchParams.set("g", String(currentG));
           window.history.replaceState({}, "", url.toString());
         }
+        updateHiddenCraft();
       }
 
       tabs.forEach(btn => {
@@ -783,25 +924,19 @@
         }, 1000);
       });
 
-      // 7-Night Family Journal (localStorage)
+      // 7-Night Family Journal (localStorage) + Co-Authorship PNG Card
       const STORAGE_KEY = "al_muttaqin_lentera_jurnal_v1";
       const nightPills = document.getElementById("nightPills");
+      const childName = document.getElementById("childName");
       const journalText = document.getElementById("journalText");
       const saveNote = document.getElementById("saveNote");
       let activeNight = 1;
 
       function loadStore() {
-        try {
-          return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-        } catch (e) {
-          return {};
-        }
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (e) { return {}; }
       }
-
       function saveStore(obj) {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
-        } catch (e) {}
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(obj)); } catch (e) {}
       }
 
       function renderNights() {
@@ -825,8 +960,10 @@
       document.getElementById("btnSaveJournal").addEventListener("click", () => {
         const store = loadStore();
         store[activeNight] = journalText.value.trim();
+        store._child = childName.value.trim();
         saveStore(store);
         renderNights();
+        updateHiddenCraft();
         saveNote.textContent = `Catatan Malam ${activeNight} tersimpan aman di perangkat Anda.`;
       });
 
@@ -836,7 +973,8 @@
           saveNote.textContent = "Tuliskan catatan singkat terlebih dahulu sebelum menyalin.";
           return;
         }
-        const shareMsg = `Lentera Dialog Malam (Malam ${activeNight} • Gerakan ${currentG}):\n"${txt}"\n— Buku 500+ Tanya Jawab Orang Tua & Anak`;
+        const who = childName.value.trim() ? ` (${childName.value.trim()})` : "";
+        const shareMsg = `Lentera Dialog Malam — Malam ${activeNight}${who}:\n"${txt}"\n— Buku 500+ Tanya Jawab Orang Tua & Anak`;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(shareMsg).then(() => {
             saveNote.textContent = "Catatan berhasil disalin — siap ditempel ke WhatsApp pasangan.";
@@ -846,12 +984,106 @@
         }
       });
 
+      // Jiwa 2: Co-Authorship — Render Kartu Kenangan PNG (1080x1350, 100% Zero Dark Mode) secara lokal
+      function wrapCanvasText(ctx, text, maxW) {
+        const words = text.split(/\s+/);
+        const lines = [];
+        let line = "";
+        for (const w of words) {
+          const test = line ? line + " " + w : w;
+          if (ctx.measureText(test).width > maxW && line) {
+            lines.push(line);
+            line = w;
+          } else {
+            line = test;
+          }
+        }
+        if (line) lines.push(line);
+        return lines;
+      }
+
+      document.getElementById("btnDownloadCard").addEventListener("click", () => {
+        const txt = journalText.value.trim();
+        if (!txt) {
+          saveNote.textContent = "Tuliskan pertanyaan atau refleksi ananda terlebih dahulu untuk membuat kartu PNG.";
+          return;
+        }
+        const who = childName.value.trim() || "Keluarga Muslim";
+        const canvas = document.createElement("canvas");
+        canvas.width = 1080;
+        canvas.height = 1350;
+        const ctx = canvas.getContext("2d");
+
+        // Archival daylight parchment background
+        const grad = ctx.createLinearGradient(0, 0, 1080, 1350);
+        grad.addColorStop(0, "#FBF9F4");
+        grad.addColorStop(1, "#F3EBDC");
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, 1080, 1350);
+
+        // Top emerald & bottom gold archival bars
+        ctx.fillStyle = "#0A3622";
+        ctx.fillRect(0, 0, 1080, 24);
+        ctx.fillStyle = "#9E7220";
+        ctx.fillRect(0, 1326, 1080, 24);
+
+        // Inner fine gold frame
+        ctx.strokeStyle = "#D4BC8B";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(72, 84, 936, 1182);
+
+        // Kicker
+        ctx.fillStyle = "#9E7220";
+        ctx.font = "700 26px 'Plus Jakarta Sans', sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(`LENTERA DIALOG MALAM  •  MALAM KE-${activeNight}`, 540, 195);
+
+        // Divider
+        ctx.strokeStyle = "#DCCAA4";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(320, 228);
+        ctx.lineTo(760, 228);
+        ctx.stroke();
+
+        // Sculptural quote mark
+        ctx.fillStyle = "#DCCAA4";
+        ctx.font = "700 130px Georgia, serif";
+        ctx.fillText("“", 540, 390);
+
+        // Quote text
+        ctx.fillStyle = "#0A3622";
+        ctx.font = "italic 600 44px Georgia, serif";
+        const lines = wrapCanvasText(ctx, txt, 760).slice(0, 9);
+        const startY = 480 + Math.max(0, (5 - lines.length) * 28);
+        lines.forEach((ln, idx) => {
+          ctx.fillText(ln, 540, startY + idx * 66);
+        });
+
+        // Attribution
+        ctx.fillStyle = "#9E7220";
+        ctx.font = "700 28px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText(`— Catatan Hati ${who}`, 540, 1085);
+
+        // Footer book reference
+        ctx.fillStyle = "#56605A";
+        ctx.font = "500 22px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("500+ Tanya Jawab Orang Tua & Anak • Majelis Ta'lim Al-Muttaqin", 540, 1185);
+
+        const link = document.createElement("a");
+        link.download = `lentera-dialog-malam-${activeNight}.png`;
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+        saveNote.textContent = "Kartu Kenangan PNG (1080×1350) berhasil diunduh ke perangkat Anda.";
+      });
+
       // Initialize from ?g=1..4
       const params = new URLSearchParams(window.location.search);
-      selectMovement(params.get("g") || 1, false);
       const initStore = loadStore();
+      childName.value = initStore._child || "";
       journalText.value = initStore[1] || "";
       renderNights();
+      selectMovement(params.get("g") || 1, false);
     })();
   </script>
 </body>

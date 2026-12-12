@@ -42,6 +42,7 @@ body {
   color: var(--charcoal);
   line-height: 1.75;
   font-size: 16px;
+  overflow-x: clip;
 }
 a { color: var(--emerald); text-decoration: none; transition: color .2s ease; }
 a:hover { color: var(--emerald-dark); }
@@ -261,6 +262,19 @@ footer {
   text-align: center;
 }
 footer a { color: #F2D28B; }
+
+#mk-art-prog { position:fixed; top:0; left:0; height:3px; width:0%; background:linear-gradient(90deg,#125A3E,#D4A037); z-index:999; transition:width .1s linear; }
+body[data-time="pagi"] { background-color:#FCF9F1; }
+body[data-time="siang"] { background-color:#F8F5EB; }
+body[data-time="sore"] { background-color:#F5F0E3; }
+body[data-time="malam"] { background-color:#F2ECDC; }
+.mk-art-prac { background:#E9F2EE; border:1px solid #C4DBD0; border-radius:14px; padding:20px; margin-top:22px; }
+.mk-art-prac h3 { margin-top:0; color:#0C3F2B; }
+.mk-art-chk { display:flex; align-items:center; gap:10px; margin:8px 0; cursor:pointer; font-size:0.93rem; }
+.mk-art-chk input { width:18px; height:18px; accent-color:#125A3E; }
+.mk-art-secret { margin-top:16px; padding:12px 16px; border:1px dashed #D4A037; border-radius:10px; background:#FFFFFF; font-size:0.86rem; opacity:0; transition:opacity .4s ease; }
+.mk-art-secret.revealed { opacity:1; }
+
 @media (max-width: 600px) {
   .content-card { padding: 22px 18px; }
   .arabic { font-size: 1.45rem; }
@@ -270,6 +284,7 @@ footer a { color: #F2D28B; }
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mulai usia berapa anak sebaiknya dikenalkan adab ke musholla?", "acceptedAnswer": {"@type": "Answer", "text": "Sejak usia dini (3–4 tahun) anak sudah bisa diajak mengenal suasana musholla dengan suasana hangat, sambil perlahan diajarkan adab menjaga ketenangan."}}, {"@type": "Question", "name": "Apakah Game Edukasi Al Muttaqin Kids gratis dan aman dari iklan?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, seluruh 4 game edukasi Al Muttaqin Kids (V1 hingga V4) 100% gratis, tanpa iklan pihak ketiga, dan dirancang khusus ramah anak."}}, {"@type": "Question", "name": "Bagaimana cara mendaftarkan anak ke kelas ngaji Al Muttaqin Kids?", "acceptedAnswer": {"@type": "Answer", "text": "Orang tua dapat melihat detail program di Portal Al Muttaqin Kids atau menghubungi langsung WhatsApp pengurus di 0851-7110-8518."}}]}</script>
 </head>
 <body>
+  <div id="mk-art-prog" aria-hidden="true"></div>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand-link" href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">
@@ -332,6 +347,19 @@ footer a { color: #F2D28B; }
 <div class="faq-item"><div class="faq-q">Bagaimana cara mendaftarkan anak ke kelas ngaji Al Muttaqin Kids?</div><p style="margin-bottom:0">Orang tua dapat melihat detail program di Portal Al Muttaqin Kids atau menghubungi langsung WhatsApp pengurus di 0851-7110-8518.</p></div>
     </section>
 
+
+    <section class="mk-art-prac" aria-label="Praktik Mandiri Pembaca">
+      <h3>Langkah Praktik Hari Ini (Tersimpan Otomatis di Perangkat)</h3>
+      <label class="mk-art-chk"><input type="checkbox" class="mk-ac" data-i="0"><span>Saya sudah membaca panduan ini sampai tuntas dengan tenang</span></label>
+      <label class="mk-art-chk"><input type="checkbox" class="mk-ac" data-i="1"><span>Saya berniat mempraktikkan atau mengajarkannya kepada keluarga hari ini</span></label>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+        <button type="button" id="mk-art-chime" onclick="mkArtChime()" style="background:#125A3E;color:#FFF;border:none;padding:9px 14px;border-radius:8px;font-weight:700;font-size:0.84rem;cursor:pointer;">Putar Nada Fokus Baca</button>
+        <a href="daftar-ngaji.html" style="background:#FFFFFF;color:#125A3E;border:1px solid #125A3E;padding:8px 14px;border-radius:8px;font-weight:700;font-size:0.84rem;">Daftar Ngaji 5 Pilar</a>
+        <a href="tawaquf-akbar-2027.html" style="background:#FBF5E6;color:#8C6414;border:1px solid #EBD7A7;padding:8px 14px;border-radius:8px;font-weight:700;font-size:0.84rem;">Tawaquf Akbar 2027</a>
+      </div>
+      <div id="mk-art-secret" class="mk-art-secret"><strong>Catatan Penutup (100% Terbaca):</strong> Ilmu yang sedikit namun diamalkan setiap hari jauh lebih berkah daripada puluhan halaman yang hanya berhenti di layar.</div>
+    </section>
+
     <section class="cta-box">
       <h2>Ajak Buah Hati Belajar & Bermain di Al Muttaqin Kids</h2>
       <p>Temukan 4 game edukasi Islami bebas iklan, video kegiatan ngaji asli, serta info pendaftaran TPA/Diniyah Musholla Al-Muttaqin.</p>
@@ -360,5 +388,33 @@ footer a { color: #F2D28B; }
       <a href="https://wa.me/6285171108518" target="_blank" rel="noopener">WhatsApp Pengurus (0851-7110-8518)</a>
     </p>
   </footer>
+<script>
+(function(){
+  var h=new Date().getHours();
+  document.body.setAttribute('data-time', h<11?'pagi':h<15?'siang':h<18?'sore':'malam');
+  var slug = location.pathname.split('/').pop() || 'artikel';
+  document.querySelectorAll('.mk-ac').forEach(function(el){
+    var k='mk_art_'+slug+'_'+el.getAttribute('data-i');
+    if(localStorage.getItem(k)==='1') el.checked=true;
+    el.addEventListener('change', function(){ localStorage.setItem(k, el.checked?'1':'0'); });
+  });
+  window.addEventListener('scroll', function(){
+    var d=document.documentElement;
+    var pct=Math.min(100, Math.round((window.scrollY/Math.max(1,d.scrollHeight-window.innerHeight))*100));
+    var b=document.getElementById('mk-art-prog'); if(b) b.style.width=pct+'%';
+    var s=document.getElementById('mk-art-secret'); if(s && pct>=88) s.classList.add('revealed');
+  }, {passive:true});
+  var tm=null, ctx=null;
+  window.mkArtChime=function(){
+    var btn=document.getElementById('mk-art-chime');
+    if(tm){ clearInterval(tm); tm=null; if(btn) btn.textContent='Putar Nada Fokus Baca'; return; }
+    var Ctx=window.AudioContext||window.webkitAudioContext; if(!Ctx) return;
+    ctx=ctx||new Ctx();
+    function p(f){ var o=ctx.createOscillator(),g=ctx.createGain(); o.type='sine'; o.frequency.value=f; g.gain.setValueAtTime(0.035,ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+1.6); o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime+1.6); }
+    p(288); tm=setInterval(function(){ p(324); }, 4500);
+    if(btn) btn.textContent='Hentikan Nada Fokus';
+  };
+})();
+</script>
 </body>
 </html>

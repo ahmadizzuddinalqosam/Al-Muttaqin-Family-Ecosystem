@@ -379,6 +379,41 @@ body::after {
     opacity:0; transform:translateY(8px); transition:opacity .4s ease, transform .4s ease;
   }
   #mk-hidden-note.revealed { opacity:1; transform:translateY(0); }
+  .mk-kas-wrap {
+    max-width:1180px; margin:0 auto; padding:0 clamp(18px,4vw,48px) 42px;
+  }
+  .mk-kas-card {
+    background:#FAF8F3; border:1px solid rgba(15,38,29,0.18); border-radius:18px;
+    padding:clamp(22px,3.5vw,34px); display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,0.95fr);
+    gap:clamp(20px,3vw,34px); align-items:start;
+  }
+  .mk-kas-kicker {
+    display:inline-block; font-size:0.74rem; font-weight:700; letter-spacing:0.12em;
+    text-transform:uppercase; color:#8A6114; margin-bottom:8px;
+  }
+  .mk-kas-card h3 { font-family:'Fraunces',serif; font-size:clamp(1.4rem,2.4vw,1.8rem); color:#0F261D; margin-bottom:10px; line-height:1.2; }
+  .mk-kas-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+  .mk-kas-chip {
+    padding:9px 14px; min-height:42px; border-radius:999px; border:1px solid rgba(15,38,29,0.22);
+    background:#FFFFFF; color:#0F261D; font-size:0.82rem; font-weight:600; cursor:pointer;
+    transition:background-color .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .mk-kas-chip.active { background:#0F261D; color:#FFFFFF; border-color:#0F261D; }
+  .mk-kas-preview {
+    background:#FFFFFF; border:1px solid rgba(15,38,29,0.16); border-radius:14px; padding:20px;
+  }
+  .mk-kas-msg {
+    font-size:0.86rem; color:#23312B; line-height:1.6; background:#F4F1EA;
+    border:1px solid rgba(15,38,29,0.12); border-radius:10px; padding:12px 14px; margin:10px 0 16px;
+  }
+  .mk-kas-wa {
+    width:100%; display:inline-flex; align-items:center; justify-content:center;
+    padding:12px 18px; min-height:46px; border-radius:999px; background:#0F261D; color:#FFFFFF;
+    font-weight:700; font-size:0.86rem; text-decoration:none;
+  }
+  .mk-kas-wa:hover { background:#125A3E; }
+  .mk-kas-note { font-size:0.78rem; color:#4A544E; line-height:1.5; margin-top:10px; text-align:center; }
+  @media (max-width:780px) { .mk-kas-card { grid-template-columns:1fr; } }
   @media (max-width:480px) { .mk-sholat-grid { grid-template-columns:repeat(2,1fr); } }
 </style>
 
@@ -599,6 +634,32 @@ body::after {
   </div>
 </section>
 
+<section id="penyaluran-amanah" class="mk-kas-wrap" aria-label="Penyaluran Amanah 4 Kantong Kas">
+  <div class="mk-kas-card">
+    <div>
+      <span class="mk-kas-kicker">Transparansi 4 Kantong Kas · Konfirmasi via WhatsApp</span>
+      <h3>Salurkan Amanah dengan Akad yang Jelas</h3>
+      <p class="mk-sub" style="color:#36423C;line-height:1.65;margin-bottom:0;">
+        Demi menjaga keamanan dan ketertiban akad, penyaluran infaq dan donasi dikonfirmasi langsung melalui Pengurus/Bendahara Majelis via WhatsApp agar peruntukan kantong kas dan tanda terima tercatat rapi.
+      </p>
+      <div class="mk-kas-chips" id="mkKasChips" role="radiogroup" aria-label="Pilih Kantong Kas">
+        <button type="button" class="mk-kas-chip active" data-kas="Kantong 01 — Operasional &amp; Kemakmuran Musholla" data-desc="Listrik, air, kebersihan, dan kebutuhan rutin harian Musholla Al-Muttaqin.">01 · Operasional</button>
+        <button type="button" class="mk-kas-chip" data-kas="Kantong 02 — Pendidikan, TPA &amp; Beasiswa Santri" data-desc="Buku kurikuler, alat belajar, dan pembinaan santri Al Muttaqin Kids.">02 · Pendidikan &amp; TPA</button>
+        <button type="button" class="mk-kas-chip" data-kas="Kantong 03 — Sosial, Yatim &amp; Dhuafa Lingkungan" data-desc="Santunan rutin anak yatim dan bantuan warga dhuafa sekitar Rawa Buaya.">03 · Sosial &amp; Yatim</button>
+        <button type="button" class="mk-kas-chip" data-kas="Kantong 04 — Syiar &amp; Tawaquf Akbar 2027" data-desc="Konsumsi jamaah, perlengkapan acara, dan dokumentasi dakwah majelis.">04 · Syiar &amp; Tawaquf</button>
+      </div>
+    </div>
+    <div class="mk-kas-preview" aria-live="polite">
+      <div class="mk-kas-kicker" style="margin-bottom:4px;">PESAN KONFIRMASI AKAD</div>
+      <strong id="mkKasTitle" style="display:block;font-family:'Fraunces',serif;font-size:1.1rem;color:#0F261D;">Kantong 01 — Operasional &amp; Kemakmuran Musholla</strong>
+      <div id="mkKasDesc" style="font-size:0.82rem;color:#4A544E;margin-top:4px;">Listrik, air, kebersihan, dan kebutuhan rutin harian Musholla Al-Muttaqin.</div>
+      <div class="mk-kas-msg" id="mkKasMsg">Assalamu'alaikum Pengurus/Bendahara Majelis Ta'lim Al Muttaqin. Saya berniat menyalurkan amanah untuk Kantong 01 — Operasional &amp; Kemakmuran Musholla. Mohon informasi kanal penyaluran resminya agar akad dan pencatatan tercatat rapi.</div>
+      <a class="mk-kas-wa" id="mkKasWa" href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Pengurus%2FBendahara%20Majelis%20Ta%27lim%20Al%20Muttaqin.%20Saya%20berniat%20menyalurkan%20amanah%20untuk%20Kantong%2001%20%E2%80%94%20Operasional%20%26%20Kemakmuran%20Musholla.%20Mohon%20informasi%20kanal%20penyaluran%20resminya%20agar%20akad%20dan%20pencatatan%20tercatat%20rapi." target="_blank" rel="noopener">Konfirmasi Penyaluran via WhatsApp →</a>
+      <div class="mk-kas-note">Tanpa pemajangan rekening pribadi di ruang publik · Rekap amanah dilaporkan berkala kepada jamaah.</div>
+    </div>
+  </div>
+</section>
+
 <section id="eco-adaptive-hub" data-eco-pillar="INDUK"></section>
 </main>
 
@@ -656,6 +717,29 @@ function calcZakat() {
 document.getElementById('zakatHarta').addEventListener('input', calcZakat);
 document.getElementById('zakatEmas').addEventListener('input', calcZakat);
 calcZakat();
+
+(function(){
+  var waBase = 'https://wa.me/6285171108518?text=';
+  var chips = document.querySelectorAll('#mkKasChips .mk-kas-chip');
+  var titleEl = document.getElementById('mkKasTitle');
+  var descEl = document.getElementById('mkKasDesc');
+  var msgEl = document.getElementById('mkKasMsg');
+  var waEl = document.getElementById('mkKasWa');
+  function setKas(name, desc) {
+    var txt = "Assalamu'alaikum Pengurus/Bendahara Majelis Ta'lim Al Muttaqin. Saya berniat menyalurkan amanah untuk " + name + ". Mohon informasi kanal penyaluran resminya agar akad dan pencatatan tercatat rapi.";
+    if (titleEl) titleEl.textContent = name;
+    if (descEl) descEl.textContent = desc;
+    if (msgEl) msgEl.textContent = txt;
+    if (waEl) waEl.href = waBase + encodeURIComponent(txt);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      btn.classList.add('active');
+      setKas(btn.getAttribute('data-kas'), btn.getAttribute('data-desc'));
+    });
+  });
+})();
 </script>
 <script src="cms-config.js"></script>
 <script src="ecosystem-adaptive-hub.js"></script>

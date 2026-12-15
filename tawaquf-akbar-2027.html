@@ -549,6 +549,39 @@ main, section, .section, .card, .panel { color: #232323; }
             </div>
           </div>
         </div>
+
+        <div class="rsvp-box" id="penyaluran-amanah" style="margin-top: 28px;">
+          <div class="rsvp-grid">
+            <div>
+              <span class="eyebrow">Penyaluran Amanah · 4 Kantong Kas</span>
+              <h2 class="sec-title" style="color: #F7F4EC;">Salurkan amanah dengan akad yang jelas.</h2>
+              <p style="font-size: 15px; color: var(--ink-2); line-height: 1.7; max-width: 48ch;">
+                Demi menjaga keamanan dan ketertiban akad 4 Kantong Kas Majelis, penyaluran infaq dan donasi dikonfirmasi langsung melalui Pengurus/Bendahara via WhatsApp agar peruntukan dan tanda terima tercatat rapi.
+              </p>
+              <div class="chip-group" id="kasChips" role="radiogroup" aria-label="Pilih kantong kas penyaluran amanah">
+                <button type="button" class="chip-btn is-active" data-kas="Kantong 04 — Syiar &amp; Tawaquf Akbar 2027" data-desc="Konsumsi jamaah, perlengkapan acara, dan dokumentasi dakwah Tawaquf Akbar 2027.">Kantong 04 · Tawaquf Akbar</button>
+                <button type="button" class="chip-btn" data-kas="Kantong 01 — Operasional &amp; Kemakmuran Musholla" data-desc="Listrik, air, kebersihan, dan kebutuhan rutin harian Musholla Al-Muttaqin.">Kantong 01 · Operasional</button>
+                <button type="button" class="chip-btn" data-kas="Kantong 02 — Pendidikan, TPA &amp; Beasiswa Santri" data-desc="Buku kurikuler, alat belajar, dan pembinaan santri Al Muttaqin Kids.">Kantong 02 · Pendidikan &amp; TPA</button>
+                <button type="button" class="chip-btn" data-kas="Kantong 03 — Sosial, Yatim &amp; Dhuafa Lingkungan" data-desc="Santunan rutin anak yatim dan bantuan warga dhuafa sekitar Rawa Buaya.">Kantong 03 · Sosial &amp; Yatim</button>
+              </div>
+            </div>
+
+            <div class="rsvp-preview" aria-live="polite">
+              <div class="rsvp-preview-kicker">KONFIRMASI AKAD VIA BENDAHARA / PENGURUS</div>
+              <h3 class="rsvp-preview-title" id="kasTitle">Kantong 04 — Syiar &amp; Tawaquf Akbar 2027</h3>
+              <p style="font-size: 13.5px; color: #3D4942; line-height: 1.55; margin-bottom: 12px;" id="kasDesc">
+                Konsumsi jamaah, perlengkapan acara, dan dokumentasi dakwah Tawaquf Akbar 2027.
+              </p>
+              <p class="rsvp-preview-text" id="kasMsg">
+                Assalamu'alaikum Pengurus/Bendahara Majelis Ta'lim Al Muttaqin. Saya berniat menyalurkan amanah untuk Kantong 04 — Syiar &amp; Tawaquf Akbar 2027. Mohon informasi kanal penyaluran resminya agar akad dan pencatatan tercatat rapi.
+              </p>
+              <a class="rsvp-wa-btn" id="kasWaLink" href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer">Konfirmasi Penyaluran via WhatsApp</a>
+              <p style="font-size: 12px; color: #3D4942; line-height: 1.5; margin-top: 12px; text-align: center;">
+                Penyaluran tidak memajang rekening pribadi di ruang publik · Rekap amanah dilaporkan berkala kepada jamaah.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -647,6 +680,30 @@ main, section, .section, .card, .panel { color: #232323; }
         });
       });
       setGroup('Keluarga Lengkap (Lintas Pilar)');
+
+      /* 4. Interactive 4-Kantong Kas WhatsApp Selector */
+      var kasChips = Array.prototype.slice.call(document.querySelectorAll('#kasChips .chip-btn'));
+      var kasTitle = document.getElementById('kasTitle');
+      var kasDesc = document.getElementById('kasDesc');
+      var kasMsg = document.getElementById('kasMsg');
+      var kasWa = document.getElementById('kasWaLink');
+
+      function setKas(name, desc) {
+        var txt = "Assalamu'alaikum Pengurus/Bendahara Majelis Ta'lim Al Muttaqin. Saya berniat menyalurkan amanah untuk " + name + ". Mohon informasi kanal penyaluran resminya agar akad dan pencatatan tercatat rapi.";
+        if (kasTitle) kasTitle.textContent = name;
+        if (kasDesc) kasDesc.textContent = desc;
+        if (kasMsg) kasMsg.textContent = txt;
+        if (kasWa) kasWa.href = WA_BASE + encodeURIComponent(txt);
+      }
+
+      kasChips.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          kasChips.forEach(function (c) { c.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          setKas(btn.getAttribute('data-kas'), btn.getAttribute('data-desc'));
+        });
+      });
+      setKas('Kantong 04 — Syiar & Tawaquf Akbar 2027', 'Konsumsi jamaah, perlengkapan acara, dan dokumentasi dakwah Tawaquf Akbar 2027.');
     })();
   </script>
 </body>

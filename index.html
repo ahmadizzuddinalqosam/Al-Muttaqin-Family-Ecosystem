@@ -85,7 +85,7 @@ h1 em { font-style: italic; font-weight: 300; color: var(--brass); }
 }
 .door::before {
   content: ''; position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(180deg, rgba(15,38,29,0.55) 0%, rgba(15,38,29,0.2) 40%, rgba(10,22,17,0.88) 100%);
+  background-color: #0F261D; background: linear-gradient(180deg, rgba(15,38,29,0.55) 0%, rgba(15,38,29,0.2) 40%, rgba(10,22,17,0.88) 100%);
   transition: opacity .45s ease;
 }
 .door img {
@@ -142,7 +142,7 @@ h1 em { font-style: italic; font-weight: 300; color: var(--brass); }
 .sanctuary-card:hover img { transform: scale(1.04); }
 .sanctuary-cap {
   position: absolute; bottom: 0; left: 0; right: 0; padding: 18px;
-  background: linear-gradient(transparent, rgba(15,38,29,0.88));
+  background-color: #0F261D; background: linear-gradient(transparent, rgba(15,38,29,0.88));
   color: #fff; font-family: 'Space Mono', monospace; font-size: 0.72rem; letter-spacing: 0.08em;
 }
 @media (max-width: 860px) { .sanctuary-grid { grid-template-columns: 1fr; } }
@@ -227,7 +227,7 @@ footer a:hover { color: #fff; }
 /* HERO ATRIUM: DEEP SANCTUARY EMERALD WITH 5 ILLUMINATED ARCHED DOORS */
 .hero {
   background: radial-gradient(circle at 50% 0%, rgba(217, 164, 65, 0.20), transparent 55%),
-              linear-gradient(180deg, #071A13 0%, #0D2B20 100%) !important;
+              linear-gradient(180deg, #071A13 0%, #0D2B20 100%) !important; background-color: #071A13 !important;
   color: #F6F2E9 !important;
   border-bottom: 3px solid #D9A441 !important;
 }
@@ -329,7 +329,7 @@ body::after {
 
 
 <style id="mk-induk-craft">
-  #mk-progress { position:fixed; top:0; left:0; height:3px; width:0%; background:linear-gradient(90deg,#0F261D,#B88A3E); z-index:9999; transition:width .1s linear; }
+  #mk-progress { position:fixed; top:0; left:0; height:3px; width:0%; background-color:#0F261D; background:linear-gradient(90deg,#0F261D,#B88A3E); z-index:9999; transition:width .1s linear; }
   body[data-time="pagi"] { background:#F4F1EA; }
   body[data-time="siang"] { background:#EFECE6; }
   body[data-time="sore"] { background:#EDE8DF; }
@@ -591,7 +591,7 @@ body::after {
   </section>
 
   
-<span id="layanan-ibadah"></span><section id="layanan-harian-terpadu" aria-label="Jadwal Sholat, Suasana Lintas-Indra, dan Komitmen Keluarga">
+<span id="layanan-ibadah"></span><section id="layanan-harian-terpadu" aria-label="Jadwal Sholat, Suasana Audio Majelis, dan Komitmen Keluarga">
   <div class="mk-tools-grid">
     <!-- Jadwal Sholat Kemenag RI -->
     <div class="mk-panel">
@@ -612,7 +612,7 @@ body::after {
       </div>
     </div>
 
-    <!-- Co-Authorship: Niat & Komitmen Keluarga -->
+    <!-- Niat & Komitmen Keluarga -->
     <div class="mk-panel">
       <h3>Niat & Komitmen Keluarga</h3>
       <p class="mk-sub">Tuliskan satu langkah kecil ibadah keluarga pekan ini (tersimpan aman di perangkat Anda sendiri).</p>
@@ -827,7 +827,7 @@ calcZakat();
       } else updateNext(fb);
     }).catch(function(){ updateNext(fb); });
 
-  // Co-authorship localStorage
+  // Komitmen keluarga localStorage
   var kP = 'am_induk_pillar', kN = 'am_induk_note';
   var pEl = document.getElementById('mk-fam-pillar'), nEl = document.getElementById('mk-fam-note'), sEl = document.getElementById('mk-fam-status');
   if (pEl && localStorage.getItem(kP)) pEl.value = localStorage.getItem(kP);
@@ -846,7 +846,7 @@ calcZakat();
     });
   };
 
-  // Lintas-Indra WebAudio Soft Chord
+  // Audio Teduh WebAudio Soft Chord
   var audioCtx = null, isPlaying = false, oscs = [];
   window.mkToggleChime = function(){
     var btn = document.getElementById('mk-sound-btn');

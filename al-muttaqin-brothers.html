@@ -496,7 +496,7 @@ bChks.forEach(c => c.addEventListener('change', () => {
   window.mkPilarCopy = function(){
     var done = [];
     chks.forEach(function(c){ if(c.checked) done.push('✓ ' + c.parentElement.innerText.trim()); });
-    var txt = 'Al Muttaqin Brothers — Pilar Pemuda Majelis Ta'lim Al Muttaqin\n' + (done.length ? done.join('\n') : '(Belum ada ceklis)') + (memo && memo.value ? '\nCatatan: ' + memo.value : '');
+    var txt = 'Al Muttaqin Brothers — Pilar Pemuda Majelis Ta\'lim Al Muttaqin\n' + (done.length ? done.join('\n') : '(Belum ada ceklis)') + (memo && memo.value ? '\nCatatan: ' + memo.value : '');
     navigator.clipboard && navigator.clipboard.writeText(txt).then(function(){
       var st = document.getElementById('mk-p-status'); if(st) st.textContent = 'Ringkasan tersalin!';
     });

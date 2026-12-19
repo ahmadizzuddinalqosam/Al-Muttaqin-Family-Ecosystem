@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rekap Cerita & Dokumentasi Kegiatan — Majelis Ta'lim Al Muttaqin Family Ecosystem</title>
+  <meta name="description" content="Halaman cerita visual dan dokumentasi foto asli kegiatan Majelis Ta'lim Al Muttaqin Rawa Buaya lintas 5 pilar keluarga." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ivory: #F8F5EB;
+      --paper: #FFFFFF;
+      --emerald: #125A3E;
+      --emerald-deep: #0B3D29;
+      --gold: #D4A037;
+      --gold-dark: #9A6D14;
+      --ink: #232323;
+      --muted: #525866;
+      --line: rgba(18, 90, 62, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .topbar {
+      background: var(--emerald-deep);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+    }
+    .brand-link img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #F8F5EB;
+      transition: background 0.15s ease;
+    }
+    .nav-links a:hover {
+      background: var(--gold);
+      color: #1B1B1B;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 36px 18px 72px;
+    }
+    .hero-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--emerald);
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.65rem, 3.2vw, 2.45rem);
+      color: var(--emerald);
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+    .lead {
+      max-width: 720px;
+      font-size: 0.98rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+    .filter-btn {
+      border: 1.5px solid var(--line);
+      background: var(--ivory);
+      color: var(--emerald);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--emerald);
+      color: #FFFFFF;
+      border-color: var(--emerald);
+    }
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .story-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .story-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(18, 90, 62, 0.08);
+    }
+    .story-card-media {
+      aspect-ratio: 16/10;
+      background: #10251C;
+      overflow: hidden;
+      border-bottom: 3px solid var(--gold);
+    }
+    .story-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .story-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .story-meta {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+    }
+    .story-card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      color: var(--emerald);
+      margin: 0;
+      line-height: 1.35;
+    }
+    .story-card p {
+      font-size: 0.87rem;
+      color: var(--muted);
+      margin: 0;
+      flex: 1;
+    }
+    .story-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--emerald);
+      text-decoration: none;
+      padding: 9px 15px;
+      border-radius: 8px;
+      align-self: flex-start;
+    }
+    .story-cta:hover { background: var(--emerald-deep); }
+    /* Detail View */
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--emerald);
+      margin-bottom: 18px;
+    }
+    .detail-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .pill {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-weight: 600;
+      color: var(--emerald);
+    }
+    .essay-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .essay-frame {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+    .essay-photo {
+      background: #0F2018;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+    }
+    .essay-photo img {
+      width: 100%;
+      height: 100%;
+      max-height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+    .essay-copy {
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+    .essay-copy h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.32rem;
+      color: var(--emerald);
+      margin: 0;
+      line-height: 1.3;
+    }
+    .essay-caption {
+      font-size: 0.82rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+      border-left: 3px solid var(--gold);
+      padding-left: 10px;
+      margin: 2px 0 4px;
+    }
+    .essay-copy p {
+      font-size: 0.94rem;
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.72;
+    }
+    .related-box {
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+    .related-box h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      color: var(--emerald);
+      margin: 0 0 16px;
+    }
+    .footer {
+      background: var(--emerald-deep);
+      color: #E2E8F0;
+      text-align: center;
+      padding: 28px 18px;
+      font-size: 0.82rem;
+      border-top: 3px solid var(--gold);
+    }
+    @media (max-width: 780px) {
+      .essay-frame { grid-template-columns: 1fr; }
+      .hero-box { padding: 24px 18px; }
+      .essay-copy { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-link" href="index.html">
+        <img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_PUTIH.png" alt="Logo Resmi Majelis Ta'lim Al Muttaqin" />
+        <span>AL MUTTAQIN FAMILY</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Portal Ekosistem">
+        <a href="index.html">Induk</a>
+        <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">Kids</a>
+        <a href="al-muttaqin-brothers.html">Brothers</a>
+        <a href="al-muttaqin-sisters.html">Sisters</a>
+        <a href="al-muttaqin-mothers.html">Mothers</a>
+        <a href="al-muttaqin-fathers.html">Fathers</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="app-root"></main>
+
+  <footer class="footer">
+    <strong>Majelis Ta'lim Al Muttaqin — Rawa Buaya, Jakarta Barat</strong><br />
+    Membangun Generasi Cinta Al-Qur'an • Seluruh Dokumentasi Asli &amp; Patuh Kebijakan Zero Face Muslimah.
+  </footer>
+
+  <script>
+    const STORIES = [
+  {
+    "id": "JJK-01",
+    "pilar": [
+      "INDUK",
+      "BROTHERS",
+      "FATHERS"
+    ],
+    "pilarLabel": "Induk • Brothers • Fathers",
+    "tahun": "Maret 2024",
+    "kategori": "Prestasi Kecamatan",
+    "judul": "Juara I Festival Bedug Tingkat Kecamatan Cengkareng 2024",
+    "lokasi": "Kecamatan Cengkareng, Jakarta Barat",
+    "lead": "Malam pertengahan Ramadhan 2024 menjadi penanda nyata bahwa tradisi seni pukul bedug di Musholla Al-Muttaqin Rawa Buaya dirawat dengan disiplin latihan, kekompakan tempo, dan mental panggung lintas generasi. Tim pemuda pulang membawa piala Juara I serta dana pembinaan Rp2.500.000.",
+    "cover": "doc-bedug-01.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "doc-bedug-01.jpg",
+        "babak": "Babak 01 • Kebersamaan Tim",
+        "judulFrame": "Piala Emas di Tangan Anak Muda RT 05",
+        "caption": "Formasi lengkap tim bedug pemuda Musholla Al-Muttaqin usai pengumuman Juara I tingkat Kecamatan Cengkareng, Maret 2024.",
+        "cerita": "Di balik foto penuh tawa di halaman kecamatan ini, ada berpekan-pekan latihan malam selepas Tarawih di pelataran musholla. Setiap personel menjaga ritme pukulan agar takbir, tabuhan utama, dan sahutan pengiring menyatu utuh tanpa saling mendahului. Kemenangan ini menjadi bahan bakar moral bagi kader remaja putra untuk terus meramaikan syiar Ramadhan."
+      },
+      {
+        "img": "doc-bedug-02.jpg",
+        "babak": "Babak 02 • Bukti Apresiasi",
+        "judulFrame": "Piala Juara I dan Piagam Pembinaan Resmi",
+        "caption": "Perwakilan tim memegang trofi utama dan papan simbolis hadiah pembinaan Rp2.500.000 sebelum kembali ke Rawa Buaya.",
+        "cerita": "Dana pembinaan yang diraih langsung dikembalikan untuk memperkuat perawatan alat hadroh, bedug, serta kegiatan kepemudaan di lingkungan musholla. Anak-anak santri yang menonton dari pinggir lapangan malam itu melihat sendiri bahwa berkegiatan di musholla bisa melahirkan prestasi membanggakan di tingkat kecamatan."
+      },
+      {
+        "img": "doc-bedug-03.jpg",
+        "babak": "Babak 03 • Estafet Semangat",
+        "judulFrame": "Menjaga Tradisi Syiar Ramadhan Tetap Hidup",
+        "caption": "Dokumentasi trofi Juara I Festival Bedug Cengkareng 2024 sebagai arsip kebanggaan keluarga besar Al-Muttaqin.",
+        "cerita": "Trofi ini kini menjadi pengingat bagi angkatan Tim Bedug 2025 dan seterusnya. Standarnya jelas: latihan terukur, adab terjaga di arena lomba, dan niat utama menghidupkan syiar takbir di kampung sendiri."
+      }
+    ]
+  },
+  {
+    "id": "JJK-02",
+    "pilar": [
+      "INDUK",
+      "BROTHERS",
+      "SISTERS",
+      "MOTHERS",
+      "FATHERS",
+      "KIDS"
+    ],
+    "pilarLabel": "Seluruh 5 Pilar Keluarga",
+    "tahun": "2023 – 2026",
+    "kategori": "Maulid Lintas Generasi",
+    "judul": "Peringatan Maulid Nabi Muhammad SAW — Kolaborasi Lintas Generasi & Moresco 05",
+    "lokasi": "Musholla Al-Muttaqin, Jl. H. Djairi RT 05/RW 02, Rawa Buaya",
+    "lead": "Peringatan Maulid Nabi di Musholla Al-Muttaqin selalu dirancang melampaui sekadar acara seremonial tahunan. Dari panggung hadroh santri cilik, mauidhoh hasanah sesepuh, hingga kepanitiaan pemuda Moresco 05, setiap generasi memegang peran nyata dalam satu malam kebersamaan.",
+    "cover": "doc-maulid-01.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "doc-maulid-01.jpg",
+        "babak": "Babak 01 • Pembuka Panggung",
+        "judulFrame": "Tabuhan Rebana Santri Cilik Membuka Malam Maulid",
+        "caption": "Tim Marawis dan Hadroh cilik Al-Muttaqin tampil percaya diri di panggung utama peringatan Maulid Nabi Muhammad SAW.",
+        "cerita": "Saat tabuhan rebana mulai bergema dan sholawat dilantunkan serempak oleh santri-santri cilik berseragam emas, suasana gang H. Djairi berubah hangat. Panggung ini menjadi ruang belajar keberanian pertama bagi anak-anak RT 05 untuk mencintai Rasulullah SAW lewat seni islami yang beradab."
+      },
+      {
+        "img": "doc-maulid-02.jpg",
+        "babak": "Babak 02 • Inti Ilmu & Nasihat",
+        "judulFrame": "Mengimplementasikan Akhlak Mulia dalam Keseharian",
+        "caption": "Penyampaian tausiyah utama mengenai keteladanan akhlak Rasulullah SAW di hadapan jamaah lintas usia.",
+        "cerita": "Pesan utama yang terus diulang setiap tahun sederhana namun mengena: kecintaan kepada Nabi harus tampak di ruang keluarga, adab bertetangga, serta kejujuran dalam bekerja sehari-hari. Jamaah menyimak tenang di bawah tenda yang didirikan secara gotong royong oleh warga."
+      },
+      {
+        "img": "doc-maulid-03.jpg",
+        "babak": "Babak 03 • Silaturahmi Penutup",
+        "judulFrame": "Foto Bersama Jamaah, Pengurus, dan Pemuda Moresco 05",
+        "caption": "Kebersamaan sesepuh, pengurus musholla, remaja putra, dan santri selepas rangkaian Maulid Nabi dan kembulan bersama.",
+        "cerita": "Momen setelah acara usai sering kali justru menjadi bagian terhangat. Panitia muda yang sejak sore menata kursi dan konsumsi duduk sejajar bersama para orang tua, membuktikan bahwa estafet kepemimpinan musholla berjalan rukun dan saling menopang."
+      }
+    ]
+  },
+  {
+    "id": "JJK-09",
+    "pilar": [
+      "INDUK",
+      "FATHERS",
+      "BROTHERS"
+    ],
+    "pilarLabel": "Induk • Fathers • Brothers",
+    "tahun": "Februari 2026 / Ramadhan 1447H",
+    "kategori": "Kaderisasi Imam & Khidmat",
+    "judul": "Program Duta Imam Tarawih & Sholat Berjamaah Ramadhan 1447H",
+    "lokasi": "Musholla Al-Muttaqin, Rawa Buaya",
+    "lead": "Salah satu bukti paling nyata dari pembinaan tahsin dan kaderisasi pemuda di Musholla Al-Muttaqin adalah kesiapan kader muda memikul amanah sebagai Imam dan Bilal Tarawih secara terjadwal sepanjang bulan suci Ramadhan.",
+    "cover": "doc-imam-01.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "doc-imam-01.jpg",
+        "babak": "Babak 01 • Saf Terdepan",
+        "judulFrame": "Pengurus dan Kader Imam di Mihrab Hijau Al-Muttaqin",
+        "caption": "Dokumentasi resmi jajaran pengurus musholla dan kader imam di depan mihrab Musholla Al-Muttaqin pada 27 Februari 2026.",
+        "cerita": "Mihrab hijau dengan kaligrafi tauhid ini menjadi saksi lahirnya tradisi berjamaah yang tertib. Para sesepuh memberi panggung sekaligus pendampingan langsung kepada generasi muda agar kualitas bacaan, ketenangan tuma'ninah, dan kesiapan mental imam terus terjaga."
+      },
+      {
+        "img": "doc-imam-02.jpg",
+        "babak": "Babak 02 • Rekap Operasional Jamaah",
+        "judulFrame": "Shaf Penuh Sholat Isya, Tarawih, dan Witir Malam ke-7",
+        "caption": "Rekap visual jamaah sholat Isya, Tarawih, dan Witir 7 Ramadhan 1447H dengan Imam Ahmad Izzuddin Al Qosam, S.H. serta Bilal Sdr. Fahmi dan Sdr. Angga.",
+        "cerita": "Melihat shaf yang rapat hingga serambi dengan keterlibatan aktif bilal-bilal muda membuktikan bahwa jamaah percaya penuh pada sistem pembinaan musholla. Jadwal yang transparan memudahkan warga mengetahui petugas ibadah setiap malamnya."
+      }
+    ]
+  },
+  {
+    "id": "JJK-03",
+    "pilar": [
+      "INDUK",
+      "BROTHERS",
+      "FATHERS"
+    ],
+    "pilarLabel": "Induk • Brothers • Fathers",
+    "tahun": "Ramadhan 2026",
+    "kategori": "Operasional Ramadhan",
+    "judul": "14 Program Operasional Ramadhan 2026 & Kader Moresco 05",
+    "lokasi": "Musholla Al-Muttaqin, Rawa Buaya",
+    "lead": "Selama 30 hari penuh, Musholla Al-Muttaqin menjalankan 14 agenda ibadah dan sosial secara paralel: mulai dari Tarawih berjadwal, Tadarus Ba'da Ashar, Bukber Harian & Akbar, Pesantren Ramadhan, Hadits Ba'da Subuh, kerja bakti pekanan, hingga pengelolaan zakat fitrah.",
+    "cover": "doc-imam-02.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "doc-imam-02.jpg",
+        "babak": "Babak 01 • Ritme Ibadah Harian",
+        "judulFrame": "Keteraturan Jadwal dari Subuh hingga Witir",
+        "caption": "Pelaksanaan sholat Tarawih dan Witir berjamaah sebagai poros utama 14 program operasional Ramadhan.",
+        "cerita": "Keberhasilan 14 program serentak bergantung pada pembagian tugas yang jelas. Pemuda Moresco 05 memegang kendali logistik bukber, kebersihan ruangan dua kali sepekan, dokumentasi divisi media, hingga membangunkan sahur dengan tertib."
+      },
+      {
+        "img": "jejak-06-remaja.jpg",
+        "babak": "Babak 02 • Pembinaan Remaja",
+        "judulFrame": "Pesantren Ramadhan dan Tadarus Ba'da Ashar",
+        "caption": "Suasana pembinaan remaja dan tadarus Al-Qur'an rutin selama bulan Ramadhan di lingkungan Musholla Al-Muttaqin.",
+        "cerita": "Selepas Ashar, lantai musholla dipenuhi lingkaran tadarus yang dipandu langsung oleh pembina remaja. Targetnya bukan sekadar mengejar khatam cepat, melainkan memperbaiki makhroj huruf dan membiasakan remaja merasa betah di rumah ibadah."
+      }
+    ]
+  },
+  {
+    "id": "JJK-04",
+    "pilar": [
+      "INDUK",
+      "MOTHERS"
+    ],
+    "pilarLabel": "Induk • Mothers (Zero Face Policy)",
+    "tahun": "September 2026",
+    "kategori": "Kemitraan & Apresiasi",
+    "judul": "Pembagian Sarana Ibadah Gratis PT Inti Berkah Sejati (IBS)",
+    "lokasi": "Musholla Al-Muttaqin, Rawa Buaya",
+    "lead": "Kolaborasi kebaikan bersama PT Inti Berkah Sejati menghadirkan sarana ibadah baru bagi jamaah Majelis Ibu-Ibu Al-Muttaqin pada Selasa, 15 September 2026. Seluruh dokumentasi publik pilar Ummahat disajikan dengan kepatuhan penuh Zero Face Muslimah.",
+    "cover": "foto-mothers-hero-v2.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "foto-mothers-hero-v2.jpg",
+        "babak": "Babak 01 • Amanah Kemitraan",
+        "judulFrame": "Menjaga Kenyamanan Ibadah Kaum Ibu Majelis",
+        "caption": "Visual editorial ruang ibadah Ummahat Al-Muttaqin — mematuhi 100% kebijakan privasi Zero Face Muslimah.",
+        "cerita": "Bantuan perlengkapan ibadah dari mitra disalurkan secara transparan dan tepat sasaran kepada para ibu yang istiqamah mengikuti pengajian tahsin malam Kamis serta kajian rutin majelis. Privasi jamaah perempuan tetap dijaga ketat tanpa menampilkan wajah muslimah di ruang publik digital."
+      }
+    ]
+  },
+  {
+    "id": "JJK-05",
+    "pilar": [
+      "INDUK",
+      "KIDS"
+    ],
+    "pilarLabel": "Induk • Kids",
+    "tahun": "2023 – 2025",
+    "kategori": "Syiar Seni Islami",
+    "judul": "Festival Marawis Al Muttaqin Junior (Al Washilah & Tingkat RPTRA)",
+    "lokasi": "Jakarta Barat",
+    "lead": "Santri cilik Al Muttaqin Kids dilatih menyalurkan energi masa kecil ke dalam seni perkusi islami yang disiplin. Penampilan di Festival Marawis Al Washilah dan tingkat RPTRA mengasah kekompakan tim sekaligus kepercayaan diri santri sejak usia dini.",
+    "cover": "jejak-05-marawis.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "jejak-05-marawis.jpg",
+        "babak": "Babak 01 • Panggung Santri Cilik",
+        "judulFrame": "Kekompakan Ritme Marawis Junior",
+        "caption": "Dokumentasi penampilan Tim Marawis Junior Al Muttaqin di ajang festival seni islami Jakarta Barat.",
+        "cerita": "Latihan marawis melatih anak-anak mendengar aba-aba, menghormati tempo teman sebelah, serta menjaga adab di atas panggung. Dukungan wali santri yang hadir mengantar membuat ekosistem belajar di majelis terasa seperti keluarga besar."
+      },
+      {
+        "img": "doc-maulid-01.jpg",
+        "babak": "Babak 02 • Syiar di Kampung Sendiri",
+        "judulFrame": "Tampil Penuh Percaya Diri di Hadapan Warga",
+        "caption": "Penampilan santri marawis saat membuka acara akbar Maulid Nabi di Musholla Al-Muttaqin.",
+        "cerita": "Setiap panggung kampung menjadi latihan mental terbaik bagi anak-anak. Mereka belajar bahwa bakat seni dan kecintaan kepada sholawat dapat berjalan beriringan dengan menyenangkan."
+      }
+    ]
+  },
+  {
+    "id": "JJK-06",
+    "pilar": [
+      "BROTHERS",
+      "SISTERS",
+      "KIDS"
+    ],
+    "pilarLabel": "Brothers • Sisters • Kids",
+    "tahun": "2025 – 2027",
+    "kategori": "Pembinaan Rutin",
+    "judul": "Pesantren Ramadhan, Kajian Kitab Dasar & Tahsin Mingguan Remaja",
+    "lokasi": "Musholla Al-Muttaqin, Rawa Buaya",
+    "lead": "Pembinaan jangka panjang lintas pekan yang memadukan kitab kuning dasar (Safinatunnajah, Aqidatul Awam, Ta'lim Muta'allim), talaqqi tahsin mingguan, serta pencatatan kehadiran terukur menuju Ramadhan 2027.",
+    "cover": "jejak-06-remaja.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "jejak-06-remaja.jpg",
+        "babak": "Babak 01 • Konsistensi Pekan ke Pekan",
+        "judulFrame": "Menjaga Sanad Ilmu Sejak Usia Remaja",
+        "caption": "Dokumentasi pembinaan kajian kitab dasar dan tahsin rutin remaja Musholla Al-Muttaqin.",
+        "cerita": "Berbeda dari kegiatan musiman yang cepat padam, kelas tahsin dan kajian kitab dasar ini menjaga nyala belajar tetap stabil sepanjang tahun. Kurikulumnya disusun bertahap agar remaja putra dan putri memiliki pegangan fiqih ibadah yang sahih dan praktis."
+      }
+    ]
+  },
+  {
+    "id": "JJK-07",
+    "pilar": [
+      "INDUK",
+      "MOTHERS",
+      "FATHERS"
+    ],
+    "pilarLabel": "Induk • Mothers • Fathers",
+    "tahun": "2024 – 2025",
+    "kategori": "Tradisi Majelis",
+    "judul": "Tawaquf Ramadhan 2024–2025 & Silaturahmi Lebaran LMJ 2025",
+    "lokasi": "Musholla Al-Muttaqin, Rawa Buaya",
+    "lead": "Tradisi penutupan sementara pengajian rutin menjelang bulan suci (Tawaquf) serta halalbihalal Syawal yang mempertemukan seluruh keluarga jamaah, wali santri, asatidz, dan pengurus dalam suasana penuh syukur.",
+    "cover": "jejak-07-tawaquf.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "jejak-07-tawaquf.jpg",
+        "babak": "Babak 01 • Penutup Tahun Ajaran Pengajian",
+        "judulFrame": "Tawaquf Penuh Syukur Menyambut Bulan Suci",
+        "caption": "Suasana Tawaquf Ramadhan dan silaturahmi akbar keluarga besar Majelis Ta'lim Al-Muttaqin.",
+        "cerita": "Acara Tawaquf menjadi panggung apresiasi bagi para santri yang telah menuntaskan target hafalan dan belajar selama setahun penuh. Tradisi ini kini tengah disiapkan lebih matang menuju Tawaquf Akbar 6 Februari 2027."
+      }
+    ]
+  },
+  {
+    "id": "JJK-08",
+    "pilar": [
+      "INDUK",
+      "SISTERS",
+      "KIDS"
+    ],
+    "pilarLabel": "Induk • Sisters • Kids (Zero Face Policy)",
+    "tahun": "2024 – 2026",
+    "kategori": "Syiar Sholawat",
+    "judul": "Syiar Sholawat & Antologi Audio Resmi Majelis Ta'lim Al Muttaqin",
+    "lokasi": "Studio Mandiri & Musholla Al-Muttaqin",
+    "lead": "Pembiasaan lisan mencintai Rasulullah SAW dirawat lewat Jingle Resmi Al Muttaqin Kids, Mars Majelis, dan koleksi sholawat pilihan yang diputar di rumah maupun di sela-sela pengajian santri.",
+    "cover": "foto-sisters-hero-v2.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "foto-sisters-hero-v2.jpg",
+        "babak": "Babak 01 • Syiar Lembut di Ruang Keluarga",
+        "judulFrame": "Menghidupkan Lantunan Sholawat Sejak Dini",
+        "caption": "Visual editorial ruang baca dan syiar sholawat Al-Muttaqin (100% Zero Face Muslimah).",
+        "cerita": "Audio sholawat dan lagu edukatif membantu orang tua menghadirkan suasana religius yang tenang di rumah tanpa terasa memaksa. Seluruh aransemen dijaga agar ramah telinga anak sekaligus khidmat saat dibawakan bersama."
+      }
+    ]
+  },
+  {
+    "id": "JJK-10",
+    "pilar": [
+      "INDUK",
+      "KIDS"
+    ],
+    "pilarLabel": "Induk • Kids",
+    "tahun": "2025 – 2026",
+    "kategori": "Edukasi & Apresiasi Santri",
+    "judul": "Produk Edukasi, Apresiasi Hadiah & Lomba Santri Al Muttaqin Kids",
+    "lokasi": "Musholla Al-Muttaqin, Rawa Buaya",
+    "lead": "Belajar agama dibuat menyenangkan melalui seri video edukasi ibadah (Wudhu, Sholat, Kiblat, Qurban, Manasik), perlombaan adzan dan hafalan surah pendek, hingga bingkisan apresiasi bertanda resmi Majelis Ta'lim Al-Muttaqin.",
+    "cover": "doc-kids-01.jpg",
+    "zeroFaceSafe": true,
+    "frames": [
+      {
+        "img": "doc-kids-01.jpg",
+        "babak": "Babak 01 • Apresiasi Nyata Santri",
+        "judulFrame": "Bingkisan Kenangan Bertanda Resmi Majelis untuk Santri",
+        "caption": "Dokumentasi asli paket bingkisan dan tempat pensil berlogo Majelis Ta'lim Al-Muttaqin untuk apresiasi lomba dan kegiatan santri.",
+        "cerita": "Hadiah sederhana yang disiapkan dengan sungguh-sungguh selalu meninggalkan jejak panjang di ingatan anak-anak. Setiap perlombaan adzan, tahsin, mewarnai, hingga pawai Muharram ditutup dengan bingkisan yang bermanfaat untuk aktivitas belajar harian mereka."
+      }
+    ]
+  }
+];
+
+    function esc(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function renderIndex(activePilar) {
+      const root = document.getElementById('app-root');
+      const pilars = ['SEMUA', 'INDUK', 'KIDS', 'BROTHERS', 'SISTERS', 'MOTHERS', 'FATHERS'];
+      const filtered = activePilar === 'SEMUA'
+        ? STORIES
+        : STORIES.filter(s => s.pilar.includes(activePilar));
+
+      document.title = "Rekap Cerita & Dokumentasi Kegiatan — Majelis Ta'lim Al Muttaqin";
+      root.innerHTML = `
+        <section class="hero-box">
+          <div class="eyebrow">Arsip Editorial Foto Asli • Musholla Al-Muttaqin Rawa Buaya</div>
+          <h1>Rekap Cerita &amp; Dokumentasi Kegiatan</h1>
+          <p class="lead">Setiap foto di bawah ini adalah potret nyata pembinaan, prestasi, dan khidmat jamaah lintas generasi. Alih-alih folder mentah, setiap momen dirangkai menjadi catatan kisah yang utuh, jujur, dan menjaga privasi Zero Face Muslimah.</p>
+          <div class="filter-bar" role="tablist" aria-label="Filter Pilar">
+            ${pilars.map(p => `<button class="filter-btn ${p === activePilar ? 'active' : ''}" data-pilar="${p}">${p}</button>`).join('')}
+          </div>
+        </section>
+        <section class="archive-grid">
+          ${filtered.map(s => `
+            <article class="story-card">
+              <div class="story-card-media">
+                <img src="${esc(s.cover)}" alt="${esc(s.judul)}" loading="lazy" />
+              </div>
+              <div class="story-card-body">
+                <div class="story-meta">${esc(s.kategori)} • ${esc(s.tahun)}</div>
+                <h2>${esc(s.judul)}</h2>
+                <p>${esc(s.lead)}</p>
+                <a class="story-cta" href="?id=${encodeURIComponent(s.id)}">Baca Kisah &amp; ${s.frames.length} Foto Asli →</a>
+              </div>
+            </article>
+          `).join('')}
+        </section>
+      `;
+
+      root.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => renderIndex(btn.getAttribute('data-pilar')));
+      });
+    }
+
+    function renderDetail(story) {
+      const root = document.getElementById('app-root');
+      document.title = story.judul + " — Dokumentasi Al Muttaqin";
+      const others = STORIES.filter(s => s.id !== story.id).slice(0, 3);
+
+      root.innerHTML = `
+        <a class="back-link" href="dokumentasi-kegiatan.html">← Kembali ke Semua Rekap Dokumentasi</a>
+        <section class="hero-box">
+          <div class="eyebrow">${esc(story.kategori)} • ${esc(story.tahun)}</div>
+          <h1>${esc(story.judul)}</h1>
+          <p class="lead">${esc(story.lead)}</p>
+          <div class="detail-meta-row">
+            <span class="pill">Pilar: ${esc(story.pilarLabel)}</span>
+            <span class="pill">Lokasi: ${esc(story.lokasi)}</span>
+            <span class="pill">${story.frames.length} Bingkai Cerita Terverifikasi</span>
+          </div>
+        </section>
+
+        <section class="essay-list">
+          ${story.frames.map(f => `
+            <article class="essay-frame">
+              <div class="essay-photo">
+                <img src="${esc(f.img)}" alt="${esc(f.judulFrame)}" loading="lazy" />
+              </div>
+              <div class="essay-copy">
+                <div class="eyebrow">${esc(f.babak)}</div>
+                <h2>${esc(f.judulFrame)}</h2>
+                <div class="essay-caption">${esc(f.caption)}</div>
+                <p>${esc(f.cerita)}</p>
+              </div>
+            </article>
+          `).join('')}
+        </section>
+
+        <section class="related-box">
+          <h3>Rekap Dokumentasi Lainnya</h3>
+          <div class="archive-grid">
+            ${others.map(o => `
+              <article class="story-card">
+                <div class="story-card-media">
+                  <img src="${esc(o.cover)}" alt="${esc(o.judul)}" loading="lazy" />
+                </div>
+                <div class="story-card-body">
+                  <div class="story-meta">${esc(o.kategori)} • ${esc(o.tahun)}</div>
+                  <h2>${esc(o.judul)}</h2>
+                  <a class="story-cta" href="?id=${encodeURIComponent(o.id)}">Baca Rekap Cerita →</a>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const reqId = (params.get('id') || '').toUpperCase().trim();
+      const reqPilar = (params.get('pilar') || 'SEMUA').toUpperCase().trim();
+      if (reqId) {
+        const found = STORIES.find(s => s.id.toUpperCase() === reqId);
+        if (found) {
+          renderDetail(found);
+          return;
+        }
+      }
+      renderIndex(['SEMUA','INDUK','KIDS','BROTHERS','SISTERS','MOTHERS','FATHERS'].includes(reqPilar) ? reqPilar : 'SEMUA');
+    })();
+  </script>
+</body>
+</html>

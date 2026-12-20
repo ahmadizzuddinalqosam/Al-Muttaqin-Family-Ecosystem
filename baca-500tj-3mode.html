@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Baca 3-Mode Imersif — 500+ Tanya Jawab Orang Tua &amp; Anak (V6.6)</title>
+  <meta name="description" content="Pendamping baca malam 3-Mode Imersif untuk Buku 500+ Tanya Jawab Orang Tua dan Anak: Wawasan Islami (510 Topik, 12 Bab). Terbitan Majelis Ta'lim Al-Muttaqin Press.">
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --navy: #0F2942;
+      --emerald: #104538;
+      --gold: #B8860B;
+      --border: #E2E8F0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1220;
+        --card: #111B2E;
+        --text: #F1F5F9;
+        --muted: #94A3B8;
+        --border: #1E293B;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+    header {
+      background-color: #0F2942;
+      background: linear-gradient(135deg, var(--navy), var(--emerald));
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(184, 134, 11, 0.25);
+      border: 1px solid #D4A843;
+      color: #FEF3C7;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+    header p { margin: 0; font-size: 14px; opacity: 0.92; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 12px; font-size: 17px; color: var(--text); }
+    .modes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 600px) {
+      .modes { grid-template-columns: repeat(3, 1fr); }
+    }
+    .mode-btn {
+      border: 2px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 14px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.2s, transform 0.1s;
+    }
+    .mode-btn.active {
+      border-color: var(--gold);
+      background: rgba(184, 134, 11, 0.08);
+    }
+    .mode-title { font-weight: 700; font-size: 14px; display: block; margin-bottom: 4px; }
+    .mode-desc { font-size: 12px; color: var(--muted); }
+    .player-box {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+      background: var(--bg);
+    }
+    audio { width: 100%; margin-top: 8px; }
+    .status-line { font-size: 13px; color: var(--muted); margin: 0; }
+    .portal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--bg);
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">RUANG BACA 3-MODE IMERSIF • LRN-058</span>
+      <h1>500+ Tanya Jawab Orang Tua &amp; Anak</h1>
+      <p>Wawasan Islami (510 Topik, 12 Bab) — Teman obrolan malam keluarga yang tenang, hangat, dan mudah dipahami.</p>
+    </header>
+
+    <section class="card">
+      <h2>Pilih Suasana Baca Malam Anda</h2>
+      <div class="modes">
+        <button class="mode-btn active" id="btn-m1" onclick="selectMode(1)">
+          <span class="mode-title">Mode 1: Hening</span>
+          <span class="mode-desc">Fokus 100% membaca buku fisik tanpa suara latar.</span>
+        </button>
+        <button class="mode-btn" id="btn-m2" onclick="selectMode(2)">
+          <span class="mode-title">Mode 2: Ambien Lyria</span>
+          <span class="mode-desc">Instrumen gitar &amp; piano lembut (-18,76 LUFS).</span>
+        </button>
+        <button class="mode-btn" id="btn-m3" onclick="selectMode(3)">
+          <span class="mode-title">Mode 3: Narasi Malam</span>
+          <span class="mode-desc">Pengantar suara hangat + auto-ducking (-16 LUFS).</span>
+        </button>
+      </div>
+
+      <div class="player-box" id="player-area">
+        <p class="status-line" id="mode-status"><strong>Mode 1 Aktif:</strong> Silakan buka 3–5 pertanyaan bersama ananda dalam suasana hening sebelum tidur.</p>
+        <audio id="audio-m2" controls loop preload="none" style="display:none;">
+          <source src="500TJ_Mode2_Ambien_Lyria.mp3" type="audio/mpeg">
+          Peramban Anda tidak mendukung pemutar audio.
+        </audio>
+        <audio id="audio-m3" controls preload="none" style="display:none;">
+          <source src="500TJ_Mode3_Narasi_Malam_Ducking.mp3" type="audio/mpeg">
+          Peramban Anda tidak mendukung pemutar audio.
+        </audio>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Pengantar Obrolan Malam</h2>
+      <p>Setiap malam sebelum lampu kamar dipadamkan, anak-anak menyimpan pertanyaan paling jujur di dalam kepalanya: tentang siapa yang menyalakan bintang, ke mana doa pergi, dan mengapa kita bersujud. Jangan biarkan pertanyaan itu pulang dengan jawaban tergesa.</p>
+      <p>Bacalah tiga hingga lima topik setiap malam, lalu dengarkan ke mana rasa ingin tahu ananda membawa langkah kita bersama.</p>
+      <div class="portal-links">
+        <a class="pill" href="suara-malam.html">Suara Malam</a>
+        <a class="pill" href="galeri-kenangan.html">Galeri Kenangan</a>
+        <a class="pill" href="pemandu-ibadah.html">Pemandu Ibadah</a>
+        <a class="pill" href="sinema-kisah.html">Sinema Kisah</a>
+      </div>
+    </section>
+
+    <footer>
+      Diterbitkan oleh <strong>Majelis Ta'lim Al-Muttaqin Press</strong><br>
+      Jl. H. Djairi RT 05/RW 02 No. 171, Rawa Buaya, Cengkareng, Jakarta Barat 11740<br>
+      WA: <a href="https://wa.me/6285171108518">0851-7110-8518</a> • Email: mushollahalmuttaqin05@gmail.com • IG: @majelisalmuttaqin05 • YT: @MajelisAlMuttaqin05
+    </footer>
+  </div>
+
+  <script>
+    function selectMode(m) {
+      [1, 2, 3].forEach(i => {
+        document.getElementById('btn-m' + i).classList.toggle('active', i === m);
+      });
+      const status = document.getElementById('mode-status');
+      const a2 = document.getElementById('audio-m2');
+      const a3 = document.getElementById('audio-m3');
+      a2.pause(); a3.pause();
+      a2.style.display = 'none';
+      a3.style.display = 'none';
+
+      if (m === 1) {
+        status.innerHTML = '<strong>Mode 1 Aktif:</strong> Silakan buka 3–5 pertanyaan bersama ananda dalam suasana hening sebelum tidur.';
+      } else if (m === 2) {
+        status.innerHTML = '<strong>Mode 2 Aktif:</strong> Putar instrumen malam Lyria (loop lembut -18,76 LUFS) untuk menemani membaca buku cetak.';
+        a2.style.display = 'block';
+        a2.volume = 0.65;
+        a2.play().catch(() => {});
+      } else {
+        status.innerHTML = '<strong>Mode 3 Aktif:</strong> Putar pengantar narasi malam hangat dengan musik latar otomatis merendah (auto-ducking).';
+        a3.style.display = 'block';
+        a3.volume = 0.9;
+        a3.play().catch(() => {});
+      }
+    }
+  </script>
+</body>
+</html>

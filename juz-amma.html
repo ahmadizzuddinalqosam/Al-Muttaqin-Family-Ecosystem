@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Juz 'Amma Eksklusif Al-Muttaqin — Pendamping Digital 3-Mode</title>
+<style>
+  :root { --bg:#FCF8EE; --card:#FFFFFF; --ink:#172720; --muted:#4E6057; --em:#0F5C3A; --em2:#E7F4EE; --gold:#B88A24; --gold2:#FDF6E3; --line:#D5E3DC; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; padding-bottom:48px; }
+  header { background:linear-gradient(135deg,#0B472C,#136A44); color:#fff; padding:28px 18px 24px; text-align:center; border-bottom:4px solid var(--gold); }
+  .kicker { font-size:12px; letter-spacing:1.6px; text-transform:uppercase; color:#F5DC9B; font-weight:700; }
+  h1 { font-family:Georgia, serif; font-size:clamp(24px,4vw,34px); margin:6px 0 4px; }
+  .sub { font-size:14px; color:#E4F2EA; max-width:640px; margin:0 auto 14px; }
+  .modes { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:10px; }
+  .mbtn { border:1.5px solid #F5DC9B; background:rgba(255,255,255,0.1); color:#fff; padding:8px 14px; border-radius:999px; font-weight:700; font-size:13px; cursor:pointer; }
+  .mbtn.active, .mbtn:hover { background:#F5DC9B; color:#0B472C; }
+  main { max-width:920px; margin:20px auto; padding:0 16px; }
+  .panel { display:none; }
+  .panel.active { display:block; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; align-items:center; justify-content:space-between; }
+  .chip { border:1px solid var(--line); background:#fff; color:var(--em); padding:6px 12px; border-radius:999px; font-size:12.5px; font-weight:700; cursor:pointer; }
+  .chip.active { background:var(--em); color:#fff; border-color:var(--em); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(265px,1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-top:3px solid var(--em); border-radius:12px; padding:14px; box-shadow:0 2px 8px rgba(15,92,58,0.05); }
+  .card-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
+  .tag { background:var(--em2); color:var(--em); font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; }
+  .s-name { font-family:Georgia, serif; font-size:18px; color:var(--em); font-weight:700; margin-bottom:4px; }
+  .s-meta { font-size:12.5px; color:var(--muted); margin-bottom:8px; }
+  .s-tj { font-size:13px; background:var(--gold2); padding:8px 10px; border-radius:8px; border-left:3px solid var(--gold); }
+  .done-btn { margin-top:10px; width:100%; padding:8px; border-radius:8px; border:1px solid var(--em); background:#fff; color:var(--em); font-weight:700; cursor:pointer; font-size:13px; }
+  .done-btn.ok { background:var(--em); color:#fff; }
+  .tj-box { background:#fff; border-radius:12px; padding:16px; margin-bottom:12px; border-left:5px solid; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+  .prog-wrap { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
+  .prog-bg { height:14px; background:#E7EFEA; border-radius:999px; overflow:hidden; margin:8px 0; }
+  .prog-fill { height:100%; background:linear-gradient(90deg,#0F5C3A,#C8982B); width:0%; transition:width 0.3s; }
+  .audio-bar { background:var(--gold2); border:1px solid var(--gold); border-radius:12px; padding:12px 16px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; }
+  footer { text-align:center; font-size:12.5px; color:var(--muted); margin-top:28px; padding:0 16px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Majelis Ta'lim Al-Muttaqin · Kampung Al-Muttaqin</div>
+  <h1>Juz 'Amma Eksklusif — Pendamping Digital</h1>
+  <p class="sub">38 Surah Utuh (Al-Fatihah + 37 Surah Juz 30) · Qira'ah Imam 'Ashim Riwayat Hafsh · Bebas Transliterasi Latin</p>
+  <div class="modes">
+    <button class="mbtn active" onclick="showMode('peta', this)">1. Peta 6 Tahap &amp; 38 Surah</button>
+    <button class="mbtn" onclick="showMode('tajwid', this)">2. Panduan 4 Warna Tajwid</button>
+    <button class="mbtn" onclick="showMode('tracker', this)">3. Pelacak Setoran Santri</button>
+  </div>
+</header>
+<main>
+  <div class="audio-bar">
+    <div><strong>Suasana Tenang Muraja'ah:</strong> Nada ambien lembut tanpa instrumen bising untuk membantu fokus baca di rumah.</div>
+    <button class="chip" id="ambBtn" onclick="toggleAmbient()">Putar Suasana Tenang</button>
+  </div>
+
+  <section id="mode-peta" class="panel active">
+    <div class="bar" id="stageFilters"></div>
+    <div class="grid" id="surahGrid"></div>
+  </section>
+
+  <section id="mode-tajwid" class="panel">
+    <div class="tj-box" style="border-left-color:#B42318;">
+      <h3 style="color:#B42318;">MERAH — Dengung (Ghunnah &amp; Idgham)</h3>
+      <p>Ditahan berdengung lembut ke pangkal hidung selama 2 ketukan penuh. Contoh: Nun/Mim bertasydid dan Idgham Bighunnah.</p>
+    </div>
+    <div class="tj-box" style="border-left-color:#0F6B43;">
+      <h3 style="color:#0F6B43;">HIJAU — Samar (Ikhfa Haqiqi &amp; Syafawi)</h3>
+      <p>Dibaca samar dengan dengung 2 ketukan sambil bersiap menuju makhraj huruf berikutnya.</p>
+    </div>
+    <div class="tj-box" style="border-left-color:#175CD3;">
+      <h3 style="color:#175CD3;">BIRU — Pantulan (Qalqalah)</h3>
+      <p>Memantul jelas pada 5 huruf Qalqalah (Ba, Jim, Dal, Tha, Qaf) saat sukun atau waqaf di akhir ayat.</p>
+    </div>
+    <div class="tj-box" style="border-left-color:#B54708;">
+      <h3 style="color:#B54708;">ORANYE — Panjang Wajib (Mad Far'i)</h3>
+      <p>Diayun panjang 4 hingga 6 ketukan dengan napas tenang (Mad Wajib Muttashil, Mad Jaiz Munfashil, Mad Lazim).</p>
+    </div>
+  </section>
+
+  <section id="mode-tracker" class="panel">
+    <div class="prog-wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong>Progres Setoran Talaqqi Santri (38 Surah)</strong>
+        <span id="progText" style="font-weight:700;color:var(--em);">0 / 38 Surah Lancar (0%)</span>
+      </div>
+      <div class="prog-bg"><div class="prog-fill" id="progFill"></div></div>
+      <div style="font-size:12.5px;color:var(--muted);">Centang surah yang sudah dinyatakan <em>Lancar</em> oleh Ustadz/Abi/Umi pada menu Peta 6 Tahap. Data tersimpan otomatis di peramban ini.</div>
+    </div>
+    <div id="trackerSummary" class="grid"></div>
+  </section>
+</main>
+<footer>
+  Majelis Ta'lim Al-Muttaqin Press · Jl. H. Djairi RT 05/RW 02 No. 171, Rawa Buaya, Jakarta Barat · WA 0851-7110-8518 · @majelisalmuttaqin05
+</footer>
+<script>
+const SURAHS = [[1, "Tahap 1", "Al-Fatihah", 7, "Tasydid (14 titik), Al-Qamariyah & Asy-Syamsiyah, Mad 'Aridh"], [114, "Tahap 1", "An-Nas", 6, "Ghunnah Musyaddadah (Nun tasydid), Qalqalah"], [113, "Tahap 1", "Al-Falaq", 5, "Qalqalah Kubra di akhir ayat (qaf, ba, dal)"], [112, "Tahap 1", "Al-Ikhlas", 4, "Qalqalah Sughra & Kubra, Idgham Bilaghunnah"], [111, "Tahap 1", "Al-Masad", 5, "Qalqalah Kubra, Ikhfa Haqiqi, Ghunnah"], [110, "Tahap 1", "An-Nashr", 3, "Mad Wajib Muttashil 4-5 ketuk, Izhar Syafawi"], [109, "Tahap 1", "Al-Kafirun", 6, "Mad Jaiz Munfashil, Izhar Halqi, ketepatan waqaf"], [108, "Tahap 2", "Al-Kautsar", 3, "Ghunnah Inna, Ra Tafkhim, Izhar Halqi"], [107, "Tahap 2", "Al-Ma'un", 7, "Ikhfa Syafawi, Izhar Syafawi, Mad 'Aridh"], [106, "Tahap 2", "Quraisy", 4, "Mad Lin, Ikhfa Haqiqi, Idgham Bighunnah"], [105, "Tahap 2", "Al-Fil", 5, "Ikhfa Syafawi (tarmihim bihijarah), Mad 'Aridh"], [104, "Tahap 2", "Al-Humazah", 9, "Idgham Bilaghunnah, Iqlab (layunbadzanna)"], [103, "Tahap 2", "Al-'Ashr", 3, "Ra Tafkhim di akhir waqaf, Al-Qamariyah"], [102, "Tahap 2", "At-Takatsur", 8, "Ghunnah Tsumma, Izhar Syafawi, Mad 'Aridh"], [101, "Tahap 3", "Al-Qari'ah", 11, "Ha Saktah (mahiyah), Ikhfa, Idgham Bighunnah"], [100, "Tahap 3", "Al-'Adiyat", 11, "Qalqalah, Ikhfa Haqiqi, Mad 'Iwadh"], [99, "Tahap 3", "Az-Zalzalah", 8, "Idgham Bighunnah (faman ya'mal), Izhar Halqi"], [98, "Tahap 3", "Al-Bayyinah", 8, "Mad Wajib, Idgham Bighunnah, Ghunnah"], [97, "Tahap 3", "Al-Qadr", 5, "Qalqalah Sughra, Ikhfa, Mad Jaiz"], [96, "Tahap 3", "Al-'Alaq", 19, "Ayat Sajdah (ayat 19), Qalqalah, Iqlab"], [95, "Tahap 4", "At-Tin", 8, "Mad 'Aridh, Ikhfa Haqiqi, Qalqalah"], [94, "Tahap 4", "Asy-Syarh", 8, "Ikhfa Haqiqi, Ghunnah, Ra Tarqiq/Tafkhim"], [93, "Tahap 4", "Adh-Dhuha", 11, "Mad Thabi'i seimbang, Izhar Halqi"], [92, "Tahap 4", "Al-Lail", 21, "Pengaturan napas ayat pendek, Idgham Bighunnah"], [91, "Tahap 4", "Asy-Syams", 15, "Asy-Syamsiyah, Ikhfa Haqiqi, Mad Thabi'i"], [90, "Tahap 4", "Al-Balad", 20, "Mad Jaiz, Qalqalah, Ikhfa, pengaturan napas"], [89, "Tahap 5", "Al-Fajr", 30, "Waqaf-Ibtida', Qalqalah, Mad Wajib"], [88, "Tahap 5", "Al-Ghasyiyah", 26, "Izhar Halqi, Ikhfa Haqiqi, Mad Thabi'i"], [87, "Tahap 5", "Al-A'la", 19, "Mad Thabi'i, Idgham Bighunnah, Waqaf rapi"], [86, "Tahap 5", "Ath-Thariq", 17, "Qalqalah Kubra, Ikhfa Haqiqi, Mad Wajib"], [85, "Tahap 5", "Al-Buruj", 22, "Qalqalah Kubra beruntun, Mad 'Aridh"], [84, "Tahap 6", "Al-Insyiqaq", 25, "Ayat Sajdah (ayat 21), Ikhfa, Mad Shilah"], [83, "Tahap 6", "Al-Muthaffifin", 36, "Saktah (Kalla bal rana, ayat 14), Mad 'Aridh"], [82, "Tahap 6", "Al-Infithar", 19, "Ikhfa Haqiqi, Mad Wajib, Waqaf-Ibtida'"], [81, "Tahap 6", "At-Takwir", 29, "Tempo tartil konsisten, Ikhfa & Idgham"], [80, "Tahap 6", "'Abasa", 42, "Mad Lazim Kalimi Mutsaqqal (Ash-Shakhkhah 6 ketuk)"], [79, "Tahap 6", "An-Nazi'at", 46, "Mad Lazim (Ath-Thammatul 6 ketuk), Mad 'Iwadh"], [78, "Tahap 6", "An-Naba'", 40, "Khatam Juz 30 — Ghunnah 'Amma, Mad Wajib, Mad 'Iwadh"]];
+const KEY = 'almuttaqin_juzamma_done_v78';
+let doneSet = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+let activeStage = 'Semua';
+
+function saveDone() {
+  localStorage.setItem(KEY, JSON.stringify([...doneSet]));
+  renderSurahs();
+  renderTracker();
+}
+function toggleDone(no) {
+  if (doneSet.has(no)) doneSet.delete(no); else doneSet.add(no);
+  saveDone();
+}
+function showMode(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.mbtn').forEach(b => b.classList.remove('active'));
+  document.getElementById('mode-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+function renderFilters() {
+  const stages = ['Semua','Tahap 1','Tahap 2','Tahap 3','Tahap 4','Tahap 5','Tahap 6'];
+  document.getElementById('stageFilters').innerHTML = stages.map(s =>
+    `<button class="chip ${activeStage===s?'active':''}" onclick="activeStage='${s}';renderFilters();renderSurahs();">${s}</button>`
+  ).join('');
+}
+function renderSurahs() {
+  const list = activeStage==='Semua' ? SURAHS : SURAHS.filter(x => x[1]===activeStage);
+  document.getElementById('surahGrid').innerHTML = list.map(x => {
+    const isOk = doneSet.has(x[0]);
+    return `<div class="card">
+      <div class="card-top"><span class="tag">${x[1]}</span><span style="font-size:12px;color:#556;">QS. ${x[0]} · ${x[3]} Ayat</span></div>
+      <div class="s-name">${x[2]}</div>
+      <div class="s-tj"><strong>Fokus Tajwid:</strong> ${x[4]}</div>
+      <button class="done-btn ${isOk?'ok':''}" onclick="toggleDone(${x[0]})">${isOk?'Sudah Lancar (Talaqqi)':'Tandai Lancar'}</button>
+    </div>`;
+  }).join('');
+}
+function renderTracker() {
+  const c = doneSet.size;
+  const pct = Math.round((c / SURAHS.length) * 100);
+  document.getElementById('progText').textContent = `${c} / ${SURAHS.length} Surah Lancar (${pct}%)`;
+  document.getElementById('progFill').style.width = pct + '%';
+  const stages = ['Tahap 1','Tahap 2','Tahap 3','Tahap 4','Tahap 5','Tahap 6'];
+  document.getElementById('trackerSummary').innerHTML = stages.map(st => {
+    const items = SURAHS.filter(x => x[1]===st);
+    const ok = items.filter(x => doneSet.has(x[0])).length;
+    return `<div class="card"><div class="s-name">${st}</div><div class="s-meta">${ok} dari ${items.length} surah tuntas</div><div class="s-tj">${items.map(i=>i[2]).join(', ')}</div></div>`;
+  }).join('');
+}
+let actx = null, osc1 = null, osc2 = null;
+function toggleAmbient() {
+  const btn = document.getElementById('ambBtn');
+  if (actx) {
+    actx.close(); actx = null; btn.textContent = 'Putar Suasana Tenang'; btn.classList.remove('active'); return;
+  }
+  actx = new (window.AudioContext || window.webkitAudioContext)();
+  const g = actx.createGain(); g.gain.value = 0.035; g.connect(actx.destination);
+  osc1 = actx.createOscillator(); osc1.type = 'sine'; osc1.frequency.value = 220; osc1.connect(g); osc1.start();
+  osc2 = actx.createOscillator(); osc2.type = 'sine'; osc2.frequency.value = 330; osc2.connect(g); osc2.start();
+  btn.textContent = 'Hentikan Suasana Tenang'; btn.classList.add('active');
+}
+renderFilters(); renderSurahs(); renderTracker();
+</script>
+</body>
+</html>

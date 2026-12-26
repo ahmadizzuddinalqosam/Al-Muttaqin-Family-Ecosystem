@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only" />
   <title>Kartu Kenangan & Jurnal 7 Malam (Gerakan IV) — 500+ Tanya Jawab Orang Tua & Anak</title>
@@ -29,8 +30,8 @@
     .p-link .l { font-family: 'EB Garamond', system-ui, sans-serif; font-size: 9.5px; font-weight: 700; color: var(--muted); }
     .p-link.active { background: var(--mint-mist); border-color: var(--ink-main); box-shadow: inset 0 0 0 1px var(--ink-main); }
     .p-link.active .r, .p-link.active .l { color: var(--ink-main); }
-    .masthead { background-color: var(--paper);  background: linear-gradient(155deg, var(--paper) 0%, var(--ivory) 100%); border: 1px solid var(--gold-soft); border-top: 4px solid var(--ink-main); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
-    .badge { display: inline-block; font-family: 'EB Garamond', system-ui, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-accent); background: var(--mint-mist); border: 1px solid #C8DDD0; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .masthead { background-color: var(--paper);  background: linear-gradient(155deg, var(--paper) 0%, var(--ivory) 100%); border: 1px solid var(--gold-soft); box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); border-radius: 14px; padding: 18px; margin-bottom: 16px; }
+    .badge { display: inline-block; font-family: 'EB Garamond', system-ui, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-accent); background: var(--mint-mist); border: 1px solid #C8DDD0; padding: 4px 10px; border-radius: 6px; margin-bottom: 8px; }
     .kicker { font-family: 'EB Garamond', system-ui, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
     h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(26px, 6.8vw, 34px); font-weight: 700; line-height: 1.08; color: var(--ink-main); margin-bottom: 8px; }
     .epi { font-style: italic; font-size: 14.2px; color: var(--body-ink); border-left: 3px solid var(--gold); padding-left: 12px; }
@@ -38,7 +39,7 @@
     .media-box { background: var(--alabaster); border: 1px solid var(--gold-soft); border-radius: 12px; padding: 14px; margin-bottom: 14px; }
     audio { width: 100%; margin-top: 8px; }
     video { width: 100%; border-radius: 10px; border: 1px solid var(--gold-soft); background: #F4EDE0; display: block; }
-    .section-h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20px; font-weight: 700; color: var(--ink-main); margin: 4px 0 10px; padding-bottom: 5px; border-bottom: 1px solid var(--rule); }
+    .section-h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20px; font-weight: 700; color: var(--ink-main); margin: 4px 0 10px; padding-bottom: 5px; box-shadow: inset 0 -1px 0 rgba(128,128,128,0.16); }
     .whisper-item { background: var(--alabaster); border: 1px solid var(--rule); border-left: 3px solid var(--ink-main); border-radius: 10px; padding: 11px 13px; margin-bottom: 9px; list-style: none; }
     .whisper-bab { font-family: 'EB Garamond', system-ui, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
     .whisper-text { font-size: 13.8px; font-style: italic; }
@@ -49,11 +50,11 @@
     .btn-primary { background: var(--ink-main); color: #FFFFFF; border: 1px solid var(--ink-main); flex: 1 1 160px; }
     .btn-secondary { background: var(--paper); color: var(--ink-main); border: 1px solid var(--gold-soft); flex: 1 1 120px; }
     .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
-    .footer { text-align: center; padding-top: 12px; border-top: 1px solid var(--rule); font-family: 'EB Garamond', system-ui, sans-serif; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
+    .footer { text-align: center; padding-top: 12px; box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); font-family: 'EB Garamond', system-ui, sans-serif; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
     .footer strong { color: var(--ink-main); }
 
     .night-pills { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
-    .night-btn { appearance: none; flex: 0 0 auto; min-height: 40px; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--rule); background: var(--alabaster); font-family: 'EB Garamond', sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; }
+    .night-btn { appearance: none; flex: 0 0 auto; min-height: 40px; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--rule); background: var(--alabaster); font-family: 'EB Garamond', sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); cursor: pointer; }
     .night-btn.active { background: var(--ink-main); color: #FFF; border-color: var(--ink-main); }
     .night-btn.filled:not(.active) { border-color: var(--gold); color: var(--ink-main); background: var(--ivory); }
     .field-input, .journal-input { width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--gold-soft); background: var(--alabaster); font-family: 'Lora', Georgia, serif; font-size: 14px; color: var(--body-ink); margin-bottom: 9px; }
@@ -70,7 +71,7 @@
     <header class="masthead">
       <div class="badge" id="timeBadge">Lentera Malam • 100% Buku Utuh Offline</div>
       <div class="kicker">Portal Lintas-Indra IV &bull; Studio Co-Authorship (Bab 10&ndash;12)</div>
-      <h1>Kartu Kenangan &amp; Jurnal 7 Malam</h1>
+      <h1><img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Majelis Ta'lim Al Muttaqin" width="32" height="32" style="height:32px;width:auto;vertical-align:middle;border-radius:6px;margin-right:8px;" />Kartu Kenangan &amp; Jurnal 7 Malam</h1>
       <p class="epi">Abadikan pertanyaan paling polos dan menyentuh dari ananda malam ini ke dalam Kartu Kenangan PNG siap simpan atau kirim ke pasangan.</p>
     </header>
     <section class="card">
@@ -97,7 +98,7 @@
       <div>Seluruh 510 dialog &amp; 28 lukisan cat air tersedia 100% utuh di buku cetak tanpa perlu HP.</div>
     <div style="margin-top:10px;font-size:0.88em;"><a href="buku-500-tanya-jawab.html" style="color:inherit;text-decoration:underline;margin-right:14px;">&larr; Halaman Buku 500+ Tanya Jawab</a><a href="kolaborasi-almuttaqin-aljairy.html" style="color:inherit;text-decoration:underline;">Katalog Kolaborasi Al-Muttaqin &times; Al-Jairy</a></div>
     
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
   </main>
   

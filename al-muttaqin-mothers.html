@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Al-Muttaqin Mothers (Ummahat) — Madrasah Pertama Keluarga | Majelis Ta'lim Al-Muttaqin</title>
 <meta name="description" content="Ruang pengajian ibu-ibu Ummahat Al-Muttaqin yang hangat, nyaman dibaca, 11 seri buku Muslimat A5, dan 100% Privasi Terjaga.">
@@ -51,7 +52,7 @@ img { display: block; max-width: 100%; }
   z-index: 40;
   background: rgba(250, 244, 232, 0.94);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 0 var(--line);
   padding: 12px clamp(16px, 4vw, 48px);
   display: flex;
   flex-wrap: wrap;
@@ -71,7 +72,7 @@ img { display: block; max-width: 100%; }
   gap: 8px;
   background: var(--page);
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 6px;
   padding: 5px 8px 5px 14px;
   font-size: 0.78rem;
   color: var(--muted);
@@ -83,7 +84,7 @@ img { display: block; max-width: 100%; }
   font-family: var(--display);
   font-weight: 700;
   padding: 4px 11px;
-  border-radius: 999px;
+  border-radius: 6px;
   cursor: pointer;
   font-size: 0.82rem;
   transition: all 0.2s var(--ease);
@@ -167,7 +168,7 @@ img { display: block; max-width: 100%; }
   gap: 10px;
   align-self: flex-start;
   padding: 13px 24px;
-  border-radius: 999px;
+  border-radius: 6px;
   background: var(--plum-soft);
   color: var(--plum);
   border: 2px solid var(--plum);
@@ -204,7 +205,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 880px) {
   .open-book { grid-template-columns: 1fr; }
   .open-book::after { display: none; }
-  .folio-page.right { border-left: 0; border-top: 1px solid var(--line); }
+  .folio-page.right { border-left: 0; box-shadow: inset 0 1px 0 var(--line); }
 }
 
 /* SIGNATURE MOMENT 2: INTERACTIVE BOOK-SPINE SHELF */
@@ -276,7 +277,7 @@ img { display: block; max-width: 100%; }
   display: inline-block;
   align-self: flex-start;
   padding: 4px 12px;
-  border-radius: 999px;
+  border-radius: 6px;
   background: var(--plum-soft);
   color: var(--plum);
   font-size: 0.72rem;
@@ -329,7 +330,7 @@ img { display: block; max-width: 100%; }
 /* BRIGHT FOOTER */
 .m-footer {
   background: var(--apricot);
-  border-top: 1px solid var(--line);
+  box-shadow: inset 0 1px 0 var(--line);
   padding: 40px clamp(16px, 4vw, 48px);
   margin-top: 32px;
 }
@@ -345,7 +346,7 @@ img { display: block; max-width: 100%; }
 .navs { display: flex; flex-wrap: wrap; gap: 10px; }
 .navs a {
   padding: 8px 14px;
-  border-radius: 999px;
+  border-radius: 6px;
   background: var(--page);
   border: 1px solid var(--line);
   font-size: 0.8rem;
@@ -399,12 +400,12 @@ body::after {
   position: fixed; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); right: 14px; z-index: 9500;
   display: inline-flex; align-items: center; gap: 8px;
   background: #144A39; color: #FFFDF7; border: 2px solid #D6A13B;
-  border-radius: 999px; padding: 8px 14px; font-size: 12px; font-weight: 800;
+  border-radius: 6px; padding: 8px 14px; font-size: 12px; font-weight: 800;
   box-shadow: 0 6px 18px rgba(20,74,57,0.28); cursor: pointer; touch-action: manipulation;
   transition: transform 0.1s ease;
 }
 #mom-tasbih:active { transform: scale(0.95); }
-.mom-t-cnt { background: #D6A13B; color: #142B23; padding: 2px 8px; border-radius: 999px; font-weight: 900; }
+.mom-t-cnt { background: #D6A13B; color: #142B23; padding: 2px 8px; border-radius: 6px; font-weight: 900; }
 
 </style>
 
@@ -434,7 +435,7 @@ body::after {
   }
   .mk-pilar-box h2 { font-size:clamp(1.35rem,3vw,1.85rem); margin-bottom:6px; color:#2A2024; }
   .mk-pilar-sub { font-size:0.9rem; color:#5A4B51; margin-bottom:16px; }
-  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius:999px; border:1px solid rgba(58,33,48,0.18); margin-bottom:12px; color:#3A2130; }
+  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius: 6px; border:1px solid rgba(58,33,48,0.18); margin-bottom:12px; color:#3A2130; }
   .mk-chk-grid { display:grid; gap:10px; margin-bottom:16px; }
   .mk-chk-row { display:flex; align-items:center; gap:10px; padding:11px 14px; border-radius:10px; border:1px solid rgba(58,33,48,0.18); cursor:pointer; font-size:0.92rem; }
   .mk-chk-row input { width:18px; height:18px; accent-color:#3A2130; }
@@ -442,7 +443,7 @@ body::after {
   .mk-p-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
   .mk-p-btn { display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border-radius:10px; background:#3A2130; color:#FFFFFF; font-weight:700; font-size:0.85rem; border:none; cursor:pointer; text-decoration:none; }
   .mk-p-btn.ghost { background:transparent; color:#2A2024; border:1px solid rgba(58,33,48,0.18); }
-  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; border-top:1px solid rgba(58,33,48,0.18); }
+  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; box-shadow: inset 0 1px 0 rgba(58,33,48,0.18); }
   #mk-p-secret { margin-top:16px; padding:12px 16px; border-radius:10px; border:1px dashed #3A2130; font-size:0.85rem; opacity:0; transition:opacity .4s ease; }
   #mk-p-secret.revealed { opacity:1; }
 </style>
@@ -468,7 +469,7 @@ body::after {
         <div class="kicker">Pilar 04 · Majelis Ibu-Ibu &amp; Muslimat</div>
         <h1 class="folio-h1">Madrasah Pertama Keluarga, Penyejuk Rumah Tangga.</h1>
         <p class="folio-p">Ruang pengajian ibu-ibu yang hangat, santun, dan nyaman dibaca—memadukan kajian fikih rumah tangga, tahsin, 11 seri buku Muslimat ISO A5, serta privasi penuh tanpa foto wajah.</p>
-        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-plum">Gabung Pengajian Ibu-Ibu →</a>
+        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener noreferrer" class="btn-plum">Gabung Pengajian Ibu-Ibu →</a>
       </div>
       <div class="folio-page right">
         <figure class="hearth-frame">
@@ -503,7 +504,7 @@ body::after {
           <h3 id="rpTitle">Pengajian Rutin Muslimat</h3>
           <p id="rpDesc">Kajian kitab fikih ibadah, adab keluarga sakinah, dan penguatan rohani ibu-ibu setiap pekan di Musholla Al-Muttaqin dengan suasana hangat dan ramah jamaah.</p>
         </div>
-        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-plum">Tanya Jadwal &amp; Katalog Buku →</a>
+        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener noreferrer" class="btn-plum">Tanya Jadwal &amp; Katalog Buku →</a>
       </article>
     </div>
   </section>
@@ -545,18 +546,18 @@ body::after {
 </section>
 
 <!-- AM_REAL_PHOTO_STRIP_START -->
-<section aria-label="Potret Ruang Ummahat • 100% Zero Face Muslimah" style="background:#F8F5EB;padding:48px 16px;border-top:1px solid rgba(18,90,62,0.12);">
+<section aria-label="Potret Ruang Ummahat • 100% Zero Face Muslimah" style="background:#F8F5EB;padding:48px 16px;box-shadow: inset 0 1px 0 rgba(18,90,62,0.12);">
   <div style="max-width:1160px;margin:0 auto;">
     <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:22px;">
       <div>
         <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#9A6D14;margin-bottom:4px;">BUKTI NYATA LAPANGAN • FOTO ASLI</div>
         <h2 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#2F523A;">Potret Ruang Ummahat • 100% Zero Face Muslimah</h2>
       </div>
-      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#2F523A;text-decoration:none;border:1.5px solid #2F523A;padding:8px 14px;border-radius:999px;">Lihat Semua Rekap Cerita →</a>
+      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#2F523A;text-decoration:none;border:1.5px solid #2F523A;padding:8px 14px;border-radius: 6px;">Lihat Semua Rekap Cerita →</a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;">
       <a href="dokumentasi-kegiatan.html?id=JJK-04" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="foto-mothers-hero-v2.jpg" alt="Sarana Ibadah Ummahat" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -566,7 +567,7 @@ body::after {
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-07" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="jejak-07-tawaquf.jpg" alt="Tradisi Tawaquf Majelis" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -576,7 +577,7 @@ body::after {
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-10" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-kids-01.jpg" alt="Dukungan Wali Santri" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -607,7 +608,7 @@ body::after {
     </nav>
   </div>
 
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
 
 <script>

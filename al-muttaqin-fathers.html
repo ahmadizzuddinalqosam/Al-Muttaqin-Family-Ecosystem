@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Al Muttaqin Fathers (Rijalul Muttaqin) — Portal Pengajian Bapak-Bapak | Majelis Ta'lim Al Muttaqin</title>
 <meta name="description" content="Ayah Berilmu, Keluarga Bertakwa. Portal Rijalul Muttaqin dengan logbook kajian, jadwal imam, 13 buku A5, dan Qawwam Series.">
@@ -33,7 +34,7 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: center; justify-content: space-between;
   padding: 14px clamp(18px, 4vw, 52px);
   background: rgba(17,22,24,0.94); backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 0 var(--line);
 }
 .c-brand { font-family: 'Cinzel', serif; font-size: 1rem; letter-spacing: 0.14em; color: var(--brass); font-weight: 700; }
 .c-links { display: flex; gap: 22px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
@@ -66,12 +67,12 @@ h1 { font-family: 'Cinzel', serif; font-size: clamp(2.1rem, 4.2vw, 3.6rem); line
 .compass-frame img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
 @media (max-width: 860px) { .ledger-hero { grid-template-columns: 1fr; } }
 
-.l-sec { max-width: 1180px; margin: 0 auto; padding: 56px clamp(18px, 4vw, 48px); border-top: 1px solid var(--line); }
+.l-sec { max-width: 1180px; margin: 0 auto; padding: 56px clamp(18px, 4vw, 48px); box-shadow: inset 0 1px 0 var(--line); }
 .l-h2 { font-family: 'Cinzel', serif; font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 10px 0 28px; color: var(--map); }
 
 /* CAPTAIN'S LOGBOOK TABLE */
 .logbook { width: 100%; border-collapse: collapse; font-family: 'IBM Plex Mono', monospace; font-size: 0.82rem; }
-.logbook th, .logbook td { padding: 16px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.logbook th, .logbook td { padding: 16px 14px; box-shadow: 0 1px 0 var(--line); text-align: left; }
 .logbook th { color: var(--brass); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; background: var(--slate); }
 .logbook td.title { font-family: 'Newsreader', serif; font-size: 1.05rem; color: var(--map); }
 .logbook td.desc { font-family: 'Newsreader', serif; font-size: 0.96rem; color: var(--muted); }
@@ -86,7 +87,7 @@ h1 { font-family: 'Cinzel', serif; font-size: clamp(2.1rem, 4.2vw, 3.6rem); line
 .qawwam-split { display: grid; grid-template-columns: 1fr 1.1fr; gap: 36px; align-items: start; }
 .q-box { background: var(--slate); border: 1px solid var(--brass); padding: 26px; }
 .q-score { font-family: 'Cinzel', serif; font-size: 2.3rem; color: var(--brass); margin: 8px 0 16px; }
-.q-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 0.98rem; cursor: pointer; }
+.q-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; box-shadow: inset 0 1px 0 var(--line); font-size: 0.98rem; cursor: pointer; }
 .q-item input { accent-color: var(--brass); width: 17px; height: 17px; }
 .gear-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .gear-card { border: 1px solid var(--line); background: var(--slate); padding: 8px; text-align: center; }
@@ -95,7 +96,7 @@ h1 { font-family: 'Cinzel', serif; font-size: clamp(2.1rem, 4.2vw, 3.6rem); line
 @media (max-width: 860px) { .qawwam-split { grid-template-columns: 1fr; } }
 
 #eco-adaptive-hub { max-width: 1180px; margin: 0 auto; padding: 40px clamp(18px, 4vw, 48px); }
-.f-footer { border-top: 1px solid var(--line); padding: 42px clamp(18px, 4vw, 52px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--muted); }
+.f-footer { box-shadow: inset 0 1px 0 var(--line); padding: 42px clamp(18px, 4vw, 52px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--muted); }
 .f-footer a:hover { color: var(--brass); }
 </style>
 
@@ -121,7 +122,7 @@ html, body {
 }
 .topbar {
   background: rgba(13, 21, 18, 0.94) !important;
-  border-bottom: 2px solid #D4A146 !important;
+  box-shadow: 0 2px 0 #D4A146 !important;
 }
 .brand { color: #F4EFE6 !important; }
 .pill {
@@ -230,7 +231,7 @@ body::after {
   }
   .mk-pilar-box h2 { font-size:clamp(1.35rem,3vw,1.85rem); margin-bottom:6px; color:#F2EDE4; }
   .mk-pilar-sub { font-size:0.9rem; color:#9BA5A9; margin-bottom:16px; }
-  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius:999px; border:1px solid rgba(197,155,67,0.3); margin-bottom:12px; color:#C59B43; }
+  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius: 6px; border:1px solid rgba(197,155,67,0.3); margin-bottom:12px; color:#C59B43; }
   .mk-chk-grid { display:grid; gap:10px; margin-bottom:16px; }
   .mk-chk-row { display:flex; align-items:center; gap:10px; padding:11px 14px; border-radius:10px; border:1px solid rgba(197,155,67,0.3); cursor:pointer; font-size:0.92rem; }
   .mk-chk-row input { width:18px; height:18px; accent-color:#C59B43; }
@@ -238,7 +239,7 @@ body::after {
   .mk-p-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
   .mk-p-btn { display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border-radius:10px; background:#C59B43; color:#111618; font-weight:700; font-size:0.85rem; border:none; cursor:pointer; text-decoration:none; }
   .mk-p-btn.ghost { background:transparent; color:#F2EDE4; border:1px solid rgba(197,155,67,0.3); }
-  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; border-top:1px solid rgba(197,155,67,0.3); }
+  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; box-shadow: inset 0 1px 0 rgba(197,155,67,0.3); }
   #mk-p-secret { margin-top:16px; padding:12px 16px; border-radius:10px; border:1px dashed #C59B43; font-size:0.85rem; opacity:0; transition:opacity .4s ease; }
   #mk-p-secret.revealed { opacity:1; }
 </style>
@@ -264,7 +265,7 @@ body::after {
       <div class="mono">Pilar 05 · Al-Muttaqin Fathers · Rawa Buaya</div>
       <h1>Ayah Berilmu, Keluarga Bertakwa.</h1>
       <p class="hero-lead">Mengokohkan aqidah, sunnah, dan tanggung jawab Qawwam melalui kajian kitab bersanad, halaqah tahsin, jadwal imam harian, dan 13 seri buku cetak ISO A5.</p>
-      <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-brass">Gabung Majelis Bapak-Bapak →</a>
+      <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener noreferrer" class="btn-brass">Gabung Majelis Bapak-Bapak →</a>
     </div>
     <figure class="compass-frame">
       <img src="./foto-fathers-hero.jpg" alt="Pengajian Bapak-Bapak Al-Muttaqin Fathers">
@@ -341,18 +342,18 @@ body::after {
 </section>
 
 <!-- AM_REAL_PHOTO_STRIP_START -->
-<section aria-label="Potret Nyata Khidmat Rijalul Muttaqin" style="background:#F8F5EB;padding:48px 16px;border-top:1px solid rgba(18,90,62,0.12);">
+<section aria-label="Potret Nyata Khidmat Rijalul Muttaqin" style="background:#F8F5EB;padding:48px 16px;box-shadow: inset 0 1px 0 rgba(18,90,62,0.12);">
   <div style="max-width:1160px;margin:0 auto;">
     <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:22px;">
       <div>
         <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#9A6D14;margin-bottom:4px;">BUKTI NYATA LAPANGAN • FOTO ASLI</div>
         <h2 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#125A3E;">Potret Nyata Khidmat Rijalul Muttaqin</h2>
       </div>
-      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#125A3E;text-decoration:none;border:1.5px solid #125A3E;padding:8px 14px;border-radius:999px;">Lihat Semua Rekap Cerita →</a>
+      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#125A3E;text-decoration:none;border:1.5px solid #125A3E;padding:8px 14px;border-radius: 6px;">Lihat Semua Rekap Cerita →</a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;">
       <a href="dokumentasi-kegiatan.html?id=JJK-09" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-imam-01.jpg" alt="Mihrab & Kader Imam" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -362,7 +363,7 @@ body::after {
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-02" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-maulid-02.jpg" alt="Tausiyah & Keteladanan" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -372,7 +373,7 @@ body::after {
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-03" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-imam-02.jpg" alt="Shaf Tarawih Penuh" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -398,7 +399,7 @@ body::after {
     <a href="al-muttaqin-mothers.html">Mothers</a>
   </div>
 
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 
 <p class="isak-335-note" style="font-size:12px;opacity:0.85;margin-top:8px;line-height:1.5;">Transparansi Kas (ISAK 335): memisahkan Aset Neto Dengan Pembatasan (ZISWAF &amp; dana acara terikat) dan Aset Neto Tanpa Pembatasan (operasional harian) — Majelis Ta'lim Al-Muttaqin, Musholla Al-Muttaqin.</p>
 </footer>

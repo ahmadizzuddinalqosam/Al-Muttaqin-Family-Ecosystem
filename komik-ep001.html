@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Web Reader — Komik Perdana Kisah Al-Muttaqin Ep.001: Yuk, Mengucapkan Salam!</title>
 <style>
@@ -78,7 +79,7 @@
     font-size: 13px;
     font-weight: 700;
     padding: 7px 12px;
-    border-radius: 999px;
+    border-radius: 6px;
     cursor: pointer;
     transition: background-color 0.15s ease;
   }
@@ -116,7 +117,7 @@
     font-size: 12px;
     font-weight: 800;
     padding: 4px 10px;
-    border-radius: 999px;
+    border-radius: 6px;
     margin-bottom: 8px;
   }
   .hero-banner h1 {
@@ -173,7 +174,7 @@
   .panel-dialogue {
     padding: 14px 16px;
     background: #ffffff;
-    border-top: 1.5px solid var(--border);
+    box-shadow: inset 0 1px 0 rgba(128,128,128,0.16);
   }
   .narration {
     background: #fef6e4;
@@ -195,7 +196,7 @@
     font-size: 12px;
     font-weight: 800;
     padding: 2px 8px;
-    border-radius: 999px;
+    border-radius: 6px;
     margin-right: 6px;
     text-transform: uppercase;
   }
@@ -514,17 +515,9 @@
   }
 
   function speakCurrent() {
-    if (!('speechSynthesis' in window)) {
-      alert('Fitur suara otomatis belum didukung browser ini, silakan baca langsung bersama keluarga.');
-      return;
-    }
-    window.speechSynthesis.cancel();
-    const target = currentMode === 'page' ? [panels[currentPanel]] : panels;
-    const text = target.map(p => p.querySelector('.panel-dialogue').innerText).join('. ');
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'id-ID';
-    u.rate = 0.95;
-    window.speechSynthesis.speak(u);
+    playChime(587.33);
+    const target = currentMode === 'page' ? panels[currentPanel] : panels[0];
+    if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   function answerQuiz(btn, isCorrect, feedbackId) {

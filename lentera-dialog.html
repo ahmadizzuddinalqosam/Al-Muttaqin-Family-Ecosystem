@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only" />
   <title>Lentera Dialog Malam — Pendamping Lintas-Indra Buku 500+ Tanya Jawab Orang Tua &amp; Anak</title>
@@ -53,7 +54,7 @@
     .masthead { background-color: var(--paper); 
       background: linear-gradient(155deg, var(--paper) 0%, var(--ivory) 100%);
       border: 1px solid var(--gold-soft);
-      border-top: 4px solid var(--ink-main);
+      box-shadow: inset 0 1px 0 rgba(128,128,128,0.16);
       border-radius: 14px;
       padding: 20px 18px 18px;
       margin-bottom: 18px;
@@ -74,7 +75,7 @@
       background: var(--mint-mist);
       border: 1px solid #C8DDD0;
       padding: 4px 10px;
-      border-radius: 999px;
+      border-radius: 6px;
       margin-bottom: 10px;
     }
 
@@ -112,7 +113,7 @@
       font-size: 11.5px;
       font-weight: 600;
       padding: 6px 11px;
-      border-radius: 999px;
+      border-radius: 6px;
     }
 
     /* 4-Movement Selector */
@@ -296,7 +297,7 @@
     .script-box {
       margin-top: 12px;
       padding-top: 12px;
-      border-top: 1px dashed var(--gold-soft);
+      box-shadow: inset 0 1px 0 rgba(128,128,128,0.16);
       font-size: 14px;
       color: var(--body-ink);
     }
@@ -351,7 +352,7 @@
       color: var(--ink-main);
       margin: 6px 0 10px;
       padding-bottom: 6px;
-      border-bottom: 1px solid var(--rule);
+      box-shadow: inset 0 -1px 0 rgba(128,128,128,0.16);
     }
 
     .whisper-list {
@@ -431,7 +432,7 @@
       flex: 0 0 auto;
       min-height: 40px;
       padding: 8px 12px;
-      border-radius: 999px;
+      border-radius: 6px;
       border: 1px solid var(--rule);
       background: var(--alabaster);
       font-family: 'EB Garamond', system-ui, sans-serif;
@@ -546,7 +547,7 @@
     .footer {
       text-align: center;
       padding-top: 14px;
-      border-top: 1px solid var(--rule);
+      box-shadow: inset 0 1px 0 rgba(128,128,128,0.16);
       font-family: 'EB Garamond', system-ui, sans-serif;
       font-size: 11.5px;
       color: var(--muted);
@@ -561,7 +562,7 @@
     <header class="masthead">
       <div class="time-greeting" id="timeGreeting">Lentera Malam &bull; Cahaya Tenang</div>
       <div class="masthead-kicker">Portal Lintas-Indra &bull; Pustaka Keluarga Al-Muttaqin</div>
-      <h1>Lentera Dialog Malam</h1>
+      <h1><img src="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/assets/logo/LOGO_AL_MUTTAQIN_MASTER_RESOLUSI_2000PX_TRANSPARAN.png" alt="Logo Majelis Ta'lim Al Muttaqin" width="32" height="32" style="height:32px;width:auto;vertical-align:middle;border-radius:6px;margin-right:8px;" />Lentera Dialog Malam</h1>
       <p>Pendamping suara pengantar, jeda hening 3 menit, jurnal 7 malam, dan kartu kenangan untuk buku <strong>500+ Tanya Jawab Orang Tua &amp; Anak</strong>.</p>
       <span class="offline-pill">100% Buku Utuh Tanpa HP &bull; Bebas Iklan &bull; Privat di Perangkat Anda</span>
     </header>
@@ -641,7 +642,7 @@
       <div>Karya Ahmad Izzuddin Al Qosam, S.H. &bull; Majelis Ta'lim Al-Muttaqin Press</div>
       <div>Seluruh 510 dialog &amp; 28 lukisan cat air tersedia utuh di dalam buku cetak.</div>
     
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
   </main>
 
@@ -812,39 +813,17 @@
       btnChime.addEventListener("click", toggleChime);
 
       function stopSpeech() {
-        if ("speechSynthesis" in window) {
-          window.speechSynthesis.cancel();
-        }
         isSpeaking = false;
-        btnSpeak.textContent = "Putar Pengantar Suara";
-        elAudioStatus.textContent = "Siap dibacakan";
+        btnSpeak.textContent = "Mode Baca Tenang";
+        elAudioStatus.textContent = "Naskah siap dibaca dengan tenang";
       }
 
       function toggleSpeech() {
-        if (!("speechSynthesis" in window)) {
-          elAudioStatus.textContent = "Browser ini belum mendukung suara otomatis; silakan baca teks di bawah.";
-          return;
-        }
-        if (isSpeaking) {
-          stopSpeech();
-          return;
-        }
-        window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(MOVEMENTS[currentG].script);
-        utter.lang = "id-ID";
-        utter.rate = 0.92;
-        utter.pitch = 1.0;
-        const voices = window.speechSynthesis.getVoices();
-        const idVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("id"));
-        if (idVoice) utter.voice = idVoice;
-        utter.onstart = () => {
-          isSpeaking = true;
-          btnSpeak.textContent = "Hentikan Suara";
-          elAudioStatus.textContent = "Sedang membacakan pengantar...";
-        };
-        utter.onend = () => stopSpeech();
-        utter.onerror = () => stopSpeech();
-        window.speechSynthesis.speak(utter);
+        isSpeaking = !isSpeaking;
+        btnSpeak.textContent = isSpeaking ? "Keluar Mode Fokus" : "Mode Baca Tenang";
+        elAudioStatus.textContent = isSpeaking
+          ? "Mode baca tenang aktif — silakan simak naskah di bawah."
+          : "Naskah siap dibaca dengan tenang";
       }
 
       btnSpeak.addEventListener("click", toggleSpeech);

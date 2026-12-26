@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Al Muttaqin Brothers — Pilar 02 Majelis Ta'lim Al Muttaqin</title>
 <meta name="description" content="Ruang gerak pemuda masjid: kajian tajam, hadroh, musyawarah lapangan, dan ukhuwah Ruang Terpisah Putra &amp; Putri.">
@@ -33,7 +34,7 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: center; justify-content: space-between;
   padding: 14px clamp(16px, 4vw, 48px);
   background: rgba(13,15,18,0.92); backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 0 var(--line);
   font-family: 'JetBrains Mono', monospace; font-size: 0.74rem;
 }
 .hud-id { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.08em; }
@@ -59,7 +60,7 @@ img { display: block; max-width: 100%; }
 /* POSTER SPLIT HERO */
 .zine-hero {
   display: grid; grid-template-columns: 1.15fr 1fr; min-height: 78vh;
-  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 0 var(--line);
 }
 .zine-left {
   padding: clamp(32px, 5vw, 72px) clamp(18px, 4vw, 48px);
@@ -79,16 +80,16 @@ h1 span { color: var(--amber); }
   background: rgba(13,15,18,0.86); border: 1px solid var(--amber); padding: 14px 16px;
   font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; display: flex; justify-content: space-between;
 }
-@media (max-width: 900px) { .zine-hero { grid-template-columns: 1fr; } .zine-right { border-left: none; border-top: 1px solid var(--line); } }
+@media (max-width: 900px) { .zine-hero { grid-template-columns: 1fr; } .zine-right { border-left: none; box-shadow: inset 0 1px 0 var(--line); } }
 
 /* SPLIT-FLAP DEPARTURE BOARD */
-.sec { padding: clamp(52px, 6vw, 88px) clamp(18px, 4vw, 48px); border-bottom: 1px solid var(--line); }
+.sec { padding: clamp(52px, 6vw, 88px) clamp(18px, 4vw, 48px); box-shadow: 0 1px 0 var(--line); }
 .sec-h2 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3.6vw, 3rem); text-transform: uppercase; letter-spacing: -0.03em; margin: 10px 0 28px; }
 
 .board { border: 1px solid var(--line); background: var(--steel); }
 .board-row {
   display: grid; grid-template-columns: 90px 1.2fr 1.4fr 140px; gap: 16px; align-items: center;
-  padding: 18px 20px; border-bottom: 1px solid var(--line);
+  padding: 18px 20px; box-shadow: 0 1px 0 var(--line);
   font-family: 'JetBrains Mono', monospace; font-size: 0.82rem;
 }
 .board-row:last-child { border-bottom: none; }
@@ -109,13 +110,13 @@ h1 span { color: var(--amber); }
 .tracker-score { font-family: 'Syne', sans-serif; font-size: 2.6rem; color: var(--amber); line-height: 1; margin: 8px 0 18px; }
 .check-item {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 12px 0; border-top: 1px solid var(--line); cursor: pointer; font-size: 0.9rem;
+  padding: 12px 0; box-shadow: inset 0 1px 0 var(--line); cursor: pointer; font-size: 0.9rem;
 }
 .check-item input { accent-color: var(--amber); width: 18px; height: 18px; }
 @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
 
 #eco-adaptive-hub { padding: 48px clamp(18px, 4vw, 48px); }
-.b-footer { padding: 40px clamp(18px, 4vw, 48px); border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); }
+.b-footer { padding: 40px clamp(18px, 4vw, 48px); box-shadow: inset 0 1px 0 var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--muted); }
 .b-footer a:hover { color: var(--amber); }
 </style>
 
@@ -142,7 +143,7 @@ html, body {
 }
 .topbar {
   background: rgba(13, 15, 18, 0.94) !important;
-  border-bottom: 2.5px solid #C6FF00 !important;
+  box-shadow: 0 2.5px 0 #C6FF00 !important;
 }
 .chip {
   background: #161A21 !important;
@@ -157,7 +158,7 @@ html, body {
 .hero-title .hl {
   background: #C6FF00 !important;
   color: #0D0F12 !important;
-  border-bottom: 5px solid #FF4D1C !important;
+  box-shadow: 0 5px 0 #FF4D1C !important;
 }
 .hero-frame {
   background: #161A21 !important;
@@ -266,7 +267,7 @@ body::after {
   }
   .mk-pilar-box h2 { font-size:clamp(1.35rem,3vw,1.85rem); margin-bottom:6px; color:#F3F4F6; }
   .mk-pilar-sub { font-size:0.9rem; color:#9CA3AF; margin-bottom:16px; }
-  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius:999px; border:1px solid rgba(243,244,246,0.16); margin-bottom:12px; color:#F59E0B; }
+  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius: 6px; border:1px solid rgba(243,244,246,0.16); margin-bottom:12px; color:#F59E0B; }
   .mk-chk-grid { display:grid; gap:10px; margin-bottom:16px; }
   .mk-chk-row { display:flex; align-items:center; gap:10px; padding:11px 14px; border-radius:10px; border:1px solid rgba(243,244,246,0.16); cursor:pointer; font-size:0.92rem; }
   .mk-chk-row input { width:18px; height:18px; accent-color:#F59E0B; }
@@ -274,7 +275,7 @@ body::after {
   .mk-p-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
   .mk-p-btn { display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border-radius:10px; background:#F59E0B; color:#111618; font-weight:700; font-size:0.85rem; border:none; cursor:pointer; text-decoration:none; }
   .mk-p-btn.ghost { background:transparent; color:#F3F4F6; border:1px solid rgba(243,244,246,0.16); }
-  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; border-top:1px solid rgba(243,244,246,0.16); }
+  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; box-shadow: inset 0 1px 0 rgba(243,244,246,0.16); }
   #mk-p-secret { margin-top:16px; padding:12px 16px; border-radius:10px; border:1px dashed #F59E0B; font-size:0.85rem; opacity:0; transition:opacity .4s ease; }
   #mk-p-secret.revealed { opacity:1; }
 </style>
@@ -292,7 +293,7 @@ body::after {
     <a href="#lapangan">Bukti Gerak</a>
     <a href="index.html">Portal Induk</a>
   </nav>
-  <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-amber">Gabung Pemuda →</a>
+  <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener noreferrer" class="btn-amber">Gabung Pemuda →</a>
 </header>
 
 <div class="marquee" aria-hidden="true">
@@ -308,7 +309,7 @@ body::after {
         <p class="zine-lead" style="margin-top:20px;">Al-Muttaqin Brothers adalah barisan kaderisasi pemuda Musholla Al-Muttaqin—menggabungkan kajian aqidah, hadroh, musyawarah taktis, dan persaudaraan solid tanpa ikhtilat.</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:14px;">
-        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-amber">Masuk Grup Brothers →</a>
+        <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener noreferrer" class="btn-amber">Masuk Grup Brothers →</a>
         <a href="#jadwal" style="padding:10px 18px;border:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:0.75rem;text-transform:uppercase;">Lihat Papan Program</a>
       </div>
     </div>
@@ -406,18 +407,18 @@ body::after {
 </section>
 
 <!-- AM_REAL_PHOTO_STRIP_START -->
-<section aria-label="Potret Nyata Pemuda & Kader Moresco 05" style="background:#F8F5EB;padding:48px 16px;border-top:1px solid rgba(18,90,62,0.12);">
+<section aria-label="Potret Nyata Pemuda & Kader Moresco 05" style="background:#F8F5EB;padding:48px 16px;box-shadow: inset 0 1px 0 rgba(18,90,62,0.12);">
   <div style="max-width:1160px;margin:0 auto;">
     <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:22px;">
       <div>
         <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#9A6D14;margin-bottom:4px;">BUKTI NYATA LAPANGAN • FOTO ASLI</div>
         <h2 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#0B6B3A;">Potret Nyata Pemuda & Kader Moresco 05</h2>
       </div>
-      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#0B6B3A;text-decoration:none;border:1.5px solid #0B6B3A;padding:8px 14px;border-radius:999px;">Lihat Semua Rekap Cerita →</a>
+      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#0B6B3A;text-decoration:none;border:1.5px solid #0B6B3A;padding:8px 14px;border-radius: 6px;">Lihat Semua Rekap Cerita →</a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;">
       <a href="dokumentasi-kegiatan.html?id=JJK-01" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-bedug-01.jpg" alt="Juara I Festival Bedug" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -427,7 +428,7 @@ body::after {
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-02" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-maulid-03.jpg" alt="Kolaborasi Moresco 05" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -437,7 +438,7 @@ body::after {
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-09" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-imam-02.jpg" alt="Imam & Bilal Ramadhan" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -463,7 +464,7 @@ body::after {
     <a href="al-muttaqin-fathers.html">Fathers</a>
   </div>
 
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
 
 <script>

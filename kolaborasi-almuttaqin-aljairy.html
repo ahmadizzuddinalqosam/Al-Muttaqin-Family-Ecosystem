@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light only">
 <title>Katalog Resmi Buku Kolaborasi — Majelis Ta'lim Al-Muttaqin × Yayasan Pontren Modern Al-Jairy</title>
@@ -37,7 +38,7 @@
     position: sticky; top: 0; z-index: 40;
     background: rgba(251, 248, 241, 0.94);
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
+    box-shadow: inset 0 -1px 0 rgba(128,128,128,0.16);
   }
   .topbar {
     display: flex; align-items: center; justify-content: space-between;
@@ -53,14 +54,14 @@
   .btn-pill {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     background: var(--emerald); color: #fff !important; text-decoration: none;
-    padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
+    padding: 10px 18px; border-radius: 6px; font-weight: 600; font-size: 0.9rem;
     border: none; cursor: pointer; transition: transform .15s ease, background .15s ease;
   }
   .btn-pill:hover { background: var(--emerald-mid); transform: translateY(-1px); }
   .btn-outline {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     background: var(--surface); color: var(--emerald); text-decoration: none;
-    padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
+    padding: 10px 18px; border-radius: 6px; font-weight: 600; font-size: 0.9rem;
     border: 1.5px solid var(--emerald); cursor: pointer; transition: background .15s ease;
   }
   .btn-outline:hover { background: var(--surface-warm); }
@@ -69,7 +70,7 @@
   .eyebrow {
     display: inline-block; background: var(--gold-soft); color: #6E4E12;
     font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-    padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
+    padding: 6px 14px; border-radius: 6px; margin-bottom: 18px;
   }
   .hero h1 {
     font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.18; color: var(--emerald);
@@ -98,10 +99,10 @@
     border: 1px solid var(--line); text-align: center;
   }
   .cover-frame img { width: 100%; height: auto; border-radius: 6px; display: block; box-shadow: 0 8px 20px rgba(0,0,0,0.14); }
-  .book-badge { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--emerald); background: #E6F1EC; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+  .book-badge { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--emerald); background: #E6F1EC; padding: 4px 10px; border-radius: 6px; margin-bottom: 8px; }
   .book-meta h3 { font-size: 1.28rem; line-height: 1.28; color: var(--emerald); margin-bottom: 8px; }
   .book-meta p { font-size: 0.93rem; color: var(--ink-soft); }
-  .spec-list { list-style: none; display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 0.92rem; }
+  .spec-list { list-style: none; display: grid; gap: 8px; box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); padding-top: 16px; font-size: 0.92rem; }
   .spec-list li { padding-left: 18px; position: relative; }
   .spec-list li::before { content: "•"; color: var(--gold); font-weight: 900; position: absolute; left: 0; }
   .card-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 6px; }
@@ -129,7 +130,7 @@
   }
   .selector-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 22px; }
   .chip {
-    padding: 9px 15px; border-radius: 999px; border: 1.5px solid var(--line);
+    padding: 9px 15px; border-radius: 6px; border: 1.5px solid var(--line);
     background: #fff; color: var(--ink); font-size: 0.88rem; font-weight: 600; cursor: pointer;
   }
   .chip.active { background: var(--emerald); color: #fff; border-color: var(--emerald); }
@@ -146,7 +147,7 @@
   .credit-org { font-size: 0.85rem; color: var(--ink-soft); }
 
   footer {
-    margin-top: 44px; border-top: 1px solid var(--line); padding: 28px 0 40px;
+    margin-top: 44px; box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); padding: 28px 0 40px;
     text-align: center; font-size: 0.88rem; color: var(--ink-soft);
   }
   footer strong { color: var(--emerald); }
@@ -303,7 +304,7 @@
           </div>
 
           <div class="order-preview" id="orderPreview"></div>
-          <a id="waBtn" href="#" target="_blank" rel="noopener" class="btn-pill" style="padding:13px 24px;font-size:0.96rem;">
+          <a id="waBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-pill" style="padding:13px 24px;font-size:0.96rem;">
             Lanjut Pemesanan via WhatsApp (0851-7110-8518)
           </a>
         </div>
@@ -344,7 +345,7 @@
       Instagram: @majelisalmuttaqin05 • @aljairy.official • @izzuddin29_
     </div>
   
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
 
 <script>

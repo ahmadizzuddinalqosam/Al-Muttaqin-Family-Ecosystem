@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Al Muttaqin Sisters — Pilar 03 Majelis Ta'lim Al Muttaqin</title>
 <meta name="description" content="Ruang belajar keputrian yang teduh, menjaga sanad ilmu dan privasi penuh dengan Privasi Terjaga Policy & No-Camera Zone.">
@@ -31,7 +32,7 @@ img { display: block; max-width: 100%; }
 
 .silk-nav {
   display: flex; align-items: center; justify-content: space-between;
-  padding: 20px clamp(20px, 5vw, 64px); border-bottom: 1px solid var(--hair);
+  padding: 20px clamp(20px, 5vw, 64px); box-shadow: 0 1px 0 var(--hair);
 }
 .silk-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; color: var(--olive); letter-spacing: 0.02em; }
 .silk-links { display: flex; gap: 28px; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
@@ -78,12 +79,12 @@ h1 em { font-style: italic; font-weight: 400; color: var(--terra); }
 /* JOURNAL CHAPTERS */
 .journal-sec {
   max-width: 1160px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 4vw, 48px);
-  border-top: 1px solid var(--hair);
+  box-shadow: inset 0 1px 0 var(--hair);
 }
 .j-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.8vw, 3.2rem); color: var(--olive); font-weight: 600; margin-bottom: 32px; }
 
 .chapter-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-.chapter { border-top: 1px solid var(--olive); padding-top: 18px; }
+.chapter { box-shadow: inset 0 1px 0 var(--olive); padding-top: 18px; }
 .chapter span { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.15rem; color: var(--terra); }
 .chapter h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; color: var(--olive); margin: 6px 0 10px; }
 .chapter p { font-size: 0.9rem; line-height: 1.7; color: var(--muted); }
@@ -149,7 +150,7 @@ button, a { touch-action: manipulation; }
 }
 .spv3-silk-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .spv3-silk-btn {
-  font-size: 11.5px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 700; padding: 6px 12px; border-radius: 6px;
   border: 1px solid rgba(155,106,122,0.5); background: transparent; color: inherit; cursor: pointer;
 }
 .spv3-silk-btn.active { background: #7D4A5B; color: #FAF6EE; border-color: #7D4A5B; }
@@ -174,7 +175,7 @@ body::after {
 #sis-veil-btn {
   position: fixed; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); right: 14px; z-index: 9500;
   background: rgba(91,42,94,0.92); color: #FAF6EE; border: 1.5px solid #D9B89C;
-  border-radius: 999px; padding: 8px 14px; font-size: 11px; font-weight: 700;
+  border-radius: 6px; padding: 8px 14px; font-size: 11px; font-weight: 700;
   letter-spacing: 0.06em; cursor: pointer; backdrop-filter: blur(8px); touch-action: manipulation;
 }
 body.sis-veil-on header, body.sis-veil-on footer { opacity: 0.25; transition: opacity 0.35s ease; }
@@ -208,7 +209,7 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
   }
   .mk-pilar-box h2 { font-size:clamp(1.35rem,3vw,1.85rem); margin-bottom:6px; color:#222B26; }
   .mk-pilar-sub { font-size:0.9rem; color:#515D56; margin-bottom:16px; }
-  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius:999px; border:1px solid rgba(36,53,44,0.18); margin-bottom:12px; color:#24352C; }
+  .mk-time-pill { display:inline-block; font-size:0.78rem; font-weight:700; padding:5px 12px; border-radius: 6px; border:1px solid rgba(36,53,44,0.18); margin-bottom:12px; color:#24352C; }
   .mk-chk-grid { display:grid; gap:10px; margin-bottom:16px; }
   .mk-chk-row { display:flex; align-items:center; gap:10px; padding:11px 14px; border-radius:10px; border:1px solid rgba(36,53,44,0.18); cursor:pointer; font-size:0.92rem; }
   .mk-chk-row input { width:18px; height:18px; accent-color:#24352C; }
@@ -216,7 +217,7 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
   .mk-p-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
   .mk-p-btn { display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border-radius:10px; background:#24352C; color:#FFFFFF; font-weight:700; font-size:0.85rem; border:none; cursor:pointer; text-decoration:none; }
   .mk-p-btn.ghost { background:transparent; color:#222B26; border:1px solid rgba(36,53,44,0.18); }
-  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; border-top:1px solid rgba(36,53,44,0.18); }
+  .mk-cross-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; padding-top:16px; box-shadow: inset 0 1px 0 rgba(36,53,44,0.18); }
   #mk-p-secret { margin-top:16px; padding:12px 16px; border-radius:10px; border:1px dashed #24352C; font-size:0.85rem; opacity:0; transition:opacity .4s ease; }
   #mk-p-secret.revealed { opacity:1; }
 </style>
@@ -240,7 +241,7 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
       <div class="seal">✦ Ruang Privasi Terjaga &amp; Tanpa Publikasi Wajah</div>
       <h1>Keteduhan Belajar, <em>Privasi</em> yang Terjaga.</h1>
       <p class="lead">Ruang aman bagi muslimah muda untuk bertumbuh dalam ilmu, adab, dan persaudaraan yang jernih—tanpa sorotan kamera, dengan sanad keilmuan yang terang.</p>
-      <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener" class="btn-silk">Gabung Halqah Sisters →</a>
+      <a href="https://wa.me/6285171108518?text=Assalamu%27alaikum%20Majelis%20Ta%27lim%20Al-Muttaqin" target="_blank" rel="noopener noreferrer" class="btn-silk">Gabung Halqah Sisters →</a>
     </div>
     <figure class="arch-frame">
       <img src="./foto-sisters-hero-v2.jpg" alt="Sudut Belajar Tenang Al-Muttaqin Sisters (Privasi Terjaga)">
@@ -307,18 +308,18 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
 </section>
 
 <!-- AM_REAL_PHOTO_STRIP_START -->
-<section aria-label="Potret Ruang Pembinaan • 100% Zero Face Muslimah" style="background:#F8F5EB;padding:48px 16px;border-top:1px solid rgba(18,90,62,0.12);">
+<section aria-label="Potret Ruang Pembinaan • 100% Zero Face Muslimah" style="background:#F8F5EB;padding:48px 16px;box-shadow: inset 0 1px 0 rgba(18,90,62,0.12);">
   <div style="max-width:1160px;margin:0 auto;">
     <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:22px;">
       <div>
         <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#9A6D14;margin-bottom:4px;">BUKTI NYATA LAPANGAN • FOTO ASLI</div>
         <h2 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#4A7C59;">Potret Ruang Pembinaan • 100% Zero Face Muslimah</h2>
       </div>
-      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#4A7C59;text-decoration:none;border:1.5px solid #4A7C59;padding:8px 14px;border-radius:999px;">Lihat Semua Rekap Cerita →</a>
+      <a href="dokumentasi-kegiatan.html" style="font-size:0.82rem;font-weight:700;color:#4A7C59;text-decoration:none;border:1.5px solid #4A7C59;padding:8px 14px;border-radius: 6px;">Lihat Semua Rekap Cerita →</a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;">
       <a href="dokumentasi-kegiatan.html?id=JJK-08" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="foto-sisters-hero-v2.jpg" alt="Ruang Tadabbur & Sholawat" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -328,7 +329,7 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-10" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="doc-kids-01.jpg" alt="Apresiasi & Bingkisan Majelis" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -338,7 +339,7 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
         </div>
       </a>
       <a href="dokumentasi-kegiatan.html?id=JJK-06" style="background:#FFFFFF;border:1px solid rgba(18,90,62,0.14);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;">
-        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;border-bottom:3px solid #D4A037;">
+        <div style="aspect-ratio:16/10;background:#0F2018;overflow:hidden;box-shadow: 0 3px 0 #D4A037;">
           <img src="jejak-06-remaja.jpg" alt="Tahsin & Kitab Dasar" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
         </div>
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:6px;flex:1;">
@@ -364,7 +365,7 @@ body.sis-veil-on header:hover, body.sis-veil-on footer:hover { opacity: 1; }
     <a href="al-muttaqin-fathers.html">Fathers</a>
   </div>
 
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
 
 <script src="sisters-cms-config.js"></script>

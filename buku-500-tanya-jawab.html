@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>500+ Tanya Jawab Orang Tua &amp; Anak — Edisi Lintas-Indra V13 | Majelis Ta'lim Al-Muttaqin Press</title>
 <meta name="description" content="Buku cetak terbatas 510 tanya jawab Islami orang tua dan anak, 116 halaman ISO A5, 28 lukisan cat air orisinal, 4 portal lintas-indra, dan 100% utuh offline.">
@@ -36,7 +37,7 @@
   }
   .container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
   header {
-    border-bottom: 1px solid var(--gold-line);
+    box-shadow: inset 0 -1px 0 rgba(128,128,128,0.16);
     background: rgba(250, 246, 238, 0.94);
     position: sticky; top: 0; z-index: 50;
     backdrop-filter: blur(8px);
@@ -133,7 +134,7 @@
   /* Specs Grid */
   .specs {
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
-    padding: 22px 0; border-top: 1px solid var(--gold-line); border-bottom: 1px solid var(--gold-line);
+    padding: 22px 0; box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); box-shadow: inset 0 -1px 0 rgba(128,128,128,0.16);
     margin-bottom: 44px; text-align: center;
   }
   .spec-num {
@@ -159,7 +160,7 @@
   .qa-card:hover { border-color: var(--emerald); transform: translateY(-2px); }
   .qa-tag { font-size: 0.72rem; font-weight: 700; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; }
   .qa-q { font-family: Georgia, serif; font-size: 1.04rem; font-weight: 700; color: var(--emerald); margin: 8px 0 10px 0; }
-  .qa-a { font-size: 0.88rem; color: var(--ink); display: none; padding-top: 10px; border-top: 1px solid var(--line); }
+  .qa-a { font-size: 0.88rem; color: var(--ink); display: none; padding-top: 10px; box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); }
   .qa-card.open .qa-a { display: block; }
   .qa-hint { font-size: 0.78rem; color: var(--muted); font-style: italic; }
   .qa-card.open .qa-hint { display: none; }
@@ -191,13 +192,13 @@
   #secret-dedication {
     opacity: 0.35; transition: opacity 0.6s ease;
     text-align: center; padding: 22px; margin-top: 32px;
-    border-top: 1px solid var(--gold-line); font-family: Georgia, serif;
+    box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); font-family: Georgia, serif;
     font-style: italic; font-size: 0.92rem; color: var(--muted);
   }
   #secret-dedication.unlocked { opacity: 1; color: var(--emerald); }
 
   footer {
-    border-top: 1px solid var(--gold-line); padding: 28px 0 40px 0;
+    box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); padding: 28px 0 40px 0;
     font-size: 0.82rem; color: var(--muted); text-align: center;
   }
 
@@ -244,7 +245,7 @@
         </p>
 
         <div class="cta-group">
-          <a id="wa-order-btn" class="btn-primary" target="_blank" rel="noopener"
+          <a id="wa-order-btn" class="btn-primary" target="_blank" rel="noopener noreferrer"
              href="https://wa.me/6285171108518?text=Assalamu'alaikum%2C%20saya%20ingin%20memesan%20Buku%20Cetak%20500%2B%20Tanya%20Jawab%20Orang%20Tua%20%26%20Anak%20(Edisi%20Pribadi).">
             Pesan Buku Cetak via WhatsApp
           </a>
@@ -331,7 +332,7 @@
       <input type="text" id="kid-q" placeholder="Contoh: Mi, kenapa bulan selalu ikut mobil kita saat malam?">
       <div class="cta-group">
         <button class="btn-primary" onclick="sendCustomWA()">Kirim Pesanan ke WhatsApp (0851-7110-8518)</button>
-        <a class="btn-secondary" href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener">Instagram @majelisalmuttaqin05</a>
+        <a class="btn-secondary" href="https://www.instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer">Instagram @majelisalmuttaqin05</a>
       </div>
     </section>
 
@@ -347,7 +348,7 @@
       <a href="kolaborasi-almuttaqin-aljairy.html" style="color:inherit;text-decoration:underline;margin-right:12px;">Katalog Kolaborasi</a> <a href="buku-tahsin-kolaborasi.html" style="color:inherit;text-decoration:underline;">Buku Tahsin Dasar &amp; Lanjutan</a>
     </div>
   
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:8px;text-align:center;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
 
 <script>

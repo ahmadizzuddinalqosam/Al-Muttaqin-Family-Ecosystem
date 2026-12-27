@@ -39,12 +39,12 @@
       { KODE: 'JJK-10', PILAR: 'ALL,KIDS', TAHUN: '2026', KATEGORI: 'Video Edukasi & Lomba', JUDUL: 'Produk Al Muttaqin — Video Edukasi & Lomba Santri Kids', RINGKASAN: 'Kumpulan video edukasi islami (Wudhu, Rakaat Sholat, Arah Kiblat, Hewan Qurban, Harakat Hijaiyah, Manasik Haji, 25 Nama Nabi, Bulan Hijriyah) serta dokumentasi Lomba Adzan, Tahsin Al-Alaq, Hafalan Surah Pendek, Mewarnai & Pawai Muharram.', FOTO_URL: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/doc-kids-01.jpg', LINK_ARSIP: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/dokumentasi-kegiatan.html?id=JJK-10', ZERO_FACE_OK: 'YA', AKTIF: 'YA' }
     ],
     kitab: [
-      { KODE: 'KTB-01', PILAR: 'ALL,KIDS,BROTHERS,SISTERS,MOTHERS,FATHERS', KATEGORI: 'Mushaf Resmi', JUDUL: 'Al-Qur\'an Kemenag Edisi Penyempurnaan 2019', DESKRIPSI: 'Mushaf Al-Qur\'an digital resmi untuk pendamping Tadarus Ba\'da Ashar, Tahsin Mingguan, dan Halaqah Tadabbur.', LINK_PDF_DRIVE: 'https://drive.google.com/file/d/1APyNj-WQ5jwjKKDjGI6ety2XZC16q0Cd/view?usp=drivesdk', AKTIF: 'YA' },
-      { KODE: 'KTB-02', PILAR: 'ALL,BROTHERS,SISTERS,MOTHERS,FATHERS', KATEGORI: 'Fiqih Syafi\'i', JUDUL: 'Feqih Trendy (Terjemah Matan Ghoyah wa Taqrib)', DESKRIPSI: 'Ringkasan fiqih ibadah praktis Mazhab Syafi\'i (thaharah, sholat, puasa, muamalah) yang mudah dipahami.', LINK_PDF_DRIVE: 'https://drive.google.com/file/d/1m1-kn0LKVKHy9rBYCK7t_ny-y9G0MS9I/view?usp=drivesdk', AKTIF: 'YA' },
-      { KODE: 'KTB-03', PILAR: 'ALL,BROTHERS,FATHERS', KATEGORI: 'Kepemimpinan', JUDUL: 'Leadership Fundamental', DESKRIPSI: 'Panduan kepemimpinan, manajemen kepanitiaan PHBI, dan disiplin kaderisasi pemuda & pengurus musholla.', LINK_PDF_DRIVE: 'https://drive.google.com/file/d/1lsUdQwacX8wvsWWH0Y3CTd2E0qYY38EA/view?usp=drivesdk', AKTIF: 'YA' },
-      { KODE: 'KTB-04', PILAR: 'ALL,SISTERS,MOTHERS,FATHERS', KATEGORI: 'Fikih Keluarga', JUDUL: 'Fikih Empat Madzhab Jilid 5 (Bab Munakahat)', DESKRIPSI: 'Rujukan otoritatif hukum pernikahan, hak & kewajiban keluarga sakinah bagi muslimah muda dan orang tua.', LINK_PDF_DRIVE: 'https://drive.google.com/file/d/1lo2-H3O51bxHkgJPtTB0lz7i6gQjKpjH/view?usp=drivesdk', AKTIF: 'YA' },
-      { KODE: 'KTB-05', PILAR: 'ALL,FATHERS,BROTHERS', KATEGORI: 'Kitab Hadits', JUDUL: 'Terjemah Sunan Ibnu Majah Jilid 04', DESKRIPSI: 'Kitab hadits rujukan untuk pendamping Kajian Hadits Ba\'da Subuh, Kultum, dan Majelis Rijalul Muttaqin.', LINK_PDF_DRIVE: 'https://drive.google.com/file/d/1lmqW0ppCN0CYPlsTjR5D3vIySdju8IAO/view?usp=drivesdk', AKTIF: 'YA' },
-      { KODE: 'KTB-06', PILAR: 'ALL,FATHERS,MOTHERS', KATEGORI: 'Syarah Hadits', JUDUL: 'Syarah Shahih Al-Bukhari Jilid 9', DESKRIPSI: 'Rujukan syarah hadits otoritatif untuk pendalaman kajian aqidah, adab, dan ibadah bersanad.', LINK_PDF_DRIVE: 'https://drive.google.com/file/d/1lmeQU_pfE-oIOFwmA5gaDHRLs9RVSXNs/view?usp=drivesdk', AKTIF: 'YA' }
+      { KODE: 'KTB-01', PILAR: 'ALL,KIDS,BROTHERS,SISTERS,MOTHERS,FATHERS', KATEGORI: 'Mushaf Resmi', JUDUL: 'Al-Qur\'an Kemenag Edisi Penyempurnaan 2019', DESKRIPSI: 'Mushaf Al-Qur\'an digital resmi untuk pendamping Tadarus Ba\'da Ashar, Tahsin Mingguan, dan Halaqah Tadabbur.', LINK_PDF_DRIVE: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/', AKTIF: 'YA' },
+      { KODE: 'KTB-02', PILAR: 'ALL,BROTHERS,SISTERS,MOTHERS,FATHERS', KATEGORI: 'Fiqih Syafi\'i', JUDUL: 'Feqih Trendy (Terjemah Matan Ghoyah wa Taqrib)', DESKRIPSI: 'Ringkasan fiqih ibadah praktis Mazhab Syafi\'i (thaharah, sholat, puasa, muamalah) yang mudah dipahami.', LINK_PDF_DRIVE: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/', AKTIF: 'YA' },
+      { KODE: 'KTB-03', PILAR: 'ALL,BROTHERS,FATHERS', KATEGORI: 'Kepemimpinan', JUDUL: 'Leadership Fundamental', DESKRIPSI: 'Panduan kepemimpinan, manajemen kepanitiaan PHBI, dan disiplin kaderisasi pemuda & pengurus musholla.', LINK_PDF_DRIVE: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/', AKTIF: 'YA' },
+      { KODE: 'KTB-04', PILAR: 'ALL,SISTERS,MOTHERS,FATHERS', KATEGORI: 'Fikih Keluarga', JUDUL: 'Fikih Empat Madzhab Jilid 5 (Bab Munakahat)', DESKRIPSI: 'Rujukan otoritatif hukum pernikahan, hak & kewajiban keluarga sakinah bagi muslimah muda dan orang tua.', LINK_PDF_DRIVE: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/', AKTIF: 'YA' },
+      { KODE: 'KTB-05', PILAR: 'ALL,FATHERS,BROTHERS', KATEGORI: 'Kitab Hadits', JUDUL: 'Terjemah Sunan Ibnu Majah Jilid 04', DESKRIPSI: 'Kitab hadits rujukan untuk pendamping Kajian Hadits Ba\'da Subuh, Kultum, dan Majelis Rijalul Muttaqin.', LINK_PDF_DRIVE: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/', AKTIF: 'YA' },
+      { KODE: 'KTB-06', PILAR: 'ALL,FATHERS,MOTHERS', KATEGORI: 'Syarah Hadits', JUDUL: 'Syarah Shahih Al-Bukhari Jilid 9', DESKRIPSI: 'Rujukan syarah hadits otoritatif untuk pendalaman kajian aqidah, adab, dan ibadah bersanad.', LINK_PDF_DRIVE: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/', AKTIF: 'YA' }
     ]
   };
 
@@ -70,7 +70,7 @@
 
   function toThumb(url) {
     const id = extractDriveId(url);
-    return id ? 'https://drive.google.com/thumbnail?id=' + id + '&sz=w1200' : String(url || '');
+    return id ? 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/' + id + '&sz=w1200' : String(url || '');
   }
 
   function toLh3(url) {

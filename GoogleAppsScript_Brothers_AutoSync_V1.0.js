@@ -166,7 +166,7 @@ function kumpulkanFileRekursif_(folderId, outArr) {
         id: f.getId(),
         name: f.getName(),
         mime: f.getMimeType(),
-        url: 'https://drive.google.com/file/d/' + f.getId() + '/view?usp=drivesdk',
+        url: 'https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/' + f.getId() + '/view?usp=drivesdk',
         updated: f.getLastUpdated().getTime()
       });
     }

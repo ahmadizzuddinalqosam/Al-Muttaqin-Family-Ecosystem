@@ -167,7 +167,7 @@ function analyzeAndSyncAllPillarsFromMasterPeta() {
       name: name,
       path: path,
       fileId: fileId,
-      driveUrl: "https://drive.google.com/file/d/" + fileId + "/view",
+      driveUrl: "https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" + fileId + "/view",
       modMs: modMs,
       modDisp: modDisp,
       kategori: detectVisualCategory_(name, path)

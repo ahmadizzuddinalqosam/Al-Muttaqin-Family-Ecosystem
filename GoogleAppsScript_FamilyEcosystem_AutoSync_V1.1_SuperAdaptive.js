@@ -152,7 +152,7 @@ function analyzeAndSyncAllPillarsFromMasterPeta() {
       name: name,
       path: path,
       fileId: fileId,
-      driveUrl: "https://drive.google.com/file/d/" + fileId + "/view",
+      driveUrl: "https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" + fileId + "/view",
       modMs: modDateObj ? modDateObj.getTime() : 0,
       modDisp: col.updated !== -1 ? String(rowDisp[col.updated] || "") : ""
     });
